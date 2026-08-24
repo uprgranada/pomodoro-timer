@@ -1,0 +1,246 @@
+:root {
+  --bg: #1b1c22;
+  --panel: #24252e;
+  --text: #eef0f5;
+  --muted: #9296a8;
+  --work: #ef6461;
+  --short: #57c78f;
+  --long: #5aa9e6;
+  --accent: var(--work);
+  --ring-track: #33343f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  transition: background 0.4s ease;
+}
+
+.app {
+  width: min(420px, 92vw);
+  background: var(--panel);
+  border-radius: 20px;
+  padding: 28px 26px 32px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 1.6rem;
+}
+
+.session-count {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.mode-tabs {
+  display: flex;
+  gap: 8px;
+  background: rgba(255,255,255,0.04);
+  padding: 6px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.mode-btn {
+  flex: 1;
+  padding: 8px 6px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.mode-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.timer-ring {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  margin: 0 auto 24px;
+}
+
+.timer-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.ring-bg, .ring-progress {
+  fill: none;
+  stroke-width: 10;
+}
+
+.ring-bg {
+  stroke: var(--ring-track);
+}
+
+.ring-progress {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-dasharray: 565.48;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1s linear, stroke 0.4s ease;
+}
+
+.timer-display {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.6rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+button {
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.controls button {
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: var(--text);
+  transition: transform 0.1s, background 0.2s;
+}
+
+.controls button:hover {
+  background: rgba(255,255,255,0.14);
+}
+
+.controls button:active {
+  transform: scale(0.96);
+}
+
+.controls .primary {
+  background: var(--accent);
+  color: #fff;
+  min-width: 120px;
+}
+
+.controls .primary:hover {
+  filter: brightness(1.1);
+  background: var(--accent);
+}
+
+.tasks h2 {
+  font-size: 1rem;
+  color: var(--muted);
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+#taskForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.04);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+#taskInput:focus {
+  outline: 2px solid var(--accent);
+}
+
+#taskForm button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: var(--text);
+}
+
+#taskForm button:hover {
+  background: rgba(255,255,255,0.14);
+}
+
+#taskList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#taskList li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 4px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  font-size: 0.92rem;
+}
+
+#taskList li.done .task-text {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+#taskList .task-text {
+  flex: 1;
+  word-break: break-word;
+}
+
+#taskList .task-remove {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1;
+  padding: 2px 6px;
+}
+
+#taskList .task-remove:hover {
+  color: var(--work);
+}
+
+#taskList input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+
+.app[data-mode="work"] { --accent: var(--work); }
+.app[data-mode="short"] { --accent: var(--short); }
+.app[data-mode="long"] { --accent: var(--long); }
