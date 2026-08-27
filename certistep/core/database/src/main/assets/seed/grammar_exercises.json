@@ -1,0 +1,2238 @@
+{
+   "exercises" : [
+      {
+         "sourcePageStart" : 38,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "hasAnswerKey" : true,
+         "skill" : "CORE",
+         "sourceSection" : "Master Aptis Grammar - Modal Verbs",
+         "questions" : [
+            {
+               "promptText" : "You ________ drink the tap water. It's not safe.",
+               "correctAnswer" : "shouldn't",
+               "options" : [
+                  "shouldn't",
+                  "mustn't",
+                  "can't"
+               ],
+               "globalIndex" : 0,
+               "localNumber" : 1
+            },
+            {
+               "options" : [
+                  "don't have to",
+                  "mustn't",
+                  "won't"
+               ],
+               "correctAnswer" : "don't have to",
+               "promptText" : "We only have to be there at 1 o'clock and it's 9 o'clock now. We ________ hurry.",
+               "globalIndex" : 1,
+               "localNumber" : 2
+            },
+            {
+               "correctAnswer" : "have to",
+               "options" : [
+                  "have to",
+                  "must",
+                  "should"
+               ],
+               "promptText" : "You _______ submit the report by Friday, otherwise the boss will be furious.",
+               "localNumber" : 3,
+               "globalIndex" : 2
+            },
+            {
+               "promptText" : "The exhibition was free so I ___________ pay.",
+               "correctAnswer" : "didn't have to",
+               "options" : [
+                  "didn't have to",
+                  "mustn't",
+                  "hadn't to"
+               ],
+               "localNumber" : 4,
+               "globalIndex" : 3
+            },
+            {
+               "promptText" : "In schools in England pupils ________ wear a uniform.",
+               "options" : [
+                  "must",
+                  "should",
+                  "have to"
+               ],
+               "correctAnswer" : "have to",
+               "globalIndex" : 4,
+               "localNumber" : 5
+            },
+            {
+               "promptText" : "I think people who live abroad _________ learn the language of the country to be able to communicate with the locals.",
+               "correctAnswer" : "must",
+               "options" : [
+                  "have to",
+                  "must",
+                  "should"
+               ],
+               "globalIndex" : 5,
+               "localNumber" : 6
+            },
+            {
+               "localNumber" : 7,
+               "globalIndex" : 6,
+               "promptText" : "This meeting is not obligatory. You _______________ attend.",
+               "options" : [
+                  "don't must",
+                  "don't have to",
+                  "don't have"
+               ],
+               "correctAnswer" : "don't have to"
+            },
+            {
+               "options" : [
+                  "must",
+                  "may",
+                  "can't"
+               ],
+               "correctAnswer" : "must",
+               "promptText" : "This dish is really spicy. It __________ have chilli in it.",
+               "globalIndex" : 7,
+               "localNumber" : 8
+            },
+            {
+               "promptText" : "Amy ______ be away. Her bag is still on her desk.",
+               "correctAnswer" : "can't",
+               "options" : [
+                  "may",
+                  "mustn't",
+                  "can't"
+               ],
+               "localNumber" : 9,
+               "globalIndex" : 8
+            },
+            {
+               "localNumber" : 10,
+               "globalIndex" : 9,
+               "options" : [
+                  "might",
+                  "must",
+                  "can't"
+               ],
+               "correctAnswer" : "might",
+               "promptText" : "I'm not sure where he is but, he ________ be in his room."
+            },
+            {
+               "localNumber" : 11,
+               "globalIndex" : 10,
+               "promptText" : "He has grey hair. He _______ be older than 30.",
+               "options" : [
+                  "must",
+                  "can't",
+                  "may"
+               ],
+               "correctAnswer" : "must"
+            },
+            {
+               "globalIndex" : 11,
+               "localNumber" : 12,
+               "promptText" : "He ________ not remember me. We haven't seen each other for ages.",
+               "options" : [
+                  "may",
+                  "can",
+                  "does"
+               ],
+               "correctAnswer" : "may"
+            },
+            {
+               "globalIndex" : 12,
+               "localNumber" : 13,
+               "promptText" : "He ________ be serious. He ________ be joking.",
+               "correctAnswer" : "can't, must",
+               "options" : [
+                  "must, may",
+                  "can't, must",
+                  "may, has to"
+               ]
+            },
+            {
+               "localNumber" : 14,
+               "globalIndex" : 13,
+               "promptText" : "I used to ____________ speak German very well.",
+               "options" : [
+                  "be able to",
+                  "be able",
+                  "can"
+               ],
+               "correctAnswer" : "be able to"
+            },
+            {
+               "globalIndex" : 14,
+               "localNumber" : 15,
+               "promptText" : "If I had better communicative skills, I would ______________ get a job in the media.",
+               "correctAnswer" : "be able to",
+               "options" : [
+                  "can",
+                  "-",
+                  "be able to"
+               ]
+            },
+            {
+               "correctAnswer" : "be able to",
+               "options" : [
+                  "can",
+                  "to can",
+                  "be able to"
+               ],
+               "promptText" : "When I graduate, I will __________ get a good job and support my family.",
+               "localNumber" : 16,
+               "globalIndex" : 15
+            },
+            {
+               "localNumber" : 17,
+               "globalIndex" : 16,
+               "promptText" : "When I was young I _________ swim faster than anyone in my class.",
+               "options" : [
+                  "can",
+                  "able to",
+                  "could"
+               ],
+               "correctAnswer" : "could"
+            },
+            {
+               "localNumber" : 18,
+               "globalIndex" : 17,
+               "promptText" : "I ______ see much better with my new glasses.",
+               "correctAnswer" : "can",
+               "options" : [
+                  "am able to",
+                  "can",
+                  "could"
+               ]
+            },
+            {
+               "localNumber" : 19,
+               "correctAnswer" : "could",
+               "explanation" : "option C prints as \"`m able to\" â the apostrophe glyph renders as a backtick; this reads as \"'m able to\", contracting onto the stem's leading \"I\" (\"I'm able to help you\"). Verified identically in both -layout and raw extraction, so this is how the source text-layer actually encodes it â flagging for visual confirmation against the printed page rather than assuming.",
+               "promptText" : "I _________ help you with your homework tonight if you want.",
+               "globalIndex" : 18,
+               "options" : [
+                  "can",
+                  "could",
+                  "`m able to"
+               ]
+            },
+            {
+               "globalIndex" : 19,
+               "localNumber" : 20,
+               "promptText" : "I would love __________ play the piano.",
+               "options" : [
+                  "to can",
+                  "be able to",
+                  "to be able to"
+               ],
+               "correctAnswer" : "to be able to"
+            }
+         ],
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "topicName" : "Modal Verbs",
+         "sourcePageEnd" : 40,
+         "title" : "Master Aptis Grammar â Modal Verbs"
+      },
+      {
+         "skill" : "CORE",
+         "title" : "Master Aptis Grammar â Past Modals",
+         "sourcePageEnd" : 41,
+         "sourceSection" : "Master Aptis Grammar - Past Modals",
+         "questions" : [
+            {
+               "globalIndex" : 0,
+               "localNumber" : 1,
+               "promptText" : "I'm really hungry now and lunch is not until 2.00. I _________ have eaten breakfast.",
+               "options" : [
+                  "should",
+                  "must",
+                  "can't"
+               ],
+               "correctAnswer" : "should"
+            },
+            {
+               "correctAnswer" : "have",
+               "options" : [
+                  "have",
+                  "-",
+                  "was"
+               ],
+               "promptText" : "I was sure I had my umbrella with me this morning. I must _______ left it at home.",
+               "localNumber" : 2,
+               "globalIndex" : 1
+            },
+            {
+               "globalIndex" : 2,
+               "options" : [
+                  "have",
+                  "-",
+                  "had"
+               ],
+               "localNumber" : 3,
+               "promptText" : "My sister's eyes are read. She might have _______ an argument with her boyfriend.",
+               "correctAnswer" : "had",
+               "explanation" : "stem reads \"My sister's eyes are read\" â almost certainly a typo for \"are red\"; transcribed verbatim, not corrected."
+            },
+            {
+               "promptText" : "Joe has been here many times. He __________ have got lost.",
+               "options" : [
+                  "can't",
+                  "couldn't",
+                  "mustn't"
+               ],
+               "correctAnswer" : "can't",
+               "globalIndex" : 3,
+               "localNumber" : 4
+            },
+            {
+               "correctAnswer" : "shouldn't have stayed",
+               "options" : [
+                  "shouldn't have stay",
+                  "shouldn't stay",
+                  "shouldn't have stayed"
+               ],
+               "promptText" : "I feel really tired. I _______ ___________ up late.",
+               "localNumber" : 5,
+               "globalIndex" : 4
+            },
+            {
+               "correctAnswer" : "have seen",
+               "options" : [
+                  "see",
+                  "saw",
+                  "have seen"
+               ],
+               "promptText" : "You can't ___________ me yesterday. I was in Paris.",
+               "localNumber" : 6,
+               "globalIndex" : 5
+            },
+            {
+               "promptText" : "It took her more than a week but she ________ to solve the puzzle.",
+               "options" : [
+                  "could",
+                  "could have",
+                  "managed"
+               ],
+               "correctAnswer" : "managed",
+               "localNumber" : 7,
+               "globalIndex" : 6
+            },
+            {
+               "globalIndex" : 7,
+               "options" : [
+                  "needn't",
+                  "don't have to",
+                  "musted not"
+               ],
+               "localNumber" : 8,
+               "promptText" : "You __________ have cooked. There's plenty of food for everyone.",
+               "correctAnswer" : "needn't",
+               "explanation" : "option C \"musted not\" is not standard English (\"must\" has no past-tense/-ed form) â reads as a genuine source error rather than a deliberate distractor pattern seen elsewhere. Transcribed verbatim."
+            },
+            {
+               "correctAnswer" : "had to",
+               "options" : [
+                  "should have",
+                  "had to",
+                  "could"
+               ],
+               "promptText" : "I ___________ study law. My mother insisted on it.",
+               "localNumber" : 9,
+               "globalIndex" : 8
+            },
+            {
+               "correctAnswer" : "felt",
+               "options" : [
+                  "fallen",
+                  "feeled",
+                  "felt"
+               ],
+               "promptText" : "You might have _______ it. There was a small earthquake this morning.",
+               "localNumber" : 10,
+               "globalIndex" : 9
+            }
+         ],
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "topicName" : "Past Modals",
+         "hasAnswerKey" : true,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageStart" : 40
+      },
+      {
+         "skill" : "CORE",
+         "sourcePageEnd" : 42,
+         "title" : "Master Aptis Grammar â Auxiliary Verbs",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "questions" : [
+            {
+               "localNumber" : 1,
+               "globalIndex" : 0,
+               "correctAnswer" : "aren't",
+               "options" : [
+                  "aren't",
+                  "are",
+                  "do"
+               ],
+               "promptText" : "You are the conductor, _________ you?"
+            },
+            {
+               "correctAnswer" : "shall",
+               "options" : [
+                  "don't",
+                  "won't",
+                  "shall"
+               ],
+               "promptText" : "Let's go out tonight, ___________ we?",
+               "globalIndex" : 1,
+               "localNumber" : 2
+            },
+            {
+               "globalIndex" : 2,
+               "localNumber" : 3,
+               "correctAnswer" : "hasn't",
+               "options" : [
+                  "has",
+                  "hasn't",
+                  "didn't"
+               ],
+               "promptText" : "He has paid for the tickets, _________ he?"
+            },
+            {
+               "correctAnswer" : "didn't",
+               "options" : [
+                  "didn't",
+                  "hadn't",
+                  "did"
+               ],
+               "promptText" : "He _________ go out on his own, did he?",
+               "localNumber" : 4,
+               "globalIndex" : 3
+            },
+            {
+               "globalIndex" : 4,
+               "localNumber" : 5,
+               "promptText" : "It's really hot today, ____________?",
+               "options" : [
+                  "is it?",
+                  "are they?",
+                  "isn't it?"
+               ],
+               "correctAnswer" : "isn't it?"
+            },
+            {
+               "globalIndex" : 5,
+               "localNumber" : 6,
+               "promptText" : "A: \"I don't like pop music.\" B: \"Neither _____ I.\"",
+               "correctAnswer" : "do",
+               "options" : [
+                  "am",
+                  "will",
+                  "do"
+               ]
+            },
+            {
+               "correctAnswer" : "So",
+               "options" : [
+                  "So",
+                  "Neither",
+                  "Do"
+               ],
+               "promptText" : "A: \"I have been to Italy.\" B: \"_____ have I.\"",
+               "localNumber" : 7,
+               "globalIndex" : 6
+            },
+            {
+               "options" : [
+                  "am",
+                  "do",
+                  "don't"
+               ],
+               "correctAnswer" : "do",
+               "promptText" : "A: \"I don't go out much these days.\" B: \"Oh, I ____.\"",
+               "globalIndex" : 7,
+               "localNumber" : 8
+            },
+            {
+               "correctAnswer" : "would",
+               "options" : [
+                  "do",
+                  "am",
+                  "would"
+               ],
+               "promptText" : "A: \"I wouldn't like to be famous.\" B: \"Neither ___________ I.\"",
+               "globalIndex" : 8,
+               "localNumber" : 9
+            },
+            {
+               "correctAnswer" : "did",
+               "options" : [
+                  "-",
+                  "had",
+                  "did"
+               ],
+               "promptText" : "A: \"So you didn't go to your sister's birthday party?\" B: \"I ____ go to the birthday party, but I left early.\"",
+               "localNumber" : 10,
+               "globalIndex" : 9
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - Auxiliary Verbs",
+         "topicName" : "Auxiliary Verbs",
+         "hasAnswerKey" : true,
+         "sourcePageStart" : 41,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)"
+      },
+      {
+         "skill" : "CORE",
+         "topicName" : "Relative Clauses",
+         "questions" : [
+            {
+               "explanation" : "option C \"wich\" is a misspelling of \"which\" â transcribed verbatim, not corrected.",
+               "correctAnswer" : "-",
+               "promptText" : "This is the song ___________ I was telling you about.",
+               "localNumber" : 1,
+               "options" : [
+                  "-",
+                  "what",
+                  "wich"
+               ],
+               "globalIndex" : 0
+            },
+            {
+               "correctAnswer" : "that",
+               "options" : [
+                  "-",
+                  "that",
+                  "where"
+               ],
+               "promptText" : "Is this the bus _______ goes to Teluk Cempedak?",
+               "globalIndex" : 1,
+               "localNumber" : 2
+            },
+            {
+               "globalIndex" : 2,
+               "localNumber" : 3,
+               "correctAnswer" : "which",
+               "options" : [
+                  "that",
+                  "which",
+                  "what"
+               ],
+               "promptText" : "She told her parents that she'd passed her exam, _______ was a complete lie."
+            },
+            {
+               "localNumber" : 4,
+               "globalIndex" : 3,
+               "promptText" : "The man _________ dog was on TV last week is my friend's father.",
+               "options" : [
+                  "whose",
+                  "who",
+                  "that"
+               ],
+               "correctAnswer" : "whose"
+            },
+            {
+               "localNumber" : 5,
+               "globalIndex" : 4,
+               "promptText" : "Hungary, _______ is situated in the Carpathian basin, is famous for its baths.",
+               "options" : [
+                  "that",
+                  "which",
+                  "where"
+               ],
+               "correctAnswer" : "which"
+            },
+            {
+               "promptText" : "Did you hear _____ I just said?",
+               "correctAnswer" : "what",
+               "options" : [
+                  "that",
+                  "what",
+                  "-"
+               ],
+               "globalIndex" : 5,
+               "localNumber" : 6
+            },
+            {
+               "promptText" : "My son, _______ is very tall, wants to become a basketball player.",
+               "options" : [
+                  "which",
+                  "who",
+                  "whose"
+               ],
+               "correctAnswer" : "who",
+               "globalIndex" : 6,
+               "localNumber" : 7
+            },
+            {
+               "options" : [
+                  "where",
+                  "what",
+                  "which"
+               ],
+               "correctAnswer" : "where",
+               "promptText" : "A hospital is a place ________ patients are treated.",
+               "localNumber" : 8,
+               "globalIndex" : 7
+            },
+            {
+               "globalIndex" : 8,
+               "localNumber" : 9,
+               "promptText" : "_____ I like best about London is the parks.",
+               "options" : [
+                  "which",
+                  "that",
+                  "what"
+               ],
+               "correctAnswer" : "what"
+            },
+            {
+               "globalIndex" : 9,
+               "localNumber" : 10,
+               "options" : [
+                  "-",
+                  "where",
+                  "that"
+               ],
+               "correctAnswer" : "where",
+               "promptText" : "They found the hole _____ the treasure had been buried."
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - Relative Clauses",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "sourcePageEnd" : 44,
+         "title" : "Master Aptis Grammar â Relative Clauses",
+         "sourcePageStart" : 43,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "hasAnswerKey" : true
+      },
+      {
+         "hasAnswerKey" : true,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageStart" : 44,
+         "skill" : "CORE",
+         "title" : "Master Aptis Grammar â Conditionals (printed as \"Zero, First and Second Conditional\")",
+         "sourcePageEnd" : 46,
+         "sourceSection" : "Master Aptis Grammar - Conditionals (printed as \"Zero, First and Second Conditional\")",
+         "questions" : [
+            {
+               "correctAnswer" : "unless",
+               "options" : [
+                  "if",
+                  "unless",
+                  "as soon as"
+               ],
+               "promptText" : "_________ you finish your homework, you won't be allowed to meet your friends.",
+               "globalIndex" : 0,
+               "localNumber" : 1
+            },
+            {
+               "promptText" : "We won't get a table, _____ we don't book.",
+               "correctAnswer" : "if",
+               "explanation" : "the underlying PDF text layer for this question's options is corrupted/interleaved â extracted literally (in both -layout and raw pdftotext modes) as \"au)nless bif) c) when\", with option markers and words scrambled together. Reconstructed above as A) unless / B) if / C) when based on the pattern of surrounding questions in this set, but the letter-to-word pairing could not be verified character-for-character against the source â please visually confirm against the printed page.",
+               "localNumber" : 2,
+               "options" : [
+                  "unless",
+                  "if",
+                  "when"
+               ],
+               "globalIndex" : 1
+            },
+            {
+               "localNumber" : 3,
+               "globalIndex" : 2,
+               "correctAnswer" : "as soon as",
+               "options" : [
+                  "when",
+                  "as soon as",
+                  "if"
+               ],
+               "promptText" : "The exhibition is very popular, so book a ticket _______ you can."
+            },
+            {
+               "localNumber" : 4,
+               "globalIndex" : 3,
+               "correctAnswer" : "when",
+               "options" : [
+                  "when",
+                  "unless",
+                  "if"
+               ],
+               "promptText" : "I'll pay you back ___________ I get my first salary."
+            },
+            {
+               "options" : [
+                  "will",
+                  "-",
+                  "don't"
+               ],
+               "correctAnswer" : "will",
+               "promptText" : "If I see Ahmad, I ______ tell him you are looking for him.",
+               "globalIndex" : 4,
+               "localNumber" : 5
+            },
+            {
+               "correctAnswer" : "will be",
+               "options" : [
+                  "will",
+                  "will be",
+                  "will to be"
+               ],
+               "promptText" : "When my mom finds out that I broke the vase, she ________ furious.",
+               "localNumber" : 6,
+               "globalIndex" : 5
+            },
+            {
+               "localNumber" : 7,
+               "globalIndex" : 6,
+               "options" : [
+                  "will find",
+                  "found",
+                  "find"
+               ],
+               "correctAnswer" : "find",
+               "promptText" : "They won't get married until they _______ a place to live."
+            },
+            {
+               "promptText" : "As soon as my husband finishes university, we ___________ abroad.",
+               "correctAnswer" : "will go",
+               "options" : [
+                  "go",
+                  "will go",
+                  "will to go"
+               ],
+               "localNumber" : 8,
+               "globalIndex" : 7
+            },
+            {
+               "localNumber" : 9,
+               "globalIndex" : 8,
+               "promptText" : "If you ________ water to a 100 degrees, it ________.",
+               "options" : [
+                  "will heat, boils",
+                  "heat, will boil",
+                  "heat, boils"
+               ],
+               "correctAnswer" : "heat, boils"
+            },
+            {
+               "options" : [
+                  "go",
+                  "be going",
+                  "going"
+               ],
+               "correctAnswer" : "be going",
+               "promptText" : "If her children are still ill, Kate won't ______________ to work next week.",
+               "localNumber" : 10,
+               "globalIndex" : 9
+            },
+            {
+               "correctAnswer" : "die.",
+               "options" : [
+                  "will die.",
+                  "die.",
+                  "will have died."
+               ],
+               "promptText" : "If plants aren't watered, they _______.",
+               "globalIndex" : 10,
+               "localNumber" : 11
+            },
+            {
+               "localNumber" : 12,
+               "globalIndex" : 11,
+               "promptText" : "A: \"Do you know why dad is not answering his phone?\" B: \"If it's three o'clock, he _________ meeting with his clients.\"",
+               "correctAnswer" : "will be",
+               "options" : [
+                  "will",
+                  "will be",
+                  "have been"
+               ]
+            },
+            {
+               "localNumber" : 13,
+               "globalIndex" : 12,
+               "options" : [
+                  "will have",
+                  "will be",
+                  "-"
+               ],
+               "correctAnswer" : "will have",
+               "promptText" : "If we are lucky, we __________ found a new baby sitter by the end of the week."
+            },
+            {
+               "promptText" : "It __________ be better for me if you came to my place.",
+               "options" : [
+                  "would",
+                  "will",
+                  "to"
+               ],
+               "correctAnswer" : "would",
+               "globalIndex" : 13,
+               "localNumber" : 14
+            },
+            {
+               "localNumber" : 15,
+               "globalIndex" : 14,
+               "promptText" : "If I ________ live anywhere in the world, I would live in America.",
+               "correctAnswer" : "could",
+               "options" : [
+                  "can",
+                  "could",
+                  "to"
+               ]
+            },
+            {
+               "globalIndex" : 15,
+               "localNumber" : 16,
+               "promptText" : "If I _________ an old dog, I would get a kitten.",
+               "options" : [
+                  "didn't have",
+                  "had",
+                  "had not"
+               ],
+               "correctAnswer" : "didn't have"
+            },
+            {
+               "localNumber" : 17,
+               "globalIndex" : 16,
+               "promptText" : "The kitchen _______ ____ bigger if we painted it white.",
+               "options" : [
+                  "would looked",
+                  "will look",
+                  "would look"
+               ],
+               "correctAnswer" : "would look"
+            },
+            {
+               "localNumber" : 18,
+               "globalIndex" : 17,
+               "promptText" : "If I __________ you, I wouldn't go near that dog. It looks scary.",
+               "correctAnswer" : "were",
+               "options" : [
+                  "was",
+                  "were",
+                  "is"
+               ]
+            },
+            {
+               "correctAnswer" : "propose",
+               "options" : [
+                  "propose",
+                  "proposed",
+                  "to propose"
+               ],
+               "promptText" : "He would ___________ if he had the courage.",
+               "globalIndex" : 18,
+               "localNumber" : 19
+            },
+            {
+               "globalIndex" : 19,
+               "localNumber" : 20,
+               "options" : [
+                  "would be/took",
+                  "will be/takes",
+                  "was/would take"
+               ],
+               "correctAnswer" : "would be/took",
+               "promptText" : "He ____________ more attractive if he _________ better care of himself."
+            }
+         ],
+         "topicName" : "Conditionals (printed as \"Zero, First and Second Conditional\")",
+         "exerciseType" : "MULTIPLE_CHOICE"
+      },
+      {
+         "hasAnswerKey" : true,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageStart" : 46,
+         "skill" : "CORE",
+         "title" : "Master Aptis Grammar â Future Forms",
+         "sourcePageEnd" : 48,
+         "questions" : [
+            {
+               "globalIndex" : 0,
+               "localNumber" : 1,
+               "correctAnswer" : "will snow",
+               "options" : [
+                  "will snow",
+                  "is snowing",
+                  "snows"
+               ],
+               "promptText" : "Do you think it ________ tomorrow?"
+            },
+            {
+               "localNumber" : 2,
+               "globalIndex" : 1,
+               "options" : [
+                  "'m playing",
+                  "'ll play",
+                  "going to play"
+               ],
+               "correctAnswer" : "'m playing",
+               "promptText" : "A: Let's go and watch a film after work. B: Sorry, I can't. I ____________ squash with Tom."
+            },
+            {
+               "correctAnswer" : "'ll know",
+               "options" : [
+                  "'s knowing",
+                  "'ll know",
+                  "will to know"
+               ],
+               "promptText" : "A: Is a whale a fish or a mammal? B: Ask John. He ________ the answer.",
+               "localNumber" : 3,
+               "globalIndex" : 2
+            },
+            {
+               "globalIndex" : 3,
+               "localNumber" : 4,
+               "promptText" : "I think I _____________ a new computer. This one is too slow.",
+               "correctAnswer" : "'ll buy",
+               "options" : [
+                  "'m buying",
+                  "'ll buy",
+                  "'ll be buying"
+               ]
+            },
+            {
+               "globalIndex" : 4,
+               "localNumber" : 5,
+               "promptText" : "I ___________ tomorrow. We can go to the hairdresser's if you like.",
+               "options" : [
+                  "'m not working",
+                  "won't work",
+                  "don't work"
+               ],
+               "correctAnswer" : "'m not working"
+            },
+            {
+               "promptText" : "I __________ my teeth checked tomorrow, so I might be late for the meeting.",
+               "options" : [
+                  "having",
+                  "'m having",
+                  "'ll have"
+               ],
+               "correctAnswer" : "'m having",
+               "globalIndex" : 5,
+               "localNumber" : 6
+            },
+            {
+               "globalIndex" : 6,
+               "options" : [
+                  "'m selling",
+                  "'m going sell",
+                  "'ll sell"
+               ],
+               "localNumber" : 7,
+               "correctAnswer" : "'m selling",
+               "explanation" : "option B \"'m going sell\" appears to be missing \"to\" (expected \"'m going to sell\"); transcribed verbatim.",
+               "promptText" : "I ___________ my old car. My neighbor wants it for her daughter."
+            },
+            {
+               "promptText" : "A: Do you want me to give you a lift? B: No thanks, I think I __________ for a change.",
+               "options" : [
+                  "'ll be walking",
+                  "'m walking",
+                  "'ll walk"
+               ],
+               "correctAnswer" : "'ll walk",
+               "localNumber" : 8,
+               "globalIndex" : 7
+            },
+            {
+               "options" : [
+                  "will be",
+                  "is going to be",
+                  "is being"
+               ],
+               "correctAnswer" : "is going to be",
+               "promptText" : "Tom ________ forty next week.",
+               "localNumber" : 9,
+               "globalIndex" : 8
+            },
+            {
+               "localNumber" : 10,
+               "globalIndex" : 9,
+               "promptText" : "The phone is ringing. _________ I answer it?",
+               "options" : [
+                  "will",
+                  "may",
+                  "shall"
+               ],
+               "correctAnswer" : "shall"
+            },
+            {
+               "globalIndex" : 10,
+               "localNumber" : 11,
+               "promptText" : "The plane takes off at 8.00 am and it lands at 6.00 pm. Julie ____________ to London at 10.00 pm.",
+               "correctAnswer" : "will be flying",
+               "options" : [
+                  "will be flying",
+                  "will fly",
+                  "is going to fly"
+               ]
+            },
+            {
+               "localNumber" : 12,
+               "globalIndex" : 11,
+               "promptText" : "The last train leaves at 2.30 pm. By 3.00 pm the last train ______________ left.",
+               "correctAnswer" : "will have",
+               "options" : [
+                  "will be",
+                  "will have",
+                  "have"
+               ]
+            },
+            {
+               "options" : [
+                  "will",
+                  "will be",
+                  "will have been"
+               ],
+               "correctAnswer" : "will be",
+               "promptText" : "This time tomorrow I ________________ going home.",
+               "globalIndex" : 12,
+               "localNumber" : 13
+            },
+            {
+               "globalIndex" : 13,
+               "options" : [
+                  "have safe",
+                  "be saved",
+                  "have saved"
+               ],
+               "localNumber" : 14,
+               "promptText" : "I have a savings account. By the end of the year I will _________ RM 2000.",
+               "explanation" : "option A \"have safe\" looks like a typo/garbled distractor (compare \"have saved\" in C); transcribed verbatim.",
+               "correctAnswer" : "have saved"
+            },
+            {
+               "localNumber" : 15,
+               "globalIndex" : 14,
+               "promptText" : "By the end of 2013 everyone _________ finished the course.",
+               "options" : [
+                  "will have been",
+                  "will be",
+                  "will have"
+               ],
+               "correctAnswer" : "will have"
+            }
+         ],
+         "topicName" : "Future Forms",
+         "sourceSection" : "Master Aptis Grammar - Future Forms",
+         "exerciseType" : "MULTIPLE_CHOICE"
+      },
+      {
+         "sourcePageEnd" : 49,
+         "title" : "Master Aptis Grammar â Used To and Would",
+         "sourceSection" : "Master Aptis Grammar - Used To and Would",
+         "questions" : [
+            {
+               "correctAnswer" : "used to",
+               "options" : [
+                  "am used to",
+                  "used to",
+                  "would"
+               ],
+               "promptText" : "When I was a little girl I ____________ live in Madrid.",
+               "globalIndex" : 0,
+               "localNumber" : 1
+            },
+            {
+               "globalIndex" : 1,
+               "localNumber" : 2,
+               "correctAnswer" : "used to",
+               "options" : [
+                  "would",
+                  "used to",
+                  "are used to"
+               ],
+               "promptText" : "In the summer they ____________ walk along the beach and then have a swim."
+            },
+            {
+               "correctAnswer" : "am used to",
+               "options" : [
+                  "am used to",
+                  "used to",
+                  "was in the use of"
+               ],
+               "promptText" : "Don't worry, I ____________ living with noisy children.",
+               "localNumber" : 3,
+               "globalIndex" : 2
+            },
+            {
+               "correctAnswer" : "did you use to",
+               "options" : [
+                  "are you in use to",
+                  "were you used to",
+                  "did you use to"
+               ],
+               "promptText" : "What ________ do during your Christmas holidays?",
+               "localNumber" : 4,
+               "globalIndex" : 3
+            },
+            {
+               "options" : [
+                  "haven't used to do",
+                  "didn't use to do",
+                  "were not used to do"
+               ],
+               "correctAnswer" : "didn't use to do",
+               "promptText" : "We _____________ anything special. Just the usual things.",
+               "localNumber" : 5,
+               "globalIndex" : 4
+            },
+            {
+               "promptText" : "When she lived in Asia, she ____________ very little.",
+               "correctAnswer" : "got used to eating",
+               "options" : [
+                  "got used to eating",
+                  "was using to eat",
+                  "used to eat"
+               ],
+               "localNumber" : 6,
+               "globalIndex" : 5
+            },
+            {
+               "correctAnswer" : "did you use to get",
+               "options" : [
+                  "got you used to",
+                  "did you use to get",
+                  "were you getting"
+               ],
+               "promptText" : "How ______________ to school before you had a bike?",
+               "globalIndex" : 6,
+               "localNumber" : 7
+            },
+            {
+               "correctAnswer" : "am not used to eating",
+               "options" : [
+                  "don't use to eat",
+                  "am not used to eating",
+                  "didn't use to eat."
+               ],
+               "promptText" : "\"I ___________ this kind of food. I prefer something more traditional.\"",
+               "localNumber" : 8,
+               "globalIndex" : 7
+            },
+            {
+               "promptText" : "As a schoolboy, I _______________ get late to class.",
+               "options" : [
+                  "wasn't used to",
+                  "would never",
+                  "never used to"
+               ],
+               "correctAnswer" : "would never",
+               "globalIndex" : 8,
+               "localNumber" : 9
+            },
+            {
+               "promptText" : "Late at night, we ________ sit by the fire and tell stories.",
+               "correctAnswer" : "would",
+               "options" : [
+                  "used to",
+                  "would",
+                  "were used to"
+               ],
+               "localNumber" : 10,
+               "globalIndex" : 9
+            }
+         ],
+         "topicName" : "Used To and Would",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "skill" : "CORE",
+         "hasAnswerKey" : true,
+         "sourcePageStart" : 48,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)"
+      },
+      {
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageStart" : 49,
+         "hasAnswerKey" : true,
+         "skill" : "CORE",
+         "questions" : [
+            {
+               "options" : [
+                  "taller",
+                  "the tallest",
+                  "more taller"
+               ],
+               "correctAnswer" : "taller",
+               "promptText" : "I am ________ than my brother.",
+               "localNumber" : 1,
+               "globalIndex" : 0
+            },
+            {
+               "promptText" : "She is ________ student in her class.",
+               "options" : [
+                  "younger than",
+                  "the younger",
+                  "the youngest"
+               ],
+               "correctAnswer" : "the youngest",
+               "localNumber" : 2,
+               "globalIndex" : 1
+            },
+            {
+               "globalIndex" : 2,
+               "localNumber" : 3,
+               "promptText" : "Her brother is about 25 and she is a year younger than ___________.",
+               "correctAnswer" : "him",
+               "options" : [
+                  "he",
+                  "him",
+                  "his"
+               ]
+            },
+            {
+               "globalIndex" : 3,
+               "localNumber" : 4,
+               "promptText" : "Diane's car is the _________ as mine.",
+               "correctAnswer" : "same",
+               "options" : [
+                  "as big",
+                  "bigger",
+                  "same"
+               ]
+            },
+            {
+               "promptText" : "The hotel was _________ from the city centre than we expected.",
+               "correctAnswer" : "further",
+               "options" : [
+                  "farer",
+                  "more far",
+                  "further"
+               ],
+               "localNumber" : 5,
+               "globalIndex" : 4
+            },
+            {
+               "localNumber" : 6,
+               "correctAnswer" : "earlier",
+               "explanation" : "option C \"earlyer\" is a misspelling of \"earlier\" â transcribed verbatim, likely a deliberate wrong-spelling distractor rather than an accidental typo, but flagging per instructions.",
+               "promptText" : "Could we have dinner a bit __________ tonight?",
+               "globalIndex" : 5,
+               "options" : [
+                  "early",
+                  "earlier",
+                  "earlyer"
+               ]
+            },
+            {
+               "promptText" : "I don't visit my parents _______ often as I did before.",
+               "options" : [
+                  "as",
+                  "than",
+                  "more"
+               ],
+               "correctAnswer" : "as",
+               "globalIndex" : 6,
+               "localNumber" : 7
+            },
+            {
+               "localNumber" : 8,
+               "globalIndex" : 7,
+               "options" : [
+                  "best",
+                  "most best",
+                  "bestest"
+               ],
+               "correctAnswer" : "best",
+               "promptText" : "It's the _________ film I've ever seen."
+            },
+            {
+               "globalIndex" : 8,
+               "options" : [
+                  "cleverer",
+                  "more clever",
+                  "clever"
+               ],
+               "localNumber" : 9,
+               "promptText" : "His not as _______ as he thinks he is.",
+               "explanation" : "stem \"His not as...\" should almost certainly be \"He's not as...\"; transcribed verbatim.",
+               "correctAnswer" : "clever"
+            },
+            {
+               "promptText" : "She looks much __________ with brown hair.",
+               "options" : [
+                  "good",
+                  "the better",
+                  "better"
+               ],
+               "correctAnswer" : "better",
+               "globalIndex" : 9,
+               "localNumber" : 10
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - Comparative and Superlative",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "topicName" : "Comparative and Superlative",
+         "title" : "Master Aptis Grammar â Comparative and Superlative",
+         "sourcePageEnd" : 50
+      },
+      {
+         "hasAnswerKey" : true,
+         "sourcePageStart" : 50,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageEnd" : 51,
+         "title" : "Master Aptis Grammar â -ING and -ED Adjectives",
+         "topicName" : "-ING and -ED Adjectives",
+         "questions" : [
+            {
+               "promptText" : "A lot of people are ______________ by the idea of travelling to exotic countries.",
+               "options" : [
+                  "exciting",
+                  "excited"
+               ],
+               "correctAnswer" : "excited",
+               "globalIndex" : 0,
+               "localNumber" : 1
+            },
+            {
+               "promptText" : "I bet celebrities find media attention ____________.",
+               "correctAnswer" : "flattering",
+               "options" : [
+                  "flattering",
+                  "flattered"
+               ],
+               "globalIndex" : 1,
+               "localNumber" : 2
+            },
+            {
+               "correctAnswer" : "frightening",
+               "options" : [
+                  "frightening",
+                  "frightened"
+               ],
+               "promptText" : "I think skydiving is ___________.",
+               "globalIndex" : 2,
+               "localNumber" : 3
+            },
+            {
+               "localNumber" : 4,
+               "globalIndex" : 3,
+               "promptText" : "Please stop fidgeting. It's ________",
+               "correctAnswer" : "irritating",
+               "options" : [
+                  "irritating",
+                  "irritated"
+               ]
+            },
+            {
+               "localNumber" : 5,
+               "globalIndex" : 4,
+               "promptText" : "When I didn't know the answer to the question I was really ____________ with myself.",
+               "correctAnswer" : "annoyed",
+               "options" : [
+                  "annoying",
+                  "annoyed"
+               ]
+            },
+            {
+               "correctAnswer" : "confusing",
+               "options" : [
+                  "confusing",
+                  "confused"
+               ],
+               "promptText" : "I found the explanation rather __________.",
+               "localNumber" : 6,
+               "globalIndex" : 5
+            },
+            {
+               "localNumber" : 7,
+               "globalIndex" : 6,
+               "options" : [
+                  "depressing",
+                  "depressed"
+               ],
+               "correctAnswer" : "depressed",
+               "promptText" : "I've been unemployed for 5 years and now my wife has left me too. I'm so __________."
+            },
+            {
+               "globalIndex" : 7,
+               "localNumber" : 8,
+               "options" : [
+                  "interested",
+                  "interesting"
+               ],
+               "correctAnswer" : "interested",
+               "promptText" : "I just don't understand how someone can be __________ in geology."
+            },
+            {
+               "correctAnswer" : "boring",
+               "options" : [
+                  "boring",
+                  "bored"
+               ],
+               "promptText" : "The Friday morning lectures are usually quite _________.",
+               "localNumber" : 9,
+               "globalIndex" : 8
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - -ING and -ED Adjectives",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "skill" : "CORE"
+      },
+      {
+         "sourcePageStart" : 51,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "hasAnswerKey" : true,
+         "skill" : "CORE",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "questions" : [
+            {
+               "promptText" : "\"I have something to tell you.\" He told me _________ something to tell __________.",
+               "options" : [
+                  "he had/me",
+                  "I had/you",
+                  "he had/him"
+               ],
+               "correctAnswer" : "he had/me",
+               "globalIndex" : 0,
+               "localNumber" : 1
+            },
+            {
+               "promptText" : "\"Don't wait for us.\" Our friends told us ____________.",
+               "options" : [
+                  "don't wait",
+                  "didn't wait",
+                  "not to wait"
+               ],
+               "correctAnswer" : "not to wait",
+               "globalIndex" : 1,
+               "localNumber" : 2
+            },
+            {
+               "promptText" : "\"Don't talk while you eat.\" My mother told me not to talk while ________ eat.",
+               "correctAnswer" : "I",
+               "options" : [
+                  "you",
+                  "he",
+                  "I"
+               ],
+               "globalIndex" : 2,
+               "localNumber" : 3
+            },
+            {
+               "promptText" : "\"Can you bring me the bill, please?\" He asked the waiter _______ he could bring him the bill.",
+               "correctAnswer" : "if",
+               "options" : [
+                  "-",
+                  "can",
+                  "if"
+               ],
+               "globalIndex" : 3,
+               "localNumber" : 4
+            },
+            {
+               "localNumber" : 5,
+               "globalIndex" : 4,
+               "options" : [
+                  "to switch off your phones",
+                  "switched off your phones",
+                  "to switch off our phones."
+               ],
+               "correctAnswer" : "to switch off our phones.",
+               "promptText" : "\"Switch off your phones.\" The teacher told us _____________."
+            },
+            {
+               "globalIndex" : 5,
+               "localNumber" : 6,
+               "options" : [
+                  "will",
+                  "would",
+                  "to"
+               ],
+               "correctAnswer" : "would",
+               "promptText" : "\"I'll call the manager.\" He said he ______ call the manager."
+            },
+            {
+               "globalIndex" : 6,
+               "localNumber" : 7,
+               "options" : [
+                  "-",
+                  "have",
+                  "had"
+               ],
+               "correctAnswer" : "had",
+               "promptText" : "\"I've stopped eating meat.\" She said she ___________ stopped eating meat."
+            },
+            {
+               "globalIndex" : 7,
+               "localNumber" : 8,
+               "options" : [
+                  "what music do you like.",
+                  "what music she liked",
+                  "what music you like"
+               ],
+               "correctAnswer" : "what music she liked",
+               "promptText" : "\"What music do you like?\" He asked her _____________________"
+            },
+            {
+               "options" : [
+                  "do you want to come over?",
+                  "does she want to come over?",
+                  "if she wanted to come over."
+               ],
+               "correctAnswer" : "if she wanted to come over.",
+               "promptText" : "\"Do you want to come over?\" John asked Mary ____________________.",
+               "globalIndex" : 8,
+               "localNumber" : 9
+            },
+            {
+               "promptText" : "\"I went to see my mum yesterday.\" John said _______ went to see his mum ___________.",
+               "correctAnswer" : "he/yesterday",
+               "options" : [
+                  "he/yesterday",
+                  "I/the day before",
+                  "he/the day before"
+               ],
+               "globalIndex" : 9,
+               "localNumber" : 10
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - Reported Speech",
+         "topicName" : "Reported Speech",
+         "sourcePageEnd" : 52,
+         "title" : "Master Aptis Grammar â Reported Speech"
+      },
+      {
+         "skill" : "CORE",
+         "sourcePageEnd" : 54,
+         "title" : "Master Aptis Grammar â Gerund and Infinitive",
+         "sourceSection" : "Master Aptis Grammar - Gerund and Infinitive",
+         "questions" : [
+            {
+               "promptText" : "_______ is banned in restaurants in Europe.",
+               "options" : [
+                  "To smoke",
+                  "Smoking",
+                  "Smoke"
+               ],
+               "correctAnswer" : "Smoking",
+               "localNumber" : 1,
+               "globalIndex" : 0
+            },
+            {
+               "promptText" : "\"Why are you studying Malay?\" \"___________ to talk to people in small villages.\"",
+               "options" : [
+                  "To be able",
+                  "Being able",
+                  "To can"
+               ],
+               "correctAnswer" : "To be able",
+               "globalIndex" : 1,
+               "localNumber" : 2
+            },
+            {
+               "promptText" : "I'm terrible at ___________ puzzles.",
+               "correctAnswer" : "solving",
+               "options" : [
+                  "solving",
+                  "to solve",
+                  "solve"
+               ],
+               "localNumber" : 3,
+               "globalIndex" : 2
+            },
+            {
+               "correctAnswer" : "flying",
+               "options" : [
+                  "fly",
+                  "flying",
+                  "to fly"
+               ],
+               "promptText" : "Are you afraid of __________?",
+               "globalIndex" : 3,
+               "localNumber" : 4
+            },
+            {
+               "localNumber" : 5,
+               "globalIndex" : 4,
+               "options" : [
+                  "tell",
+                  "to tell",
+                  "telling"
+               ],
+               "correctAnswer" : "to tell",
+               "promptText" : "I called my mum ______ her that I'll be late."
+            },
+            {
+               "globalIndex" : 5,
+               "localNumber" : 6,
+               "options" : [
+                  "work",
+                  "working",
+                  "to work"
+               ],
+               "correctAnswer" : "to work",
+               "promptText" : "I used _________ in Spain before I moved to Malaysia."
+            },
+            {
+               "correctAnswer" : "singing",
+               "options" : [
+                  "sing",
+                  "to sing",
+                  "singing"
+               ],
+               "promptText" : "Everybody carried on _________ until after midnight.",
+               "localNumber" : 7,
+               "globalIndex" : 6
+            },
+            {
+               "localNumber" : 8,
+               "globalIndex" : 7,
+               "options" : [
+                  "to find",
+                  "finding",
+                  "find"
+               ],
+               "correctAnswer" : "to find",
+               "promptText" : "It's not too difficult _________ my house. It's right next to the post office."
+            },
+            {
+               "localNumber" : 9,
+               "globalIndex" : 8,
+               "promptText" : "Be careful __________ leave the door open when you go home.",
+               "correctAnswer" : "not to leave",
+               "options" : [
+                  "not to leave",
+                  "not",
+                  "don't"
+               ]
+            },
+            {
+               "globalIndex" : 9,
+               "localNumber" : 10,
+               "correctAnswer" : "to marry",
+               "options" : [
+                  "to marry",
+                  "marry",
+                  "marrying"
+               ],
+               "promptText" : "Ala decided ________ Sentha."
+            }
+         ],
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "topicName" : "Gerund and Infinitive",
+         "hasAnswerKey" : true,
+         "sourcePageStart" : 53,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)"
+      },
+      {
+         "topicName" : "Articles",
+         "questions" : [
+            {
+               "globalIndex" : 0,
+               "localNumber" : 1,
+               "promptText" : "We went to _____ cinema ______ last night.",
+               "options" : [
+                  "the/the",
+                  "-/-",
+                  "the/-"
+               ],
+               "correctAnswer" : "the/-"
+            },
+            {
+               "globalIndex" : 1,
+               "localNumber" : 2,
+               "correctAnswer" : "the",
+               "options" : [
+                  "the",
+                  "a",
+                  "-"
+               ],
+               "promptText" : "Do you like _____ music?"
+            },
+            {
+               "localNumber" : 3,
+               "globalIndex" : 2,
+               "promptText" : "We walked to _____ city centre, but we took ______ taxi back to the hotel.",
+               "options" : [
+                  "a/a",
+                  "the/-",
+                  "the/a"
+               ],
+               "correctAnswer" : "the/a"
+            },
+            {
+               "globalIndex" : 3,
+               "localNumber" : 4,
+               "options" : [
+                  "the",
+                  "a",
+                  "-"
+               ],
+               "correctAnswer" : "-",
+               "promptText" : "My aunt never wears ______ second-hand clothes."
+            },
+            {
+               "localNumber" : 5,
+               "globalIndex" : 4,
+               "promptText" : "The date of the meeting has been moved forward to ______ next Tuesday.",
+               "correctAnswer" : "-",
+               "options" : [
+                  "a",
+                  "the",
+                  "-"
+               ]
+            },
+            {
+               "promptText" : "My brother is ___________ photographer.",
+               "options" : [
+                  "a",
+                  "the",
+                  "-"
+               ],
+               "correctAnswer" : "a",
+               "localNumber" : 6,
+               "globalIndex" : 5
+            },
+            {
+               "options" : [
+                  "a",
+                  "the",
+                  "-"
+               ],
+               "correctAnswer" : "a",
+               "promptText" : "What ______ beautiful day!",
+               "localNumber" : 7,
+               "globalIndex" : 6
+            },
+            {
+               "localNumber" : 8,
+               "promptText" : "We usually have ______ dinner at 8.00.",
+               "correctAnswer" : "-",
+               "explanation" : "the source text layer here (confirmed identical in both -layout and raw extraction) reads literally \"a) the  b) a -  c)\" â the \"-\" glyph and option C are jumbled/overlapping and option C's letter has no visible content attached to it in the extracted text. Reconstructed above as A) the / B) a / C) - by inference from the section's \"(-) means no article\" convention and the fact that \"have dinner\" idiomatically takes no article, but this is an inference, not a verified transcription â please check the printed page directly.",
+               "globalIndex" : 7,
+               "options" : [
+                  "the",
+                  "a",
+                  "-"
+               ]
+            },
+            {
+               "explanation" : "same jumbling pattern as Q8 â source reads literally \"a) a -  b) the  c)\" with option C's content missing/blank in extraction. Reconstructed as A) a / B) the / C) - by inference only.",
+               "correctAnswer" : "-",
+               "promptText" : "Who is ______ girl by the door?",
+               "localNumber" : 9,
+               "options" : [
+                  "a",
+                  "the",
+                  "-"
+               ],
+               "globalIndex" : 8
+            },
+            {
+               "options" : [
+                  "the",
+                  "a",
+                  "-"
+               ],
+               "globalIndex" : 9,
+               "promptText" : "_______ Lake Balaton is not in Turkey.",
+               "explanation" : "source reads literally \"a) the  b) a -  c) ----\" (note the unexplained four-dash string attached to option C, distinct from the single \"-\" convention used elsewhere in this topic). Reconstructed as A) the / B) a / C) - by inference; the \"----\" could not be resolved and may indicate additional garbled content on the printed page.",
+               "correctAnswer" : "-",
+               "localNumber" : 10
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - Articles",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "title" : "Master Aptis Grammar â Articles",
+         "sourcePageEnd" : 55,
+         "skill" : "CORE",
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageStart" : 54,
+         "hasAnswerKey" : true
+      },
+      {
+         "skill" : "CORE",
+         "title" : "Master Aptis Grammar â Enough - Too Much",
+         "sourcePageEnd" : 56,
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "questions" : [
+            {
+               "promptText" : "Let's go somewhere else. There are ____________ people here.",
+               "options" : [
+                  "too many",
+                  "too much",
+                  "enough"
+               ],
+               "correctAnswer" : "too many",
+               "localNumber" : 1,
+               "globalIndex" : 0
+            },
+            {
+               "globalIndex" : 1,
+               "localNumber" : 2,
+               "options" : [
+                  "much",
+                  "little",
+                  "few"
+               ],
+               "correctAnswer" : "few",
+               "promptText" : "He used to be a lonely kid. He had ___________ friends."
+            },
+            {
+               "correctAnswer" : "a lot of",
+               "options" : [
+                  "a lots of",
+                  "a lot of",
+                  "few"
+               ],
+               "promptText" : "We've had _________ rain recently.",
+               "globalIndex" : 2,
+               "localNumber" : 3
+            },
+            {
+               "localNumber" : 4,
+               "globalIndex" : 3,
+               "promptText" : "There __________ enough flowers in the garden.",
+               "options" : [
+                  "aren't",
+                  "don't",
+                  "isn't"
+               ],
+               "correctAnswer" : "aren't"
+            },
+            {
+               "localNumber" : 5,
+               "globalIndex" : 4,
+               "options" : [
+                  "much",
+                  "many",
+                  "a lot of"
+               ],
+               "correctAnswer" : "a lot of",
+               "promptText" : "My father is a pensioner so he has _________ free time."
+            },
+            {
+               "promptText" : "How many children do you have? ________.",
+               "options" : [
+                  "Any.",
+                  "None.",
+                  "A lot of."
+               ],
+               "correctAnswer" : "None.",
+               "globalIndex" : 5,
+               "localNumber" : 6
+            },
+            {
+               "globalIndex" : 6,
+               "localNumber" : 7,
+               "correctAnswer" : "a few",
+               "options" : [
+                  "much",
+                  "few",
+                  "a few"
+               ],
+               "promptText" : "I think I made __________ mistakes in the letter."
+            },
+            {
+               "globalIndex" : 7,
+               "localNumber" : 8,
+               "options" : [
+                  "plenty",
+                  "plenty of",
+                  "no"
+               ],
+               "correctAnswer" : "plenty of",
+               "promptText" : "There's no need to hurry. We have ___________ time."
+            },
+            {
+               "localNumber" : 9,
+               "globalIndex" : 8,
+               "promptText" : "He isn't old _______ to understand.",
+               "options" : [
+                  "enough",
+                  "too many",
+                  "much"
+               ],
+               "correctAnswer" : "enough"
+            },
+            {
+               "promptText" : "We have ___________ work.",
+               "correctAnswer" : "much too",
+               "options" : [
+                  "much too",
+                  "too many",
+                  "too much"
+               ],
+               "globalIndex" : 9,
+               "localNumber" : 10
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - Enough - Too Much",
+         "topicName" : "Enough - Too Much",
+         "hasAnswerKey" : true,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageStart" : 55
+      },
+      {
+         "skill" : "CORE",
+         "title" : "Master Aptis Grammar â Past Simple and Present Perfect",
+         "sourcePageEnd" : 57,
+         "questions" : [
+            {
+               "globalIndex" : 0,
+               "localNumber" : 1,
+               "options" : [
+                  "have you been",
+                  "were you",
+                  "you have been"
+               ],
+               "correctAnswer" : "have you been",
+               "promptText" : "\"How long _________ at university?\" \"I started two years ago and I'm in my third year now.\""
+            },
+            {
+               "options" : [
+                  "did you leave",
+                  "you left",
+                  "have you left"
+               ],
+               "correctAnswer" : "did you leave",
+               "promptText" : "What year _________ London?",
+               "globalIndex" : 1,
+               "localNumber" : 2
+            },
+            {
+               "globalIndex" : 2,
+               "localNumber" : 3,
+               "promptText" : "I __________ a girl like you.",
+               "correctAnswer" : "have never seen",
+               "options" : [
+                  "have never seen",
+                  "never have seen",
+                  "never saw"
+               ]
+            },
+            {
+               "promptText" : "We haven't seen each other _______ we left school.",
+               "correctAnswer" : "since",
+               "options" : [
+                  "for",
+                  "since",
+                  "never"
+               ],
+               "globalIndex" : 3,
+               "localNumber" : 4
+            },
+            {
+               "globalIndex" : 4,
+               "localNumber" : 5,
+               "correctAnswer" : "felt",
+               "options" : [
+                  "feel",
+                  "felt",
+                  "fell"
+               ],
+               "promptText" : "Have you ever _________ that your students love you?"
+            },
+            {
+               "localNumber" : 6,
+               "globalIndex" : 5,
+               "options" : [
+                  "for",
+                  "since",
+                  "-"
+               ],
+               "correctAnswer" : "for",
+               "promptText" : "I don't see my best friend very often but I've known her _________ 12 years."
+            },
+            {
+               "globalIndex" : 6,
+               "localNumber" : 7,
+               "options" : [
+                  "'ve rent",
+                  "rented",
+                  "'ve rented"
+               ],
+               "correctAnswer" : "rented",
+               "promptText" : "I __________ a car last week."
+            },
+            {
+               "globalIndex" : 7,
+               "localNumber" : 8,
+               "promptText" : "She _______ never been to America.",
+               "options" : [
+                  "has",
+                  "have",
+                  "was"
+               ],
+               "correctAnswer" : "has"
+            },
+            {
+               "globalIndex" : 8,
+               "localNumber" : 9,
+               "promptText" : "They _________ in that house since their son was born.",
+               "correctAnswer" : "have lived",
+               "options" : [
+                  "live",
+                  "lived",
+                  "have lived"
+               ]
+            },
+            {
+               "promptText" : "I have been a member of the Rotary Club since __________.",
+               "options" : [
+                  "a year",
+                  "my last birthday",
+                  "a long time"
+               ],
+               "correctAnswer" : "my last birthday",
+               "localNumber" : 10,
+               "globalIndex" : 9
+            }
+         ],
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "sourceSection" : "Master Aptis Grammar - Past Simple and Present Perfect",
+         "topicName" : "Past Simple and Present Perfect",
+         "hasAnswerKey" : true,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageStart" : 56
+      },
+      {
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "sourcePageStart" : 57,
+         "hasAnswerKey" : true,
+         "skill" : "CORE",
+         "questions" : [
+            {
+               "promptText" : "My eyes were hurting. I __________ staring at the computer screen for hours.",
+               "options" : [
+                  "had been",
+                  "have been",
+                  "been"
+               ],
+               "correctAnswer" : "had been",
+               "globalIndex" : 0,
+               "localNumber" : 1
+            },
+            {
+               "correctAnswer" : "has been taking",
+               "options" : [
+                  "has taken",
+                  "has been taking",
+                  "had been taking"
+               ],
+               "promptText" : "His English is very good. He _____________ lessons since he was five.",
+               "localNumber" : 2,
+               "globalIndex" : 1
+            },
+            {
+               "promptText" : "Amy was late for work because there __________ a traffic jam on the way to work.",
+               "correctAnswer" : "had been",
+               "options" : [
+                  "was",
+                  "has been",
+                  "had been"
+               ],
+               "globalIndex" : 2,
+               "localNumber" : 3
+            },
+            {
+               "promptText" : "My mum called the firemen because someone _________ the rubbish bin on fire.",
+               "explanation" : "option B \"had setted\" is non-standard (\"set\" is an invariant past participle) â likely an intentional incorrect-form distractor rather than a typo, but flagging per instructions since it could also be a print error.",
+               "correctAnswer" : "had set",
+               "localNumber" : 4,
+               "options" : [
+                  "had set",
+                  "had setted",
+                  "have set"
+               ],
+               "globalIndex" : 3
+            },
+            {
+               "promptText" : "The roads were slippery. It had _________ snowing all morning.",
+               "correctAnswer" : "been",
+               "options" : [
+                  "-",
+                  "be",
+                  "been"
+               ],
+               "globalIndex" : 4,
+               "localNumber" : 5
+            },
+            {
+               "promptText" : "My sister had to cancel her ski trip because she _____________ her arm the day before.",
+               "correctAnswer" : "had broken",
+               "options" : [
+                  "broke",
+                  "had broke",
+                  "had broken"
+               ],
+               "localNumber" : 6,
+               "globalIndex" : 5
+            },
+            {
+               "promptText" : "My whole family got sunburnt because they _____________ put on any sun cream.",
+               "options" : [
+                  "didn't",
+                  "weren't",
+                  "haven't"
+               ],
+               "correctAnswer" : "didn't",
+               "globalIndex" : 6,
+               "localNumber" : 7
+            },
+            {
+               "localNumber" : 8,
+               "globalIndex" : 7,
+               "promptText" : "I almost didn't recognize him. He _________ a lot since I last ________ him.",
+               "options" : [
+                  "changed/saw",
+                  "had changed/saw",
+                  "changed/had seen"
+               ],
+               "correctAnswer" : "had changed/saw"
+            },
+            {
+               "promptText" : "They _______________ a very large house in Langkawi.",
+               "correctAnswer" : "had recently bought",
+               "options" : [
+                  "had recently bought",
+                  "had been buying",
+                  "have recently bought"
+               ],
+               "localNumber" : 9,
+               "globalIndex" : 8
+            },
+            {
+               "promptText" : "When the tests were done, the doctors __________ back to the patient.",
+               "options" : [
+                  "hurried",
+                  "hurry",
+                  "had hurried"
+               ],
+               "correctAnswer" : "hurried",
+               "globalIndex" : 9,
+               "localNumber" : 10
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - Narrative Tenses",
+         "topicName" : "Narrative Tenses",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "title" : "Master Aptis Grammar â Narrative Tenses",
+         "sourcePageEnd" : 58
+      },
+      {
+         "sourcePageStart" : 59,
+         "sourceDocument" : "Workbook + Answerbook A1-C1 (preguntas) + GRAMMAR ANSWERS KEY.pdf (respuestas, aportado por el usuario)",
+         "hasAnswerKey" : true,
+         "skill" : "CORE",
+         "questions" : [
+            {
+               "globalIndex" : 0,
+               "localNumber" : 1,
+               "promptText" : "The accommodation ___________ satisfactory.",
+               "options" : [
+                  "isn't",
+                  "aren't"
+               ],
+               "correctAnswer" : "isn't"
+            },
+            {
+               "localNumber" : 2,
+               "globalIndex" : 1,
+               "promptText" : "The news ______ brought to you by CNN.",
+               "options" : [
+                  "is",
+                  "are"
+               ],
+               "correctAnswer" : "is"
+            },
+            {
+               "localNumber" : 3,
+               "globalIndex" : 2,
+               "options" : [
+                  "furniture",
+                  "furnitures"
+               ],
+               "correctAnswer" : "furniture",
+               "promptText" : "My friend's got lovely _________ in her house."
+            },
+            {
+               "options" : [
+                  "advice",
+                  "advices",
+                  "piece of advice"
+               ],
+               "globalIndex" : 3,
+               "promptText" : "I can always count on my friend to give me a useful",
+               "explanation" : "the stem has no visible blank/underscore before the options â it reads \"...give me a useful\" and then jumps straight to \"a) advice b) advices c) piece of advice\", confirmed identical in both -layout and raw extraction (i.e., not a rendering artifact â the source page itself appears to be missing the blank line present in every other question in this document). Transcribed verbatim.",
+               "correctAnswer" : "piece of advice",
+               "localNumber" : 4
+            },
+            {
+               "globalIndex" : 4,
+               "localNumber" : 5,
+               "promptText" : "________ has arrested two suspects.",
+               "correctAnswer" : "A police",
+               "options" : [
+                  "The police",
+                  "A police",
+                  "Police"
+               ]
+            },
+            {
+               "correctAnswer" : "jeans",
+               "explanation" : "option C \"a pair of jean\" (singular \"jean\") looks like a typo for \"a pair of jeans\"; transcribed verbatim.",
+               "promptText" : "Teachers are not allowed to wear ________ to work.",
+               "localNumber" : 6,
+               "options" : [
+                  "a jeans",
+                  "jeans",
+                  "a pair of jean"
+               ],
+               "globalIndex" : 5
+            },
+            {
+               "localNumber" : 7,
+               "globalIndex" : 6,
+               "promptText" : "Your glasses _______ dirty. Can you see anything?",
+               "options" : [
+                  "are",
+                  "is",
+                  "have"
+               ],
+               "correctAnswer" : "are"
+            },
+            {
+               "options" : [
+                  "homeworks were",
+                  "homework was",
+                  "home work was"
+               ],
+               "correctAnswer" : "homework was",
+               "promptText" : "The ____________ very difficult last night.",
+               "globalIndex" : 7,
+               "localNumber" : 8
+            },
+            {
+               "localNumber" : 9,
+               "globalIndex" : 8,
+               "promptText" : "Athletics _____ my favourite sport.",
+               "options" : [
+                  "is",
+                  "are"
+               ],
+               "correctAnswer" : "is"
+            },
+            {
+               "promptText" : "I've got _________ good news about the online component.",
+               "correctAnswer" : "some",
+               "options" : [
+                  "a",
+                  "the",
+                  "some"
+               ],
+               "localNumber" : 10,
+               "globalIndex" : 9
+            }
+         ],
+         "sourceSection" : "Master Aptis Grammar - Countable, Uncountable and Plural Nouns",
+         "exerciseType" : "MULTIPLE_CHOICE",
+         "topicName" : "Countable, Uncountable and Plural Nouns",
+         "sourcePageEnd" : 59,
+         "title" : "Master Aptis Grammar â Countable, Uncountable and Plural Nouns"
+      }
+   ]
+}

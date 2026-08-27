@@ -1,0 +1,267 @@
+{
+  "exercises": [
+    {
+      "title": "Speaking Part 1 — Preguntas personales",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 1",
+      "exerciseType": "SPEAKING",
+      "sourceDocument": "Complete APTIS Guide",
+      "sourceSection": "Speaking Part 1",
+      "sourcePageStart": 26,
+      "sourcePageEnd": 26,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "How do you spend your free time?", "prepSeconds": 0, "recordSeconds": 30},
+        {"globalIndex": 1, "promptText": "How is your hometown?", "prepSeconds": 0, "recordSeconds": 30},
+        {"globalIndex": 2, "promptText": "What is your favorite food?", "prepSeconds": 0, "recordSeconds": 30},
+        {"globalIndex": 3, "promptText": "How is your family?", "prepSeconds": 0, "recordSeconds": 30}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Aula de clase)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Speaking Test I - Part 2 (imagen aportada por el usuario, 2026-08-27)",
+      "sourcePageStart": 6,
+      "sourcePageEnd": 6,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me?", "imageRef": "images/speaking/part2_description/description_1.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Tell me about a time when you laughed a lot.", "imageRef": "images/speaking/part2_description/description_1.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "Do people from different countries laugh at the same things?", "imageRef": "images/speaking/part2_description/description_1.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Casas junto al canal)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (formato fijo de Q1, p.27) + CERTISTEP (Q2/Q3 generadas por la app)",
+      "sourceSection": "Speaking Part 2 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me?", "imageRef": "images/speaking/part2_description/description_2.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Have you ever visited a place that was very different from where you live?", "imageRef": "images/speaking/part2_description/description_2.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "Do you think where people live affects how happy they are?", "imageRef": "images/speaking/part2_description/description_2.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Halloween)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (formato fijo de Q1, p.27) + CERTISTEP (Q2/Q3 generadas por la app)",
+      "sourceSection": "Speaking Part 2 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me?", "imageRef": "images/speaking/part2_description/description_3.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Do you celebrate any special festivals or traditions with your family?", "imageRef": "images/speaking/part2_description/description_3.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "Why do you think festivals and celebrations are important for a community?", "imageRef": "images/speaking/part2_description/description_3.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Comedor escolar)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (formato fijo de Q1, p.27) + CERTISTEP (Q2/Q3 generadas por la app)",
+      "sourceSection": "Speaking Part 2 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me?", "imageRef": "images/speaking/part2_description/description_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "What did you usually eat at school when you were a child?", "imageRef": "images/speaking/part2_description/description_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "Do you think school meals should be free for all students?", "imageRef": "images/speaking/part2_description/description_4.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Desfile de moda)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (formato fijo de Q1, p.27) + CERTISTEP (Q2/Q3 generadas por la app)",
+      "sourceSection": "Speaking Part 2 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_1.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Have you ever been to a fashion show or a similar big public event?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_1.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "How important is fashion to you in your everyday life?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_1.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Atasco de tráfico)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (formato fijo de Q1, p.27) + CERTISTEP (Q2/Q3 generadas por la app)",
+      "sourceSection": "Speaking Part 2 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_2.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Tell me about a time when you were stuck in heavy traffic.", "imageRef": "images/speaking/part2_personal_experience/personal_experience_2.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "What do you think cities could do to reduce traffic problems?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_2.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Examen)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (formato fijo de Q1, p.27) + CERTISTEP (Q2/Q3 generadas por la app)",
+      "sourceSection": "Speaking Part 2 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_3.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Tell me about a time when you took an important exam.", "imageRef": "images/speaking/part2_personal_experience/personal_experience_3.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "Do you think exams are a fair way to measure what students have learned?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_3.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Madre y bebé)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (formato fijo de Q1, p.27) + CERTISTEP (Q2/Q3 generadas por la app)",
+      "sourceSection": "Speaking Part 2 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Tell me about a time when you took care of a young child.", "imageRef": "images/speaking/part2_personal_experience/personal_experience_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "Do you think raising a family has become more difficult nowadays?", "imageRef": "images/speaking/part2_personal_experience/personal_experience_4.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 3 — Comparar imágenes (Mercado vs. centro comercial)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 3",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (estructura de Part 3, p.31-33) + CERTISTEP (preguntas generadas por la app)",
+      "sourceSection": "Speaking Part 3 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe and compare these two pictures for me?", "imageRef": "images/speaking/part3_comparison/comparison_1.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Which of these two places would you prefer to do your shopping in, and why?", "imageRef": "images/speaking/part3_comparison/comparison_1.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "Do you think traditional markets will disappear in the future?", "imageRef": "images/speaking/part3_comparison/comparison_1.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 3 — Comparar imágenes (Avión vs. metro)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 3",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (estructura de Part 3, p.31-33) + CERTISTEP (preguntas generadas por la app)",
+      "sourceSection": "Speaking Part 3 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe and compare these two pictures for me?", "imageRef": "images/speaking/part3_comparison/comparison_2.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Which of these two ways of travelling do you prefer, and why?", "imageRef": "images/speaking/part3_comparison/comparison_2.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "How do you think transport will change in the next twenty years?", "imageRef": "images/speaking/part3_comparison/comparison_2.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 3 — Comparar imágenes (Pueblo vs. ciudad)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 3",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (estructura de Part 3, p.31-33) + CERTISTEP (preguntas generadas por la app)",
+      "sourceSection": "Speaking Part 3 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe and compare these two pictures for me?", "imageRef": "images/speaking/part3_comparison/comparison_3.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Would you rather live in a place like the one in the first picture or the second one? Why?", "imageRef": "images/speaking/part3_comparison/comparison_3.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "What do you think are the biggest advantages of living in a big city?", "imageRef": "images/speaking/part3_comparison/comparison_3.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 3 — Comparar imágenes (Reunión en persona vs. móviles)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 3",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Complete APTIS Guide (estructura de Part 3, p.31-33) + CERTISTEP (preguntas generadas por la app)",
+      "sourceSection": "Speaking Part 3 - imagen aportada por el usuario (2026-08-27)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe and compare these two pictures for me?", "imageRef": "images/speaking/part3_comparison/comparison_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Which of these two situations is more similar to your own free time?", "imageRef": "images/speaking/part3_comparison/comparison_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "Do you think technology has made it harder for people to connect with each other?", "imageRef": "images/speaking/part3_comparison/comparison_4.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 1 — Preguntas personales (Mock Test II)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 1",
+      "exerciseType": "SPEAKING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Speaking Test II - Part 1",
+      "sourcePageStart": 9,
+      "sourcePageEnd": 9,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "How is your best friend.", "prepSeconds": 0, "recordSeconds": 30, "explanation": "Transcrito verbatim de la fuente, incl. el punto final en vez de interrogación."},
+        {"globalIndex": 1, "promptText": "How is your family", "prepSeconds": 0, "recordSeconds": 30, "explanation": "Transcrito verbatim de la fuente, sin signo de puntuación final."},
+        {"globalIndex": 2, "promptText": "What is your favorite food.", "prepSeconds": 0, "recordSeconds": 30, "explanation": "Transcrito verbatim de la fuente, incl. el punto final en vez de interrogación."}
+      ]
+    },
+    {
+      "title": "Speaking Part 2 — Describir una imagen (Mock Test II - familia)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 2",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Workbook + Answerbook A1-C1 (preguntas verbatim) + imagen aportada por el usuario",
+      "sourceSection": "Mock Speaking Test II - Part 2 (la imagen original no es extraíble del PDF; se usa una imagen ya aportada por el usuario, mismo tema familiar, a modo de sustituto)",
+      "sourcePageStart": 9,
+      "sourcePageEnd": 9,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Can you describe this picture in detail for me", "imageRef": "images/speaking/part2_personal_experience/personal_experience_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "Tell me about a time when you was in family.", "imageRef": "images/speaking/part2_personal_experience/personal_experience_4.png", "prepSeconds": 0, "recordSeconds": 45, "explanation": "Transcrito verbatim; \"you was in family\" es gramaticalmente incorrecto/ambiguo en la fuente."},
+        {"globalIndex": 2, "promptText": "Do you feel good spending time with your family??", "imageRef": "images/speaking/part2_personal_experience/personal_experience_4.png", "prepSeconds": 0, "recordSeconds": 45, "explanation": "Doble signo de interrogación transcrito verbatim de la fuente."}
+      ]
+    },
+    {
+      "title": "Speaking Part 3 — Comparar imágenes (Mock Test II - relaciones)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 3",
+      "exerciseType": "IMAGE_DESCRIPTION",
+      "sourceDocument": "Workbook + Answerbook A1-C1 (preguntas verbatim) + imagen aportada por el usuario",
+      "sourceSection": "Mock Speaking Test II - Part 3 (las imágenes originales no son extraíbles del PDF; se usa una imagen ya aportada por el usuario a modo de sustituto)",
+      "sourcePageStart": 10,
+      "sourcePageEnd": 10,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Describe what you see in the two pictures", "imageRef": "images/speaking/part3_comparison/comparison_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 1, "promptText": "How are the relationships between the people different?", "imageRef": "images/speaking/part3_comparison/comparison_4.png", "prepSeconds": 0, "recordSeconds": 45},
+        {"globalIndex": 2, "promptText": "What are the advantages of spending time with family compared to friends?", "imageRef": "images/speaking/part3_comparison/comparison_4.png", "prepSeconds": 0, "recordSeconds": 45}
+      ]
+    },
+    {
+      "title": "Speaking Part 4 — Desarrollo largo (Mock Test II)",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 4",
+      "exerciseType": "SPEAKING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Speaking Test II - Part 4",
+      "sourcePageStart": 11,
+      "sourcePageEnd": 11,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "1. Tell me about a memorable moment with your family. 2. How did you feel? 3. What do people usually do when they get in family?", "prepSeconds": 60, "recordSeconds": 120, "explanation": "Transcrito verbatim; \"when they get in family\" es una expresión no estándar en la fuente."}
+      ]
+    },
+    {
+      "title": "Speaking Part 4 — Desarrollo largo",
+      "skill": "SPEAKING",
+      "topicName": "Speaking Part 4",
+      "exerciseType": "SPEAKING",
+      "sourceDocument": "Complete APTIS Guide",
+      "sourceSection": "Speaking Part 4 - Ejemplo resuelto",
+      "sourcePageStart": 36,
+      "sourcePageEnd": 36,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "1. Tell us about a time when you felt alone. 2. Do you prefer to enjoy the time alone or with people? 3. Tell me ways to spend time alone.", "prepSeconds": 60, "recordSeconds": 120}
+      ]
+    }
+  ]
+}

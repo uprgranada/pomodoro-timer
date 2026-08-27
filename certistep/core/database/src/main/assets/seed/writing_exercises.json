@@ -1,0 +1,99 @@
+{
+  "exercises": [
+    {
+      "title": "Writing Part 1 — Preguntas personales",
+      "skill": "WRITING",
+      "topicName": "Writing Part 1",
+      "exerciseType": "WRITING",
+      "sourceDocument": "Complete APTIS Guide",
+      "sourceSection": "Writing Part 1",
+      "sourcePageStart": 42,
+      "sourcePageEnd": 42,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "What do you do?", "minWords": 1, "maxWords": 5},
+        {"globalIndex": 1, "promptText": "What is your favourite colour?", "minWords": 1, "maxWords": 5},
+        {"globalIndex": 2, "promptText": "What time do you get up?", "minWords": 1, "maxWords": 5},
+        {"globalIndex": 3, "promptText": "When is your birthday?", "minWords": 1, "maxWords": 5}
+      ]
+    },
+    {
+      "title": "Writing Part 2 — Pregunta sobre un club",
+      "skill": "WRITING",
+      "topicName": "Writing Part 2",
+      "exerciseType": "WRITING",
+      "sourceDocument": "Complete APTIS Guide",
+      "sourceSection": "Writing Part 2",
+      "sourcePageStart": 43,
+      "sourcePageEnd": 43,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Please tell us about what you use technology for most often and why.", "minWords": 20, "maxWords": 30},
+        {"globalIndex": 1, "promptText": "What is your favorite sport and why?", "minWords": 20, "maxWords": 30},
+        {"globalIndex": 2, "promptText": "Please, tell us what kind of movies you like.", "minWords": 20, "maxWords": 30}
+      ]
+    },
+    {
+      "title": "Writing Part 5 — Email formal",
+      "skill": "WRITING",
+      "topicName": "Writing Part 5",
+      "exerciseType": "WRITING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Writing Test I - Task 5",
+      "sourcePageStart": 27,
+      "sourcePageEnd": 27,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Now, write an email to the Customer Service Team, explaining your feelings about the notice and suggesting possible alternatives.", "minWords": 120, "maxWords": 150}
+      ]
+    },
+    {
+      "title": "Mock Writing Test II — Tareas 1-5 (Club de lectura)",
+      "skill": "WRITING",
+      "topicName": "Writing Part 1-5",
+      "exerciseType": "WRITING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Writing Test II",
+      "sourcePageStart": 28,
+      "sourcePageEnd": 31,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "MEMBERSHIP FORM: BOOK CLUB. Full name: ______", "minWords": 1, "maxWords": 6, "explanation": "Tarea 1 (formulario), campo 1 de 5. 3 minutos en total para todo el formulario."},
+        {"globalIndex": 1, "promptText": "MEMBERSHIP FORM: BOOK CLUB. Date of Birth (day month year): ______", "minWords": 1, "maxWords": 6},
+        {"globalIndex": 2, "promptText": "MEMBERSHIP FORM: BOOK CLUB. City / Town / Village: ______", "minWords": 1, "maxWords": 4},
+        {"globalIndex": 3, "promptText": "MEMBERSHIP FORM: BOOK CLUB. How much do you spend on books per year?", "minWords": 1, "maxWords": 6},
+        {"globalIndex": 4, "promptText": "MEMBERSHIP FORM: BOOK CLUB. What kind of books do you prefer to read? (da 3 ejemplos)", "minWords": 3, "maxWords": 10},
+        {"globalIndex": 5, "promptText": "You are a new member of the book club. Please tell us about the days and times you can come for meetings and books you would like to discuss.", "minWords": 20, "maxWords": 30, "explanation": "Tarea 2. 7 minutos."},
+        {"globalIndex": 6, "promptText": "You're talking to J. in the club chat room. J: \"Hi! I hear you are a new member of our club. I have been a member for about 6 months after my friend gave me a year's membership as a gift. Why did you join?\"", "minWords": 30, "maxWords": 40, "explanation": "Tarea 3, respuesta 1 de 3. 10 minutos en total para las 3 respuestas."},
+        {"globalIndex": 7, "promptText": "J: \"How do you feel about the club?\"", "minWords": 30, "maxWords": 40, "explanation": "Tarea 3, respuesta 2 de 3."},
+        {"globalIndex": 8, "promptText": "J: \"What do you think about the new meeting room?\"", "minWords": 30, "maxWords": 40, "explanation": "Tarea 3, respuesta 3 de 3."},
+        {"globalIndex": 9, "promptText": "Notice from the book club: \"We are sorry to tell you that from next month membership fees will go up by 20%. Also, we are starting renovation of the club meeting room and during the next month club meetings will be held in the back room of the bookshop every Monday from 18.00 to 20.00.\" Write an email to a friend. Write your feelings about the notice and suggest possible alternatives.", "minWords": 45, "maxWords": 55, "explanation": "Tarea 4. 10 minutos."},
+        {"globalIndex": 10, "promptText": "Now, write an email to the management, explaining your feelings about the notice and suggesting possible alternatives.", "minWords": 120, "maxWords": 150, "explanation": "Tarea 5. 20 minutos."}
+      ]
+    },
+    {
+      "title": "Practice Test 3 — Tareas 1-5 (Curso de japonés)",
+      "skill": "WRITING",
+      "topicName": "Writing Part 1-5",
+      "exerciseType": "WRITING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Practice Test 3",
+      "sourcePageStart": 32,
+      "sourcePageEnd": 35,
+      "hasAnswerKey": false,
+      "questions": [
+        {"globalIndex": 0, "promptText": "CONVERSATIONAL JAPANESE COURSE – REGISTRATION FORM. Full name: ______", "minWords": 1, "maxWords": 6, "explanation": "Tarea 1 (formulario), campo 1 de 5. 3 minutos en total para todo el formulario."},
+        {"globalIndex": 1, "promptText": "CONVERSATIONAL JAPANESE COURSE – REGISTRATION FORM. Date of Birth (day month year): ______", "minWords": 1, "maxWords": 6},
+        {"globalIndex": 2, "promptText": "CONVERSATIONAL JAPANESE COURSE – REGISTRATION FORM. City / Town / Village: ______", "minWords": 1, "maxWords": 4},
+        {"globalIndex": 3, "promptText": "CONVERSATIONAL JAPANESE COURSE – REGISTRATION FORM. First language: ______", "minWords": 1, "maxWords": 4},
+        {"globalIndex": 4, "promptText": "CONVERSATIONAL JAPANESE COURSE – REGISTRATION FORM. Reason for studying Japanese (da 3 ejemplos)", "minWords": 3, "maxWords": 10},
+        {"globalIndex": 5, "promptText": "NEW STUDENT FORM. Please tell us the days and times you can come as well as topics you would like to discuss.", "minWords": 20, "maxWords": 30, "explanation": "Tarea 2. 7 minutos."},
+        {"globalIndex": 6, "promptText": "You're talking to J, an old student, in the chat room. J: \"Hi! Are you our new student? I started three months ago because I want to go to work in Japan. Why are you studying Japanese?\"", "minWords": 30, "maxWords": 40, "explanation": "Tarea 3, respuesta 1 de 3. 10 minutos en total para las 3 respuestas."},
+        {"globalIndex": 7, "promptText": "J: \"What do you think about the course?\"", "minWords": 30, "maxWords": 40, "explanation": "Tarea 3, respuesta 2 de 3."},
+        {"globalIndex": 8, "promptText": "J: \"How do you feel about the fact that there are 25 people on the course now? There were only 15 when I started.\"", "minWords": 30, "maxWords": 40, "explanation": "Tarea 3, respuesta 3 de 3."},
+        {"globalIndex": 9, "promptText": "Notice from the language school: \"We are sorry to inform you that from next month the course fee will go up by 15%. We also have to change the time of lessons: now they will be held every Tuesday and Friday from 14.00 to 16.00.\" Write an email to a fellow-student. Write your feelings about the notice and suggest possible alternatives.", "minWords": 45, "maxWords": 55, "explanation": "Tarea 4. 10 minutos."},
+        {"globalIndex": 10, "promptText": "Now, write an email to the language school management, explaining your feelings about the notice and suggesting possible alternatives.", "minWords": 120, "maxWords": 150, "explanation": "Tarea 5. 20 minutos."}
+      ]
+    }
+  ]
+}

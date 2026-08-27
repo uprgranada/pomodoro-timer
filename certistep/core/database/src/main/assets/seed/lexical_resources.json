@@ -1,0 +1,59 @@
+{
+  "phrasalVerbs": [
+    {"text": "Pin down", "meaning": "Determinar", "formalEquivalent": "Ascertain", "example": "It is important to ascertain the reasons...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "Bring along", "meaning": "Acarrear/traer consigo", "formalEquivalent": "Lead to", "example": "If we continue throwing plastic, it will bring along the rise of sea level.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "Go through", "meaning": "Sufrir/soportar", "formalEquivalent": "Endure", "example": "Women have always gone through so much when...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "Come to", "meaning": "Se trata de", "formalEquivalent": "On the issue of", "example": "...when it comes to global warming...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "Come up with", "meaning": "Inventarse/idear", "formalEquivalent": "Put together", "example": "We need to come up with a plan to address...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "Point out", "meaning": "Señalar", "example": "I must point out...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "Figure out", "meaning": "Resolver/averiguar", "example": "We need to figure out how to make people...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "Carry out", "meaning": "Llevar a cabo", "formalEquivalent": "Conduct", "example": "The government is supposed to be carrying out a plan...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "To start with", "meaning": "Para empezar", "formalEquivalent": "To get started", "example": "To start with, I will mention the disheartening situation...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+    {"text": "To sum up", "meaning": "Para resumir", "example": "To sum up, global warming is a growing problem...", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (basic)", "sourcePage": "129"},
+
+    {"text": "Turn into", "meaning": "Convertirse", "example": "They want to turn the offices into apartments.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, TURN)", "sourcePage": "134"},
+    {"text": "Turn up", "meaning": "Aparecer/llegar", "example": "Angela turned up late again.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, TURN)", "sourcePage": "134"},
+    {"text": "Turn out", "meaning": "Resultar ser, acabar siendo", "example": "I'm sure it will all turn out well in the end.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, TURN)", "sourcePage": "134"},
+    {"text": "Turn down", "meaning": "Rechazar", "example": "The salary was not good, so I turned down the promotion.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, TURN)", "sourcePage": "134"},
+    {"text": "Look up", "meaning": "Buscar información en una fuente", "example": "I'll look that word up in a dictionary.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, LOOK)", "sourcePage": "134"},
+    {"text": "Look forward to", "meaning": "Esperar con ganas", "example": "I look forward to celebrating my bday.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, LOOK)", "sourcePage": "134"},
+    {"text": "Look after", "meaning": "Cuidar", "example": "Can you look after my plants while I am away on holidays?", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, LOOK)", "sourcePage": "134"},
+    {"text": "Take up", "meaning": "Empezar a hacer algo/apuntarse", "example": "Cristina has taken up Pilates.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, TAKE)", "sourcePage": "134"},
+    {"text": "Take after", "meaning": "Parecerse a", "example": "You really take after your father.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, TAKE)", "sourcePage": "134"},
+    {"text": "Take off", "meaning": "Despegar / quitarse ropa", "example": "The plane will take off in 5 minutes, so fasten your seatbelts.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, TAKE)", "sourcePage": "134"},
+
+    {"text": "Run out of", "meaning": "Quedarse sin algo", "example": "I need to go to the shop, we've run out of milk.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, RUN)", "sourcePage": "135"},
+    {"text": "Run into", "meaning": "Encontrarse con alguien", "example": "I ran into Maria the other day, she looks amazing.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, RUN)", "sourcePage": "135"},
+    {"text": "Cut down on", "meaning": "Reducir el consumo de algo", "example": "We really need to cut down on the amount of meat we eat.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, CUT)", "sourcePage": "135"},
+    {"text": "Call off", "meaning": "Anular, cancelar", "example": "The meeting was called off because of the rain.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, CALL)", "sourcePage": "135"},
+    {"text": "Pick up", "meaning": "Recoger / aprender una habilidad", "example": "Can you pick me up at 3pm?", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, PICK)", "sourcePage": "135"},
+
+    {"text": "Keep up with", "meaning": "Mantenerse informado", "example": "You need to keep up with the news.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, KEEP)", "sourcePage": "136"},
+    {"text": "Come across", "meaning": "Encontrarse con algo", "example": "He came across some old trousers in the closet.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, COME)", "sourcePage": "136"},
+    {"text": "Put off", "meaning": "Posponer / disuadir", "example": "The meeting was put off because of the rain.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, PUT)", "sourcePage": "136"},
+    {"text": "Put on", "meaning": "Engordar / ponerse ropa", "example": "Which shoes are you going to put on?", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, PUT)", "sourcePage": "136"},
+    {"text": "Bring up", "meaning": "Sacar un tema / criar", "example": "I will bring the matter up at the next meeting.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, BRING)", "sourcePage": "136"},
+
+    {"text": "Set up", "meaning": "Fundar o crear una empresa", "example": "English Coaching was set up in 2018.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, SET)", "sourcePage": "137"},
+    {"text": "Give up", "meaning": "Rendirse o dejar de hacer algo", "example": "I gave up my job last year.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, GIVE)", "sourcePage": "137"},
+    {"text": "Find out", "meaning": "Averiguar/descubrir/enterarse", "example": "We may never find out the truth about what happened.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, FIND)", "sourcePage": "137"},
+    {"text": "Work out", "meaning": "Hacer deporte / funcionar bien", "example": "I hope your new job works out.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, WORK)", "sourcePage": "137"},
+
+    {"text": "Get by", "meaning": "Ir tirando, apañárselas", "example": "How can he get by on so little money?", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, GET)", "sourcePage": "138"},
+    {"text": "Get on with", "meaning": "Llevarse bien", "example": "I don't get on well with my sister.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, GET)", "sourcePage": "138"},
+    {"text": "Get rid of", "meaning": "Deshacerse de", "example": "We got rid of our unwelcome guests by saying we had to go to bed.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, GET)", "sourcePage": "138"},
+    {"text": "Fall behind", "meaning": "Quedarse atrás", "example": "I've fallen behind on the mortgage payments.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, FALL)", "sourcePage": "138"},
+    {"text": "Catch up", "meaning": "Ponerse al día", "example": "We should grab a coffee some day and catch up.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, CATCH)", "sourcePage": "138"},
+
+    {"text": "Make up", "meaning": "Inventarse algo / hacer las paces", "example": "Did you make that story up? I am sure she didn't do it.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, MAKE)", "sourcePage": "139"},
+    {"text": "Pass away", "meaning": "Morir", "example": "Many people passed away because of COVID-19.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, PASS)", "sourcePage": "139"},
+    {"text": "Sign up", "meaning": "Apuntarse, registrarse", "example": "If you don't sign up you can't log in.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, SIGN)", "sourcePage": "139"},
+    {"text": "Show off", "meaning": "Fanfarronear", "example": "He's always showing off to his classmates.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Phrasal Verbs (avanzado, SHOW)", "sourcePage": "139"}
+  ],
+  "idioms": [
+    {"text": "Facts speak for themselves", "meaning": "Hechos hablan por sí solos", "example": "Yet, facts speak for themselves.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Idioms", "sourcePage": "132"},
+    {"text": "Speak volumes", "meaning": "Algo habla por sí mismo", "formalEquivalent": "Self-evident facts", "example": "Yet, their ways of coping with maternity speaks volumes.", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Idioms", "sourcePage": "132"},
+    {"text": "It is on the tip of my tongue", "meaning": "Lo tengo en la punta de la lengua (útil en Speaking cuando te quedas en blanco)", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Idioms", "sourcePage": "132"},
+    {"text": "I've gone blank", "meaning": "Me he quedado en blanco (útil en Speaking cuando te quedas en blanco)", "sourceDocument": "Essential Grammar A1-C1", "sourceSection": "Extras - Idioms", "sourcePage": "132"}
+  ]
+}

@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Theme.Certistep" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.Certistep.Splash" parent="Theme.Certistep">
+        <item name="android:windowBackground">@color/certistep_splash_background</item>
+        <item name="android:statusBarColor">@color/certistep_splash_background</item>
+    </style>
+
+</resources>

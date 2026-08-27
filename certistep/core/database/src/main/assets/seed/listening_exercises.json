@@ -1,0 +1,447 @@
+{
+  "exercises": [
+    {
+      "title": "Listening Test 1 — Part 1",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 1",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 1 - Part 1",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 1, "globalIndex": 0, "audioRef": "audio/listening/test1/part1/T01_part1_Track01.mp3", "promptText": "You overhear a woman recommending a campsite. Why does she recommend it?", "options": ["It's close to tourist attractions.", "It's in an area of natural beauty.", "It has a wide range of facilities."]},
+        {"localNumber": 2, "globalIndex": 1, "audioRef": "audio/listening/test1/part1/T01_part1_Track02.mp3", "promptText": "You overhear two friends talking about global warming. How does the girl feel about it?", "options": ["pessimistic about the future", "surprised at the effects it's having", "unconvinced that there's a problem"]},
+        {"localNumber": 3, "globalIndex": 2, "audioRef": "audio/listening/test1/part1/T01_part1_Track03.mp3", "promptText": "You overhear a young couple talking about moving to the country. Why does the man object to the idea?", "options": ["He wouldn't be able to work there.", "He'd miss the facilities of the city.", "He wouldn't be near to his friends."]},
+        {"localNumber": 4, "globalIndex": 3, "audioRef": "audio/listening/test1/part1/T01_part1_Track04.mp3", "promptText": "You hear a part of a radio programme about food. Why should listeners call the programme?", "options": ["to take part in a recipe competition", "to find out about a cookery course", "to ask questions about cooking"]},
+        {"localNumber": 5, "globalIndex": 4, "audioRef": "audio/listening/test1/part1/T01_part1_Track05.mp3", "promptText": "You hear the beginning of a programme about college canteens. What point is being made about them?", "options": ["The choice of food has improved.", "Students like the food on offer there.", "Teachers complain about the quality of the food."]},
+        {"localNumber": 6, "globalIndex": 5, "audioRef": "audio/listening/test1/part1/T01_part1_Track06.mp3", "promptText": "You hear a young woman talking about her career. Why did she accept a job in a bookshop?", "options": ["She needed a steady income.", "She thought it would be enjoyable.", "She hoped to improve certain skills."]},
+        {"localNumber": 7, "globalIndex": 6, "audioRef": "audio/listening/test1/part1/T01_part1_Track07.mp3", "promptText": "You hear part of a programme about a clothes designer. What does the woman like about the clothes he designs?", "options": ["They are practical.", "They are colourful.", "They are original."]},
+        {"localNumber": 8, "globalIndex": 7, "audioRef": "audio/listening/test1/part1/T01_part1_Track08.mp3", "promptText": "You overhear a discussion about the sport of snow-kiting. What does the man say about it?", "options": ["It's easier to learn than other winter sports.", "It's more dangerous than other winter sports.", "It requires less equipment than other winter sports."]}
+      ]
+    },
+    {
+      "title": "Listening Test 1 — Part 2",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 2",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 1 - Part 2",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 9, "globalIndex": 0, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "To achieve his record, Michael had to sail a total of (9)____________ kilometres without any help."},
+        {"localNumber": 10, "globalIndex": 1, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "Michael helped to design his boat which was called (10)___________ ."},
+        {"localNumber": 11, "globalIndex": 2, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "Michael and his father were concerned in case any (11) __________ came too close to them."},
+        {"localNumber": 12, "globalIndex": 3, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "All the food that Michael took on his voyage was in (12) _______ bought at the supermarket."},
+        {"localNumber": 13, "globalIndex": 4, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "The type of food which Michael missed most on the trip was (13) ________ ."},
+        {"localNumber": 14, "globalIndex": 5, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "Michael enjoyed using his (14) __________ to keep track of what his father was doing."},
+        {"localNumber": 15, "globalIndex": 6, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "Michael's favourite pastimes on the boat were using his sister's (15) ________ and reading."},
+        {"localNumber": 16, "globalIndex": 7, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "Michael got a fright when a (16) _______ landed on him."},
+        {"localNumber": 17, "globalIndex": 8, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "The name of the charity that Michael is raising funds for is (17) ________ ."},
+        {"localNumber": 18, "globalIndex": 9, "audioRef": "audio/listening/test1/part2/T01_part2_Track09.mp3", "promptText": "When Michael sails round the world, he plans to take (18) ________ with him in case he feels homesick."}
+      ]
+    },
+    {
+      "title": "Listening Test 1 — Part 3",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 3",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 1 - Part 3",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 19, "globalIndex": 0, "audioRef": "audio/listening/test1/part3/FCE_PractiseTestsPlus_test01_part3.mp3", "promptText": "Speaker 1", "options": ["A) It helped me to renew my enthusiasm for cooking.", "B) It taught me how to use the latest kitchen equipment.", "C) It took into account the fact that I wasn't a beginner.", "D) It required me to do things rather than just watch.", "E) It gave me skills I wish I'd acquired earlier in life.", "F) It included an unexpected search for ingredients."]},
+        {"localNumber": 20, "globalIndex": 1, "audioRef": "audio/listening/test1/part3/FCE_PractiseTestsPlus_test01_part3.mp3", "promptText": "Speaker 2", "options": ["A) It helped me to renew my enthusiasm for cooking.", "B) It taught me how to use the latest kitchen equipment.", "C) It took into account the fact that I wasn't a beginner.", "D) It required me to do things rather than just watch.", "E) It gave me skills I wish I'd acquired earlier in life.", "F) It included an unexpected search for ingredients."]},
+        {"localNumber": 21, "globalIndex": 2, "audioRef": "audio/listening/test1/part3/FCE_PractiseTestsPlus_test01_part3.mp3", "promptText": "Speaker 3", "options": ["A) It helped me to renew my enthusiasm for cooking.", "B) It taught me how to use the latest kitchen equipment.", "C) It took into account the fact that I wasn't a beginner.", "D) It required me to do things rather than just watch.", "E) It gave me skills I wish I'd acquired earlier in life.", "F) It included an unexpected search for ingredients."]},
+        {"localNumber": 22, "globalIndex": 3, "audioRef": "audio/listening/test1/part3/FCE_PractiseTestsPlus_test01_part3.mp3", "promptText": "Speaker 4", "options": ["A) It helped me to renew my enthusiasm for cooking.", "B) It taught me how to use the latest kitchen equipment.", "C) It took into account the fact that I wasn't a beginner.", "D) It required me to do things rather than just watch.", "E) It gave me skills I wish I'd acquired earlier in life.", "F) It included an unexpected search for ingredients."]},
+        {"localNumber": 23, "globalIndex": 4, "audioRef": "audio/listening/test1/part3/FCE_PractiseTestsPlus_test01_part3.mp3", "promptText": "Speaker 5", "options": ["A) It helped me to renew my enthusiasm for cooking.", "B) It taught me how to use the latest kitchen equipment.", "C) It took into account the fact that I wasn't a beginner.", "D) It required me to do things rather than just watch.", "E) It gave me skills I wish I'd acquired earlier in life.", "F) It included an unexpected search for ingredients."]}
+      ]
+    },
+    {
+      "title": "Listening Test 1 — Part 4",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 4",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 1 - Part 4",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 24, "globalIndex": 0, "audioRef": "audio/listening/test1/part4/T01_part4_Track11.ogg", "promptText": "What helped Pamela to decide to become a fashion designer?", "options": ["working as an assistant in a fashion shop", "doing research into the fashion industry", "attending a course on fashion design"]},
+        {"localNumber": 25, "globalIndex": 1, "audioRef": "audio/listening/test1/part4/T01_part4_Track11.ogg", "promptText": "What does Pamela say about having a degree in fashion?", "options": ["It's essential for promotion.", "It's evidence of your ability.", "It guarantees you a better income."]},
+        {"localNumber": 26, "globalIndex": 2, "audioRef": "audio/listening/test1/part4/T01_part4_Track11.ogg", "promptText": "Pamela says that when starting your own fashion label, it's most important to", "options": ["enjoy the creative process.", "contact shops that might sell it.", "have a business plan."]},
+        {"localNumber": 27, "globalIndex": 3, "audioRef": "audio/listening/test1/part4/T01_part4_Track11.ogg", "promptText": "Where does Pamela usually find inspiration for her fashion designs?", "options": ["in the work of other designers", "in the styles of other countries", "in the clothes her friends wear"]},
+        {"localNumber": 28, "globalIndex": 4, "audioRef": "audio/listening/test1/part4/T01_part4_Track11.ogg", "promptText": "What aspect of her work does Pamela find most difficult to deal with?", "options": ["the pressure to meet deadlines", "the failure of some of her designs", "the need to attend fashion shows"]},
+        {"localNumber": 29, "globalIndex": 5, "audioRef": "audio/listening/test1/part4/T01_part4_Track11.ogg", "promptText": "According to Pamela, successful designers need to be able to", "options": ["predict future fashions.", "recognise all past styles.", "get their designs published."]},
+        {"localNumber": 30, "globalIndex": 6, "audioRef": "audio/listening/test1/part4/T01_part4_Track11.ogg", "promptText": "What advice does Pamela have for people who want a career in fashion?", "options": ["Be aware of the options available.", "Don't be afraid of sudden fame.", "Learn from your own errors."]}
+      ]
+    },
+    {
+      "title": "Listening Test 2 — Part 1",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 1",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 2 - Part 1 (7 situaciones, no 8 como en el resto de tests — la propia fuente solo trae 7 en este test; falta además el audio de la pregunta 6, ver explanation)",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 1, "globalIndex": 0, "audioRef": "audio/listening/test2/part1/T02_part1_Track12.mp3", "promptText": "You hear a man talking about a ceramics course he attended. What aspect of the course did he find unsatisfactory?", "options": ["the level of support from the staff", "the quality of the materials", "the cost for students"]},
+        {"localNumber": 2, "globalIndex": 1, "audioRef": "audio/listening/test2/part1/T02_part1_Track13.mp3", "promptText": "On a radio programme, you hear some information about a future guest. What will he be talking about?", "options": ["organising a mountain holiday", "learning mountain-climbing skills", "buying mountaineering equipment"]},
+        {"localNumber": 3, "globalIndex": 2, "audioRef": "audio/listening/test2/part1/T02_part1_Track14.mp3", "promptText": "You hear part of a talk about how to look fit and healthy. What is the speaker's advice?", "options": ["check your weight regularly", "build up your muscles", "avoid certain foods"]},
+        {"localNumber": 4, "globalIndex": 3, "audioRef": "audio/listening/test2/part1/T02_part1_Track15.mp3", "promptText": "You overhear two college students talking about applying for a weekend job. What do they agree about?", "options": ["It would be an enjoyable thing to do.", "It would be useful experience for the future.", "It would help them with their college expenses."]},
+        {"localNumber": 5, "globalIndex": 4, "audioRef": "audio/listening/test2/part1/T02_part1_Track16.mp3", "promptText": "You overhear two people talking about transport. Why has the woman decided to use a bike instead of a car?", "options": ["She hopes the exercise will improve her health.", "She is concerned about the environment.", "She can no longer afford the cost."]},
+        {"localNumber": 6, "globalIndex": 5, "promptText": "On the radio, you hear a woman talking about a sport. What is she doing?", "options": ["explaining something to us", "warning us about something", "recommending something to us"], "explanation": "[REVIEW REQUIRED: falta el archivo de audio de esta pregunta en el material aportado por el usuario — la numeración de pistas salta de Track16 a Track18, sin Track17. No se sustituyó por ningún otro audio ni se inventó uno; queda como pregunta de solo texto.]"},
+        {"localNumber": 7, "globalIndex": 6, "audioRef": "audio/listening/test2/part1/T02_part1_Track18.mp3", "promptText": "You hear the weather forecast on the radio. How will the weather change tomorrow?", "options": ["It will get colder.", "It will get sunnier.", "It will get windier."]}
+      ]
+    },
+    {
+      "title": "Listening Test 2 — Part 2",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 2",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 2 - Part 2",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 9, "globalIndex": 0, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "The head of the Loch Ness Monster has been compared to that of a (9)____________ ."},
+        {"localNumber": 10, "globalIndex": 1, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "The first published photographic image of the monster is known as the (10)___________ picture."},
+        {"localNumber": 11, "globalIndex": 2, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "People argued that a picture taken in 1960 actually showed a (11) __________ but experts have proved them wrong."},
+        {"localNumber": 12, "globalIndex": 3, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "Tim Dinsdale realised that most monster sightings occurred on days when the weather was (12) _______ ."},
+        {"localNumber": 13, "globalIndex": 4, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "Most eyewitnesses say they have no interest in getting (13) ________ when they report their sightings."},
+        {"localNumber": 14, "globalIndex": 5, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "In 1968, an underwater investigation used sonar equipment instead of (14) __________ to try and find the monster."},
+        {"localNumber": 15, "globalIndex": 6, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "An attempt to find the monster by using a (15) ________ failed in 1969 because the Loch Ness water is so dirty."},
+        {"localNumber": 16, "globalIndex": 7, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "The idea of using a group of (16) _______ to help with the search proved to be too complicated."},
+        {"localNumber": 17, "globalIndex": 8, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "Dr Rines' underwater picture of 1972 seemed to show the (17) ________ of a large sea animal."},
+        {"localNumber": 18, "globalIndex": 9, "audioRef": "audio/listening/test2/part2/T02_part2_Track20.mp3", "promptText": "The aim of the latest research project is to study all the (18) ______and ______ living in Loch Ness."}
+      ]
+    },
+    {
+      "title": "Listening Test 2 — Part 3",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 3",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 2 - Part 3",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 19, "globalIndex": 0, "audioRef": "audio/listening/test2/part3/T02_part3_Track21.mp3", "promptText": "Speaker 1", "options": ["A) The performers got a better reception than they deserved.", "B) These musicians are at their best in live performances.", "C) The concert improved after a disappointing beginning.", "D) I enjoyed the band's choice of material for the concert.", "E) I'd like to have seen more bands for the price I paid.", "F) I was pleased the concert was raising money for a good cause."]},
+        {"localNumber": 20, "globalIndex": 1, "audioRef": "audio/listening/test2/part3/T02_part3_Track21.mp3", "promptText": "Speaker 2", "options": ["A) The performers got a better reception than they deserved.", "B) These musicians are at their best in live performances.", "C) The concert improved after a disappointing beginning.", "D) I enjoyed the band's choice of material for the concert.", "E) I'd like to have seen more bands for the price I paid.", "F) I was pleased the concert was raising money for a good cause."]},
+        {"localNumber": 21, "globalIndex": 2, "audioRef": "audio/listening/test2/part3/T02_part3_Track21.mp3", "promptText": "Speaker 3", "options": ["A) The performers got a better reception than they deserved.", "B) These musicians are at their best in live performances.", "C) The concert improved after a disappointing beginning.", "D) I enjoyed the band's choice of material for the concert.", "E) I'd like to have seen more bands for the price I paid.", "F) I was pleased the concert was raising money for a good cause."]},
+        {"localNumber": 22, "globalIndex": 3, "audioRef": "audio/listening/test2/part3/T02_part3_Track21.mp3", "promptText": "Speaker 4", "options": ["A) The performers got a better reception than they deserved.", "B) These musicians are at their best in live performances.", "C) The concert improved after a disappointing beginning.", "D) I enjoyed the band's choice of material for the concert.", "E) I'd like to have seen more bands for the price I paid.", "F) I was pleased the concert was raising money for a good cause."]},
+        {"localNumber": 23, "globalIndex": 4, "audioRef": "audio/listening/test2/part3/T02_part3_Track21.mp3", "promptText": "Speaker 5", "options": ["A) The performers got a better reception than they deserved.", "B) These musicians are at their best in live performances.", "C) The concert improved after a disappointing beginning.", "D) I enjoyed the band's choice of material for the concert.", "E) I'd like to have seen more bands for the price I paid.", "F) I was pleased the concert was raising money for a good cause."]}
+      ]
+    },
+    {
+      "title": "Listening Test 2 — Part 4",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 4",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 2 - Part 4",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 24, "globalIndex": 0, "audioRef": "audio/listening/test2/part4/T02_part4_Track22.ogg", "promptText": "According to Patrick, what worries people most when they take a balloon trip?", "options": ["how far the wind will take them", "whether they will hit some obstacle", "what the experience of landing will be like"]},
+        {"localNumber": 25, "globalIndex": 1, "audioRef": "audio/listening/test2/part4/T02_part4_Track22.ogg", "promptText": "Why does Patrick recommend joining the ground crew?", "options": ["It's the best way of learning about balloons.", "It provides some experience of flying a balloon.", "It can be a fun way of earning extra income."]},
+        {"localNumber": 26, "globalIndex": 2, "audioRef": "audio/listening/test2/part4/T02_part4_Track22.ogg", "promptText": "What makes the job of the ground crew particularly difficult?", "options": ["poor communication with the pilot", "unpredictable weather conditions", "the nervousness of the passengers"]},
+        {"localNumber": 27, "globalIndex": 3, "audioRef": "audio/listening/test2/part4/T02_part4_Track22.ogg", "promptText": "Patrick says that all members of the ground crew must", "options": ["be physically strong.", "have good social skills.", "know their area well."]},
+        {"localNumber": 28, "globalIndex": 4, "audioRef": "audio/listening/test2/part4/T02_part4_Track22.ogg", "promptText": "Patrick finds it unsatisfactory when new crew members", "options": ["fail to cooperate with each other.", "distract him with unnecessary questions.", "don't accept the way things should be done."]},
+        {"localNumber": 29, "globalIndex": 5, "audioRef": "audio/listening/test2/part4/T02_part4_Track22.ogg", "promptText": "What does Patrick say about balloon competitions?", "options": ["It is often difficult to determine who has won.", "The finishing target area is often unmarked.", "Some competitors are requesting clearer rules."]},
+        {"localNumber": 30, "globalIndex": 6, "audioRef": "audio/listening/test2/part4/T02_part4_Track22.ogg", "promptText": "Patrick thinks his particular skills as a pilot result from", "options": ["the way in which he was trained.", "the fact that he's adventurous by nature.", "the amount of experience he has."]}
+      ]
+    },
+    {
+      "title": "Listening Test 3 — Part 1",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 1",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 3 - Part 1",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 1, "globalIndex": 0, "audioRef": "audio/listening/test3/part1/T03_part1_Track23.mp3", "promptText": "You hear a woman talking about the final episode of a TV series. What does she say about it?", "options": ["It wasn't as good as previous episodes.", "It failed to attract a large number of viewers.", "It delivered an unexpected end to the story."]},
+        {"localNumber": 2, "globalIndex": 1, "audioRef": "audio/listening/test3/part1/T03_part1_Track24.mp3", "promptText": "You hear a DJ who works in a club, talking about his job. What makes him unhappy?", "options": ["being asked to play old-fashioned types of music", "being asked to play the same track more than once", "being asked to play the bands which he dislikes most"]},
+        {"localNumber": 3, "globalIndex": 2, "audioRef": "audio/listening/test3/part1/T03_part1_Track25.mp3", "promptText": "You hear a man talking about an art exhibition. What does he criticise about it?", "options": ["the way the paintings were displayed", "the number of paintings in the exhibition", "the lack of information about the paintings"]},
+        {"localNumber": 4, "globalIndex": 3, "audioRef": "audio/listening/test3/part1/T03_part1_Track26.mp3", "promptText": "You hear a radio announcement about a job vacancy. What skill must you have if you want the job?", "options": ["an ability to deal with complaints", "an ability to work with numbers", "an ability to write well"]},
+        {"localNumber": 5, "globalIndex": 4, "audioRef": "audio/listening/test3/part1/T03_part1_Track27.mp3", "promptText": "You hear part of an interview with a restaurant owner. What is attracting customers to the restaurant?", "options": ["a website", "magazine reviews", "personal recommendations"]},
+        {"localNumber": 6, "globalIndex": 5, "audioRef": "audio/listening/test3/part1/T03_part1_Track28.mp3", "promptText": "You hear part of a talk by a young man who's just come back from a trip. What was the main benefit of the trip for him?", "options": ["He became more independent.", "He learnt a foreign language.", "He made new friends."]},
+        {"localNumber": 7, "globalIndex": 6, "audioRef": "audio/listening/test3/part1/T03_part1_Track29.mp3", "promptText": "On the radio, you hear a sports journalist talking about an article she has written. What is the article about?", "options": ["the history of sport", "the benefits of sport", "the lack of sports facilities"]},
+        {"localNumber": 8, "globalIndex": 7, "audioRef": "audio/listening/test3/part1/T03_part1_Track30.mp3", "promptText": "You hear a young man giving a talk about going camping. What is his advice?", "options": ["take a good variety of foodstuffs", "go prepared for bad weather", "choose the area carefully"]}
+      ]
+    },
+    {
+      "title": "Listening Test 3 — Part 2",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 2",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 3 - Part 2",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 9, "globalIndex": 0, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "The country where the first roller skates were probably made was (9)____________ ."},
+        {"localNumber": 10, "globalIndex": 1, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "In 1760, John Merlin went to a ball in London playing a (10)___________ whilst on roller skates."},
+        {"localNumber": 11, "globalIndex": 2, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "Unfortunately, John Merlin injured himself when he broke a (11) __________ at the ball."},
+        {"localNumber": 12, "globalIndex": 3, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "In Germany, roller skating was used in a ballet called (12) ________ ."},
+        {"localNumber": 13, "globalIndex": 4, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "James Plimpton's invention helped roller skaters to control the (13) _______ of their skates."},
+        {"localNumber": 14, "globalIndex": 5, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "The first team sport to be played on roller skates was (14) __________ ."},
+        {"localNumber": 15, "globalIndex": 6, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "In Detroit in 1937, the first (15) ________ in the sport took place."},
+        {"localNumber": 16, "globalIndex": 7, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "The use of plastics meant that both the (16) ________ and ________ of roller skates improved."},
+        {"localNumber": 17, "globalIndex": 8, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "The musical Starlight Express was seen by as many as (17) _______ in London."},
+        {"localNumber": 18, "globalIndex": 9, "audioRef": "audio/listening/test3/part2/T03_part2.mp3", "promptText": "The speaker says that modern roller skates are now (18) ________ than ever before."}
+      ]
+    },
+    {
+      "title": "Listening Test 3 — Part 3",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 3",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 3 - Part 3",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 19, "globalIndex": 0, "audioRef": "audio/listening/test3/part3/T03_part3.mp3", "promptText": "Speaker 1", "options": ["A) I had to face some criticism when I chose a subject to study.", "B) I was able to change an earlier decision about my studies.", "C) I'm pleased that I'm able to combine studying with a job.", "D) I had to be careful when choosing which college to study at.", "E) I had to give up a good job to concentrate on my studies.", "F) I'm happy to have an active social life while at college."]},
+        {"localNumber": 20, "globalIndex": 1, "audioRef": "audio/listening/test3/part3/T03_part3.mp3", "promptText": "Speaker 2", "options": ["A) I had to face some criticism when I chose a subject to study.", "B) I was able to change an earlier decision about my studies.", "C) I'm pleased that I'm able to combine studying with a job.", "D) I had to be careful when choosing which college to study at.", "E) I had to give up a good job to concentrate on my studies.", "F) I'm happy to have an active social life while at college."]},
+        {"localNumber": 21, "globalIndex": 2, "audioRef": "audio/listening/test3/part3/T03_part3.mp3", "promptText": "Speaker 3", "options": ["A) I had to face some criticism when I chose a subject to study.", "B) I was able to change an earlier decision about my studies.", "C) I'm pleased that I'm able to combine studying with a job.", "D) I had to be careful when choosing which college to study at.", "E) I had to give up a good job to concentrate on my studies.", "F) I'm happy to have an active social life while at college."]},
+        {"localNumber": 22, "globalIndex": 3, "audioRef": "audio/listening/test3/part3/T03_part3.mp3", "promptText": "Speaker 4", "options": ["A) I had to face some criticism when I chose a subject to study.", "B) I was able to change an earlier decision about my studies.", "C) I'm pleased that I'm able to combine studying with a job.", "D) I had to be careful when choosing which college to study at.", "E) I had to give up a good job to concentrate on my studies.", "F) I'm happy to have an active social life while at college."]},
+        {"localNumber": 23, "globalIndex": 4, "audioRef": "audio/listening/test3/part3/T03_part3.mp3", "promptText": "Speaker 5", "options": ["A) I had to face some criticism when I chose a subject to study.", "B) I was able to change an earlier decision about my studies.", "C) I'm pleased that I'm able to combine studying with a job.", "D) I had to be careful when choosing which college to study at.", "E) I had to give up a good job to concentrate on my studies.", "F) I'm happy to have an active social life while at college."]}
+      ]
+    },
+    {
+      "title": "Listening Test 3 — Part 4",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 4",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 3 - Part 4",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 24, "globalIndex": 0, "audioRef": "audio/listening/test3/part4/T03_part4.mp3", "promptText": "Mikey feels it is unfair when people suggest that", "options": ["some types of role are unsuitable for him.", "he's trying to imitate other well-known actors.", "he always plays rather similar characters."]},
+        {"localNumber": 25, "globalIndex": 1, "audioRef": "audio/listening/test3/part4/T03_part4.mp3", "promptText": "How did Mikey feel while playing the character called Simon?", "options": ["sorry that he had decided to accept it", "unsure about Simon's character", "worried that Simon was so similar to himself"]},
+        {"localNumber": 26, "globalIndex": 2, "audioRef": "audio/listening/test3/part4/T03_part4.mp3", "promptText": "What kind of role does Mikey now refuse to play?", "options": ["weak people who become heroes", "the male lead in romantic films", "characters who do not change at all"]},
+        {"localNumber": 27, "globalIndex": 3, "audioRef": "audio/listening/test3/part4/T03_part4.mp3", "promptText": "Why did Mikey decide to go to drama school?", "options": ["It had been a long-held ambition.", "He felt he had no other option.", "A film director suggested it."]},
+        {"localNumber": 28, "globalIndex": 4, "audioRef": "audio/listening/test3/part4/T03_part4.mp3", "promptText": "Mikey recommends that young people interested in acting go to drama school because", "options": ["it allows them to compare their skills with others.", "it teaches them to be competitive in the real world.", "it helps them decide whether acting is right for them."]},
+        {"localNumber": 29, "globalIndex": 5, "audioRef": "audio/listening/test3/part4/T03_part4.mp3", "promptText": "What does Mikey say about his celebrity status?", "options": ["It was hard to get used to at first.", "It's making him increasingly uncomfortable.", "It has tended to come about gradually."]},
+        {"localNumber": 30, "globalIndex": 6, "audioRef": "audio/listening/test3/part4/T03_part4.mp3", "promptText": "What are Mikey's immediate plans for the future?", "options": ["to take a break from film acting", "to write the script for a film", "to direct a film himself."]}
+      ]
+    },
+    {
+      "title": "Listening Test 4 — Part 1",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 1",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 4 - Part 1",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 1, "globalIndex": 0, "audioRef": "audio/listening/test4/part1/T04_part1_Track01.mp3", "promptText": "You hear part of a programme about music in schools. Why are fewer children joining school choirs?", "options": ["They are unwilling to sing in public.", "Their parents don't encourage them to sing.", "Their teachers lack the necessary musical skills."]},
+        {"localNumber": 2, "globalIndex": 1, "audioRef": "audio/listening/test4/part1/T04_part1_Track02.mp3", "promptText": "You overhear a conversation about evening classes. Why did the girl decide to register for a photography course?", "options": ["She wanted to take better holiday snaps.", "She thought it would help her in her career.", "She needed a relaxing change from her studies."]},
+        {"localNumber": 3, "globalIndex": 2, "audioRef": "audio/listening/test4/part1/T04_part1_Track03.mp3", "promptText": "You overhear two people talking about a new cafe. What did they both approve of?", "options": ["the size of the portions", "the originality of the food", "the efficiency of the service"]},
+        {"localNumber": 4, "globalIndex": 3, "audioRef": "audio/listening/test4/part1/T04_part1_Track04.mp3", "promptText": "You hear a man talking about exploring underground caves. What is he?", "options": ["an experienced caver", "a journalist", "a student"]},
+        {"localNumber": 5, "globalIndex": 4, "audioRef": "audio/listening/test4/part1/T04_part1_Track05.mp3", "promptText": "You overhear a woman talking about a job interview she had. What does she say about it?", "options": ["Some of the questions were unfair.", "She felt she was insufficiently prepared.", "The interviewers put her under pressure."]},
+        {"localNumber": 6, "globalIndex": 5, "audioRef": "audio/listening/test4/part1/T04_part1_Track06.mp3", "promptText": "You overhear a woman talking about a language course. What does she criticise about it?", "options": ["There are too many students.", "Grammar isn't focussed on.", "It isn't challenging enough."]},
+        {"localNumber": 7, "globalIndex": 6, "audioRef": "audio/listening/test4/part1/T04_part1_Track07.mp3", "promptText": "On the radio, you hear a man talking about food. What does he do?", "options": ["He's a shop owner.", "He's a cookery writer.", "He's a chef in a restaurant."]},
+        {"localNumber": 8, "globalIndex": 7, "audioRef": "audio/listening/test4/part1/T04_part1_Track08.mp3", "promptText": "You hear a man talking about moving house. How did he feel after moving to a new area?", "options": ["worried that he wouldn't see his old friends", "concerned about how his children would adapt", "surprised by how welcoming his new neighbours were"]}
+      ]
+    },
+    {
+      "title": "Listening Test 4 — Part 2",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 2",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 4 - Part 2",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 9, "globalIndex": 0, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "The subject that Rita studied first at university was (9)____________ ."},
+        {"localNumber": 10, "globalIndex": 1, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "Before getting her present job, Rita studied a subject called (10)___________ ."},
+        {"localNumber": 11, "globalIndex": 2, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "On the day she tells us about, the country where Rita was working was (11) __________ ."},
+        {"localNumber": 12, "globalIndex": 3, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "There were a total of (12) ________ people in Rita's team on that day."},
+        {"localNumber": 13, "globalIndex": 4, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "The animal which Jamie had to photograph was a sort of (13) _______ ."},
+        {"localNumber": 14, "globalIndex": 5, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "The camera crew had to film Jamie as he climbed over the edge of a (14) __________ ."},
+        {"localNumber": 15, "globalIndex": 6, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "Rita's lunch consisted of sandwiches with (15) ________ inside."},
+        {"localNumber": 16, "globalIndex": 7, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "Jamie had to hold a (16) ________ to help him see the crocodiles as he crossed a river."},
+        {"localNumber": 17, "globalIndex": 8, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "A special light which the crew was using, known as a (17) _______ stopped working."},
+        {"localNumber": 18, "globalIndex": 9, "audioRef": "audio/listening/test4/part2/T04_part2.mp3", "promptText": "Rita says that Jamie looks really (18) ________ when you see him crossing the river on the programme."}
+      ]
+    },
+    {
+      "title": "Listening Test 4 — Part 3",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 3",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 4 - Part 3",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 19, "globalIndex": 0, "audioRef": "audio/listening/test4/part3/T04_part3.mp3", "promptText": "Speaker 1", "options": ["A) expand your business by advertising locally", "B) continue to learn in order to perfect your product", "C) employ family and friends to market your product", "D) spend time organising your workspace properly", "E) increase business by selling online", "F) produce a clear marketing plan for your business"]},
+        {"localNumber": 20, "globalIndex": 1, "audioRef": "audio/listening/test4/part3/T04_part3.mp3", "promptText": "Speaker 2", "options": ["A) expand your business by advertising locally", "B) continue to learn in order to perfect your product", "C) employ family and friends to market your product", "D) spend time organising your workspace properly", "E) increase business by selling online", "F) produce a clear marketing plan for your business"]},
+        {"localNumber": 21, "globalIndex": 2, "audioRef": "audio/listening/test4/part3/T04_part3.mp3", "promptText": "Speaker 3", "options": ["A) expand your business by advertising locally", "B) continue to learn in order to perfect your product", "C) employ family and friends to market your product", "D) spend time organising your workspace properly", "E) increase business by selling online", "F) produce a clear marketing plan for your business"]},
+        {"localNumber": 22, "globalIndex": 3, "audioRef": "audio/listening/test4/part3/T04_part3.mp3", "promptText": "Speaker 4", "options": ["A) expand your business by advertising locally", "B) continue to learn in order to perfect your product", "C) employ family and friends to market your product", "D) spend time organising your workspace properly", "E) increase business by selling online", "F) produce a clear marketing plan for your business"]},
+        {"localNumber": 23, "globalIndex": 4, "audioRef": "audio/listening/test4/part3/T04_part3.mp3", "promptText": "Speaker 5", "options": ["A) expand your business by advertising locally", "B) continue to learn in order to perfect your product", "C) employ family and friends to market your product", "D) spend time organising your workspace properly", "E) increase business by selling online", "F) produce a clear marketing plan for your business"]}
+      ]
+    },
+    {
+      "title": "Listening Test 4 — Part 4",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 4",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 4 - Part 4",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 24, "globalIndex": 0, "audioRef": "audio/listening/test4/part4/T04_part4.mp3", "promptText": "Monica says that most people who buy her book", "options": ["have made mistakes in gardening.", "are knowledgeable about gardening.", "do not trust professional gardeners."]},
+        {"localNumber": 25, "globalIndex": 1, "audioRef": "audio/listening/test4/part4/T04_part4.mp3", "promptText": "How did Monica's parents feel about her early interest in gardening?", "options": ["They were concerned about the effects on her health.", "They were worried that she lacked other interests.", "They feared her enthusiasm would affect her studies."]},
+        {"localNumber": 26, "globalIndex": 2, "audioRef": "audio/listening/test4/part4/T04_part4.mp3", "promptText": "Monica applied to work as a gardening journalist because", "options": ["it would give her an extra source of income.", "she'd found the experience of writing rewarding.", "there might be opportunities to do some research."]},
+        {"localNumber": 27, "globalIndex": 3, "audioRef": "audio/listening/test4/part4/T04_part4.mp3", "promptText": "Why did Monica give up her job on a magazine?", "options": ["She got an offer of work somewhere else.", "She didn't get on with other members of staff.", "She was not interested in the type of work she was doing."]},
+        {"localNumber": 28, "globalIndex": 4, "audioRef": "audio/listening/test4/part4/T04_part4.mp3", "promptText": "According to Monica, what makes her gardening books special?", "options": ["They are written in an entertaining style.", "They are aimed at amateur enthusiasts.", "They are the result of detailed research."]},
+        {"localNumber": 29, "globalIndex": 5, "audioRef": "audio/listening/test4/part4/T04_part4.mp3", "promptText": "What does Monica dislike about the photographs in many gardening books?", "options": ["They reduce the importance of the writer.", "They help to sell poor quality writing.", "They show an unrealistic view of their subject."]},
+        {"localNumber": 30, "globalIndex": 6, "audioRef": "audio/listening/test4/part4/T04_part4.mp3", "promptText": "What makes Monica unsure whether to accept a job on television?", "options": ["Her publisher may disapprove of it.", "It may make her suddenly famous.", "She would have less time for writing."]}
+      ]
+    },
+    {
+      "title": "Listening Test 5 — Part 1",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 1",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 5 - Part 1",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 1, "globalIndex": 0, "audioRef": "audio/listening/test5/part1/T05_part1_Track01.mp3", "promptText": "You hear the weather forecast on the radio. What will the weather be like on Sunday?", "options": ["windier than on Saturday", "colder than on Saturday", "rainier than on Saturday"]},
+        {"localNumber": 2, "globalIndex": 1, "audioRef": "audio/listening/test5/part1/T05_part1_Track02.mp3", "promptText": "You hear a character talking in a soap opera. Who is he talking to?", "options": ["his boss", "his wife", "his trainer"]},
+        {"localNumber": 3, "globalIndex": 2, "audioRef": "audio/listening/test5/part1/T05_part1_Track03.mp3", "promptText": "You hear an advertisement. What is being advertised?", "options": ["a shop", "a publication", "a TV programme"]},
+        {"localNumber": 4, "globalIndex": 3, "audioRef": "audio/listening/test5/part1/T05_part1_Track04.mp3", "promptText": "You hear part of a radio play. How does the woman feel?", "options": ["nervous about something", "guilty about something", "bored by something"]},
+        {"localNumber": 5, "globalIndex": 4, "audioRef": "audio/listening/test5/part1/T05_part1_Track05.mp3", "promptText": "You hear part of a programme on the subject of fashion. What is the presenter's purpose?", "options": ["to criticise certain attitudes", "to complain about something", "to recommend something to us"]},
+        {"localNumber": 6, "globalIndex": 5, "audioRef": "audio/listening/test5/part1/T05_part1_Track06.mp3", "promptText": "You overhear a woman talking about the flat she lives in. Why is she thinking of selling it?", "options": ["There's too little storage space.", "She's disturbed by street noise.", "It's a long way from her place of work."]},
+        {"localNumber": 7, "globalIndex": 6, "audioRef": "audio/listening/test5/part1/T05_part1_Track07.mp3", "promptText": "You hear an announcement about a future wildlife event. How will the event help the protection of wildlife?", "options": ["by raising money", "by informing the public", "by recruiting volunteers"]},
+        {"localNumber": 8, "globalIndex": 7, "audioRef": "audio/listening/test5/part1/T05_part1_Track08.mp3", "promptText": "You overhear a family discussion about computer games. Why does the young man like them?", "options": ["They help him to relax after work.", "They remind him of his childhood.", "They make him more self-confident."]}
+      ]
+    },
+    {
+      "title": "Listening Test 5 — Part 2",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 2",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 5 - Part 2",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 9, "globalIndex": 0, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "People say that the peacock's tail looks similar to a (9)____________ ."},
+        {"localNumber": 10, "globalIndex": 1, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "The original home of the blue peacock is in (10)___________ ."},
+        {"localNumber": 11, "globalIndex": 2, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "Peacocks were first kept by people as long as (11) __________ years ago."},
+        {"localNumber": 12, "globalIndex": 3, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "The peacock's (12) ________ is long and thin."},
+        {"localNumber": 13, "globalIndex": 4, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "The coloured spots on the peacock's tail are known as (13) _______ ."},
+        {"localNumber": 14, "globalIndex": 5, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "The female peahen is mostly (14) __________ in colour."},
+        {"localNumber": 15, "globalIndex": 6, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "In English, some people are described as being as (15) ________ as a peacock."},
+        {"localNumber": 16, "globalIndex": 7, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "In the wild, peacocks usually live close to (16) ________ in the forest."},
+        {"localNumber": 17, "globalIndex": 8, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "Peacocks usually spend time in trees when they want to (17) _______ ."},
+        {"localNumber": 18, "globalIndex": 9, "audioRef": "audio/listening/test5/part2/T05_part2.mp3", "promptText": "At Peacock Paradise in Malaysia, you can see (18) ________ as well as birds."}
+      ]
+    },
+    {
+      "title": "Listening Test 5 — Part 3",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 3",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 5 - Part 3",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 19, "globalIndex": 0, "audioRef": "audio/listening/test5/part3/T05_part3.mp3", "promptText": "Speaker 1", "options": ["A) I learnt some of the skills of novel writing in a previous job.", "B) My earlier style of writing was not suitable for a novel.", "C) I was determined to write a novel that was true to life.", "D) I believe I should've been paid more to write this novel.", "E) This novel benefited from a course of study I attended.", "F) Being asked to write a novel came as a complete surprise to me."]},
+        {"localNumber": 20, "globalIndex": 1, "audioRef": "audio/listening/test5/part3/T05_part3.mp3", "promptText": "Speaker 2", "options": ["A) I learnt some of the skills of novel writing in a previous job.", "B) My earlier style of writing was not suitable for a novel.", "C) I was determined to write a novel that was true to life.", "D) I believe I should've been paid more to write this novel.", "E) This novel benefited from a course of study I attended.", "F) Being asked to write a novel came as a complete surprise to me."]},
+        {"localNumber": 21, "globalIndex": 2, "audioRef": "audio/listening/test5/part3/T05_part3.mp3", "promptText": "Speaker 3", "options": ["A) I learnt some of the skills of novel writing in a previous job.", "B) My earlier style of writing was not suitable for a novel.", "C) I was determined to write a novel that was true to life.", "D) I believe I should've been paid more to write this novel.", "E) This novel benefited from a course of study I attended.", "F) Being asked to write a novel came as a complete surprise to me."]},
+        {"localNumber": 22, "globalIndex": 3, "audioRef": "audio/listening/test5/part3/T05_part3.mp3", "promptText": "Speaker 4", "options": ["A) I learnt some of the skills of novel writing in a previous job.", "B) My earlier style of writing was not suitable for a novel.", "C) I was determined to write a novel that was true to life.", "D) I believe I should've been paid more to write this novel.", "E) This novel benefited from a course of study I attended.", "F) Being asked to write a novel came as a complete surprise to me."]},
+        {"localNumber": 23, "globalIndex": 4, "audioRef": "audio/listening/test5/part3/T05_part3.mp3", "promptText": "Speaker 5", "options": ["A) I learnt some of the skills of novel writing in a previous job.", "B) My earlier style of writing was not suitable for a novel.", "C) I was determined to write a novel that was true to life.", "D) I believe I should've been paid more to write this novel.", "E) This novel benefited from a course of study I attended.", "F) Being asked to write a novel came as a complete surprise to me."]}
+      ]
+    },
+    {
+      "title": "Listening Test 5 — Part 4",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 4",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 5 - Part 4",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 24, "globalIndex": 0, "audioRef": "audio/listening/test5/part4/T05_part4.mp3", "promptText": "What does David say is an absolute requirement for people considering a career in ceramics?", "options": ["They must feel a passion for it.", "They must be physically very fit.", "They must have enough patience."]},
+        {"localNumber": 25, "globalIndex": 1, "audioRef": "audio/listening/test5/part4/T05_part4.mp3", "promptText": "David says it took him a long time to", "options": ["develop his own style.", "make his business profitable.", "decide to work at ceramics full-time."]},
+        {"localNumber": 26, "globalIndex": 2, "audioRef": "audio/listening/test5/part4/T05_part4.mp3", "promptText": "What does David find most enjoyable about his job?", "options": ["the fact that the results are unpredictable", "the feedback he gets from his customers", "the knowledge that he creates useful pieces"]},
+        {"localNumber": 27, "globalIndex": 3, "audioRef": "audio/listening/test5/part4/T05_part4.mp3", "promptText": "What does David say he finds particularly difficult?", "options": ["doing administrative tasks", "finding time to research new ideas", "finishing new commissions on time"]},
+        {"localNumber": 28, "globalIndex": 4, "audioRef": "audio/listening/test5/part4/T05_part4.mp3", "promptText": "What reason does David give for his recent success as a ceramicist?", "options": ["He's been luckier than other ceramicists.", "He's put in more effort than in the past.", "He's started to follow certain fashions."]},
+        {"localNumber": 29, "globalIndex": 5, "audioRef": "audio/listening/test5/part4/T05_part4.mp3", "promptText": "How does David feel about the possibility of teaching ceramics?", "options": ["He feels unprepared for it.", "He fears it might distract him.", "He's unsure about finding time."]},
+        {"localNumber": 30, "globalIndex": 6, "audioRef": "audio/listening/test5/part4/T05_part4.mp3", "promptText": "David advises people who want a career in ceramics to", "options": ["talk to established ceramicists.", "go to ceramics exhibitions.", "attend a ceramics course."]}
+      ]
+    },
+    {
+      "title": "Listening Test 6 — Part 1",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 1",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 6 - Part 1",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 1, "globalIndex": 0, "audioRef": "audio/listening/test6/part1/T06_part1_Track01.mp3", "promptText": "You hear part of a talk by a man who works for a tourist company. What is his role in the company?", "options": ["He trains the guides.", "He chooses the destinations.", "He designs the advertisements."]},
+        {"localNumber": 2, "globalIndex": 1, "audioRef": "audio/listening/test6/part1/T06_part1_Track02.mp3", "promptText": "You overhear two people talking about a film. Why didn't the man enjoy it?", "options": ["He was distracted by noise.", "His seat was uncomfortable.", "The sound volume was too low."]},
+        {"localNumber": 3, "globalIndex": 2, "audioRef": "audio/listening/test6/part1/T06_part1_Track03.mp3", "promptText": "You hear a woman talking about running in a marathon. Why did she decide to run?", "options": ["She knew it would be good for her level of fitness.", "She'd been wanting to do it since her schooldays.", "She was too embarrassed to refuse to do it."]},
+        {"localNumber": 4, "globalIndex": 3, "audioRef": "audio/listening/test6/part1/T06_part1_Track04.mp3", "promptText": "On the radio, you hear a man talking about an antique calculator. What does he say about it?", "options": ["It's just been stolen.", "It's just been found.", "It's just been sold."]},
+        {"localNumber": 5, "globalIndex": 4, "audioRef": "audio/listening/test6/part1/T06_part1_Track05.mp3", "promptText": "You hear a politician talking about facilities for the young in her area. In her opinion, what is needed?", "options": ["a library", "a leisure centre", "an Internet cafe"]},
+        {"localNumber": 6, "globalIndex": 5, "audioRef": "audio/listening/test6/part1/T06_part1_Track06.mp3", "promptText": "You overhear a woman talking about a full-time job in a theatre. Why did she decide not to apply for it?", "options": ["She was used to working part-time.", "She would have had to work evenings.", "She felt she lacked the right qualifications."]},
+        {"localNumber": 7, "globalIndex": 6, "audioRef": "audio/listening/test6/part1/T06_part1_Track07.mp3", "promptText": "You hear part of an interview with a comedian who organises what he calls 'laughter workshops'. What does he want to teach the participants?", "options": ["how to make friends more easily", "how to become more self-confident", "how to help others overcome problems"]},
+        {"localNumber": 8, "globalIndex": 7, "audioRef": "audio/listening/test6/part1/T06_part1_Track08.mp3", "promptText": "You hear a woman talking about learning to fly a plane. How did she feel during her first lesson?", "options": ["alarmed by the way the plane moved", "relieved that it seemed relatively easy", "confused by the instructor's comments"]}
+      ]
+    },
+    {
+      "title": "Listening Test 6 — Part 2",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 2",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 6 - Part 2",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 9, "globalIndex": 0, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "Daren says that a carbon coach works full-time as a (9)____________ with various clients."},
+        {"localNumber": 10, "globalIndex": 1, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "Before becoming a carbon coach, Daren trained to be an (10)___________ ."},
+        {"localNumber": 11, "globalIndex": 2, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "When assessing a family's carbon footprint, Daren looks first at their (11) __________ ."},
+        {"localNumber": 12, "globalIndex": 3, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "Daren uses what's called a (12) ________ to see how much electricity things use."},
+        {"localNumber": 13, "globalIndex": 4, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "Daren points out that (13) _______ will help pay for roof insulation."},
+        {"localNumber": 14, "globalIndex": 5, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "Daren feels that using (14) __________ of the old type is the worst waste of energy he sees."},
+        {"localNumber": 15, "globalIndex": 6, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "Daren helped to reduce a band's carbon footprint at (15) ________ as well as on its CDs."},
+        {"localNumber": 16, "globalIndex": 7, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "Daren mentions a new type of green home called an (16) ________ ."},
+        {"localNumber": 17, "globalIndex": 8, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "The new green home uses both the sun and (17) _______ to produce electricity."},
+        {"localNumber": 18, "globalIndex": 9, "audioRef": "audio/listening/test6/part2/T06_part2.mp3", "promptText": "Daren suggests buying a (18) ________ which gives more information about the new green home."}
+      ]
+    },
+    {
+      "title": "Listening Test 6 — Part 3",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 3",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 6 - Part 3",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 19, "globalIndex": 0, "audioRef": "audio/listening/test6/part3/T06_part3.mp3", "promptText": "Speaker 1", "options": ["A) Other sports had failed to improve my fitness.", "B) I had plans to do some serious climbing later on.", "C) My ambition was to lead hill-walking groups.", "D) I was hoping it would solve a health problem I had.", "E) I wanted to be able to enjoy hill walking with other people.", "F) I realised it would be more fun than other sporting activities."]},
+        {"localNumber": 20, "globalIndex": 1, "audioRef": "audio/listening/test6/part3/T06_part3.mp3", "promptText": "Speaker 2", "options": ["A) Other sports had failed to improve my fitness.", "B) I had plans to do some serious climbing later on.", "C) My ambition was to lead hill-walking groups.", "D) I was hoping it would solve a health problem I had.", "E) I wanted to be able to enjoy hill walking with other people.", "F) I realised it would be more fun than other sporting activities."]},
+        {"localNumber": 21, "globalIndex": 2, "audioRef": "audio/listening/test6/part3/T06_part3.mp3", "promptText": "Speaker 3", "options": ["A) Other sports had failed to improve my fitness.", "B) I had plans to do some serious climbing later on.", "C) My ambition was to lead hill-walking groups.", "D) I was hoping it would solve a health problem I had.", "E) I wanted to be able to enjoy hill walking with other people.", "F) I realised it would be more fun than other sporting activities."]},
+        {"localNumber": 22, "globalIndex": 3, "audioRef": "audio/listening/test6/part3/T06_part3.mp3", "promptText": "Speaker 4", "options": ["A) Other sports had failed to improve my fitness.", "B) I had plans to do some serious climbing later on.", "C) My ambition was to lead hill-walking groups.", "D) I was hoping it would solve a health problem I had.", "E) I wanted to be able to enjoy hill walking with other people.", "F) I realised it would be more fun than other sporting activities."]},
+        {"localNumber": 23, "globalIndex": 4, "audioRef": "audio/listening/test6/part3/T06_part3.mp3", "promptText": "Speaker 5", "options": ["A) Other sports had failed to improve my fitness.", "B) I had plans to do some serious climbing later on.", "C) My ambition was to lead hill-walking groups.", "D) I was hoping it would solve a health problem I had.", "E) I wanted to be able to enjoy hill walking with other people.", "F) I realised it would be more fun than other sporting activities."]}
+      ]
+    },
+    {
+      "title": "Listening Test 6 — Part 4",
+      "skill": "LISTENING",
+      "topicName": "Listening Part 4",
+      "exerciseType": "AUDIO_CHOICE",
+      "sourceDocument": "Ejercicios Listening.pdf (aportado por el usuario, formato Cambridge FCE — no es el formato oficial de APTIS, ver docs/content-analysis)",
+      "sourceSection": "Listening Test 6 - Part 4",
+      "hasAnswerKey": false,
+      "questions": [
+        {"localNumber": 24, "globalIndex": 0, "audioRef": "audio/listening/test6/part4/T06_part4.mp3", "promptText": "Jennie got her present job when her manager saw her performing at", "options": ["a gymnastics competition.", "a circus school.", "a ballet show."]},
+        {"localNumber": 25, "globalIndex": 1, "audioRef": "audio/listening/test6/part4/T06_part4.mp3", "promptText": "Why does Jennie feel a need to practise just after the end of a show?", "options": ["She is able to do more difficult things then.", "She is too tense to be able to relax immediately.", "She is able to sleep better afterwards."]},
+        {"localNumber": 26, "globalIndex": 2, "audioRef": "audio/listening/test6/part4/T06_part4.mp3", "promptText": "What does Jennie say about earning a living as a trapeze artist?", "options": ["It's hard if you have no contract.", "It's unlikely after a certain age.", "It's difficult for most performers."]},
+        {"localNumber": 27, "globalIndex": 3, "audioRef": "audio/listening/test6/part4/T06_part4.mp3", "promptText": "According to Jennie, what distinguishes great trapeze artists from the rest?", "options": ["They have the lightest bodies.", "They perform without a safety net.", "They have an ability to keep calm."]},
+        {"localNumber": 28, "globalIndex": 4, "audioRef": "audio/listening/test6/part4/T06_part4.mp3", "promptText": "What does Jennie find the most difficult thing to get used to?", "options": ["having to get up early every day", "damaging her hands on the trapeze", "feeling pain in her muscles"]},
+        {"localNumber": 29, "globalIndex": 5, "audioRef": "audio/listening/test6/part4/T06_part4.mp3", "promptText": "In Jennie's opinion, circus skills have helped some school students by", "options": ["making them physically stronger.", "increasing their ability to study.", "improving their social interaction."]},
+        {"localNumber": 30, "globalIndex": 6, "audioRef": "audio/listening/test6/part4/T06_part4.mp3", "promptText": "What does Jennie want to do next?", "options": ["do a training course", "get a teaching job", "open a circus school."]}
+      ]
+    }
+  ]
+}

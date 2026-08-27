@@ -1,0 +1,36 @@
+{
+  "name": "CERTISTEP",
+  "descriptor": "ENGLISH EXAM TRAINING",
+  "tagline": "PRACTICE · IMPROVE · ACHIEVE",
+  "typography": {
+    "primary": "Poppins",
+    "weights": [
+      "Regular",
+      "SemiBold",
+      "Bold"
+    ]
+  },
+  "colors": {
+    "navy": "#0D1B2A",
+    "blue": "#1565FF",
+    "teal": "#00C2B2",
+    "green": "#22C55E",
+    "yellow": "#FFC107",
+    "orange": "#FF6D00",
+    "light": "#F1F5F9"
+  },
+  "skills": {
+    "speaking": "#1565FF",
+    "listening": "#00C2B2",
+    "reading": "#22C55E",
+    "writing": "#FF9800",
+    "core": "#8B5CF6"
+  },
+  "levels": {
+    "A1": "#1565FF",
+    "A2": "#00C2B2",
+    "B1": "#22C55E",
+    "B2": "#FFC107",
+    "C1": "#FF6D00"
+  }
+}

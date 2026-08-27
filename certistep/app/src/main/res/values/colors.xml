@@ -1,0 +1,4 @@
+<resources>
+    <!-- Navy de marca (docs/brand/brand_colors.json) -->
+    <color name="certistep_splash_background">#0D1B2A</color>
+</resources>

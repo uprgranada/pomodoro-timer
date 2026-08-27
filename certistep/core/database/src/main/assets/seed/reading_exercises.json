@@ -1,0 +1,484 @@
+{
+  "exercises": [
+    {
+      "title": "Mock Reading Test I – Task 1 (Reading Part 1)",
+      "skill": "READING",
+      "topicName": "Reading Part 1",
+      "exerciseType": "MULTIPLE_CHOICE",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Reading Test I - Task 1",
+      "sourcePageStart": 13,
+      "sourcePageEnd": 13,
+      "hasAnswerKey": true,
+      "questions": [
+        {"globalIndex": 0, "promptText": "My son, Kevin, left ___0___ two months ago and now he is looking for his first 1)______.", "options": ["school", "home", "me"], "correctAnswer": "school", "explanation": "Ejemplo resuelto."},
+        {"localNumber": 1, "globalIndex": 1, "promptText": "The problem is that companies always 2)____ they want people with experience for the first 1)______.", "options": ["work", "job", "occupation"], "correctAnswer": "job"},
+        {"localNumber": 2, "globalIndex": 2, "promptText": "...companies always 2)____ they want people with experience.", "options": ["say", "tell", "ask"], "correctAnswer": "say"},
+        {"localNumber": 3, "globalIndex": 3, "promptText": "He has checked the 3)____ in the newspaper every day.", "options": ["news", "text", "adverts"], "correctAnswer": "adverts"},
+        {"localNumber": 4, "globalIndex": 4, "promptText": "He is 4)____ everything he can to find work.", "options": ["making", "having", "doing"], "correctAnswer": "doing"},
+        {"localNumber": 5, "globalIndex": 5, "promptText": "He just wants to 5)____ some money.", "options": ["earn", "get", "spend"], "correctAnswer": "earn"}
+      ]
+    },
+    {
+      "title": "Mock Reading Test I – Task 2 (Reading Part 2, ordenar frases)",
+      "skill": "READING",
+      "topicName": "Reading Part 2",
+      "exerciseType": "ORDER_WORDS",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Reading Test I - Task 2",
+      "sourcePageStart": 13,
+      "sourcePageEnd": 13,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 0, "globalIndex": 0, "promptText": "(Ejemplo, primera frase) Harland Sanders was born in the USA in 1890...", "correctAnswer": "A", "explanation": "Frase de apertura dada como ejemplo."},
+        {"localNumber": 6, "globalIndex": 1, "promptText": "His father died when he was four...", "correctAnswer": "E"},
+        {"localNumber": 7, "globalIndex": 2, "promptText": "That was when he first learned to cook.", "correctAnswer": "B"},
+        {"localNumber": 8, "globalIndex": 3, "promptText": "He left home when he was twelve...", "correctAnswer": "G"},
+        {"localNumber": 9, "globalIndex": 4, "promptText": "Over the next nine years Harland developed his secret chicken recipe...", "correctAnswer": "C"},
+        {"localNumber": 10, "globalIndex": 5, "promptText": "In the 1950s he decided to close down his restaurant...", "correctAnswer": "F"},
+        {"localNumber": 11, "globalIndex": 6, "promptText": "Sanders continued to work for KFC as a public spokesman...", "correctAnswer": "D"}
+      ]
+    },
+    {
+      "title": "Mock Reading Test I – Task 3 (Reading Part 3, banco de palabras)",
+      "skill": "READING",
+      "topicName": "Reading Part 3",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Reading Test I - Task 3",
+      "sourcePageStart": 14,
+      "sourcePageEnd": 14,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 0, "globalIndex": 0, "promptText": "...sold individual 00____ to be used as homes.", "options": ["queued", "interest", "afford", "spend", "residents", "investors", "property", "cost", "demand", "rooms"], "correctAnswer": "rooms", "explanation": "Ejemplo resuelto."},
+        {"localNumber": 12, "globalIndex": 1, "promptText": "It's one of the ways 12____ are trying to cope...", "options": ["queued", "interest", "afford", "spend", "residents", "investors", "property", "cost", "demand", "rooms"], "correctAnswer": "investors"},
+        {"localNumber": 13, "globalIndex": 2, "promptText": "Hundreds of people 13____ up for hours.", "options": ["queued", "interest", "afford", "spend", "residents", "investors", "property", "cost", "demand", "rooms"], "correctAnswer": "queued"},
+        {"localNumber": 14, "globalIndex": 3, "promptText": "...a sign there is a 14____ for affordable housing.", "options": ["queued", "interest", "afford", "spend", "residents", "investors", "property", "cost", "demand", "rooms"], "correctAnswer": "demand"},
+        {"localNumber": 15, "globalIndex": 4, "promptText": "Hong Kong's low 15____ rate.", "options": ["queued", "interest", "afford", "spend", "residents", "investors", "property", "cost", "demand", "rooms"], "correctAnswer": "interest"},
+        {"localNumber": 16, "globalIndex": 5, "promptText": "Flats 16____ an average of US$14,000.", "options": ["queued", "interest", "afford", "spend", "residents", "investors", "property", "cost", "demand", "rooms"], "correctAnswer": "cost"},
+        {"localNumber": 17, "globalIndex": 6, "promptText": "...residents feel they can no longer 17____ to buy.", "options": ["queued", "interest", "afford", "spend", "residents", "investors", "property", "cost", "demand", "rooms"], "correctAnswer": "afford"},
+        {"localNumber": 18, "globalIndex": 7, "promptText": "...efforts to cool down 18____ prices.", "options": ["queued", "interest", "afford", "spend", "residents", "investors", "property", "cost", "demand", "rooms"], "correctAnswer": "property"}
+      ]
+    },
+    {
+      "title": "Mock Reading Test I – Task 4 (Reading Part 5, títulos-párrafo)",
+      "skill": "READING",
+      "topicName": "Reading Part 5",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Reading Test I - Task 4",
+      "sourcePageStart": 15,
+      "sourcePageEnd": 17,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 0, "globalIndex": 0, "promptText": "Párrafo de ejemplo sobre la historia de la pizza.", "options": ["A", "C", "E", "F", "H", "I"], "correctAnswer": "I", "explanation": "\"Nothing compares to the original\" - ejemplo resuelto."},
+        {"localNumber": 19, "globalIndex": 1, "promptText": "Párrafo 1", "options": ["A", "C", "E", "F", "H", "I"], "correctAnswer": "F", "explanation": "\"Where it comes from\""},
+        {"localNumber": 20, "globalIndex": 2, "promptText": "Párrafo 2", "options": ["A", "C", "E", "F", "H", "I"], "correctAnswer": "E", "explanation": "\"You can be thankful for the poor\""},
+        {"localNumber": 21, "globalIndex": 3, "promptText": "Párrafo 3", "options": ["A", "C", "E", "F", "H", "I"], "correctAnswer": "H", "explanation": "\"Tribute to the First Lady\""},
+        {"localNumber": 22, "globalIndex": 4, "promptText": "Párrafo 4", "options": ["A", "C", "E", "F", "H", "I"], "correctAnswer": "A", "explanation": "\"Domestic specialties for the whole country\""},
+        {"localNumber": 23, "globalIndex": 5, "promptText": "Párrafo 5", "options": ["A", "C", "E", "F", "H", "I"], "correctAnswer": "C", "explanation": "\"The reason why we can't take it home from the supermarket\""}
+      ]
+    },
+    {
+      "title": "Mock Reading Test II – Task 1 (Reading Part 1)",
+      "skill": "READING",
+      "topicName": "Reading Part 1",
+      "exerciseType": "MULTIPLE_CHOICE",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Reading Test II - Task 1",
+      "sourcePageStart": 18,
+      "sourcePageEnd": 18,
+      "hasAnswerKey": true,
+      "questions": [
+        {"globalIndex": 0, "promptText": "Dear Sir, When you are very ill, then you should call an __0__.", "options": ["ambulance", "machine", "accident"], "correctAnswer": "ambulance", "explanation": "Ejemplo resuelto."},
+        {"localNumber": 1, "globalIndex": 1, "promptText": "They always ask you or a friend to 1)_________ a form when you get to the hospital.", "options": ["write", "fill in", "note"], "correctAnswer": "fill in"},
+        {"localNumber": 2, "globalIndex": 2, "promptText": "After the doctor looks at you, they will 2)_________ the problem and how much the doctor and the hospital charges.", "options": ["explain", "tell", "excuse"], "correctAnswer": "explain"},
+        {"localNumber": 3, "globalIndex": 3, "promptText": "Don't 3)________ to ask for a report and a receipt and ask about what you need to do next.", "options": ["mind", "matter", "forget"], "correctAnswer": "forget"},
+        {"localNumber": 4, "globalIndex": 4, "promptText": "Then ask the receptionist to make you a(n) 4)________ for your next visit to the doctor.", "options": ["reservation", "appointment", "meeting"], "correctAnswer": "appointment"},
+        {"localNumber": 5, "globalIndex": 5, "promptText": "You can see the 5)_______doctor again when you come back to the hospital.", "options": ["like", "alike", "same"], "correctAnswer": "same"}
+      ]
+    },
+    {
+      "title": "Mock Reading Test II – Task 2 (Reading Part 2, ordenar frases)",
+      "skill": "READING",
+      "topicName": "Reading Part 2",
+      "exerciseType": "ORDER_WORDS",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Reading Test II - Task 2",
+      "sourcePageStart": 19,
+      "sourcePageEnd": 19,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 0, "globalIndex": 0, "promptText": "(Ejemplo, primera frase) Muhammad Yunus was born on 28th June 1940 in a small village in India, the third of fourteen children, but 5 of those died.", "correctAnswer": "A", "explanation": "Frase de apertura dada como ejemplo."},
+        {"localNumber": 6, "globalIndex": 1, "promptText": "When he was young his father told all of his sons to go to university and his mother always helped the poor who came to her door.", "correctAnswer": "E"},
+        {"localNumber": 7, "globalIndex": 2, "promptText": "As a professor at Chittagong University, he took his students to a village, where he found a woman who had borrowed money to make a stool, and then, when she gave the money back, she only had one penny left for her and her family.", "correctAnswer": "G"},
+        {"localNumber": 8, "globalIndex": 3, "promptText": "That was when he realized that there must be something very wrong with the economics that he had been teaching at the university.", "correctAnswer": "D"},
+        {"localNumber": 9, "globalIndex": 4, "promptText": "After this realization he decided to help, and he lent about 17 dollars to 42 village workers and so he began his great work.", "correctAnswer": "C", "explanation": "Esta frase no tiene letra visible en la capa de texto del PDF fuente; la letra C se infiere por eliminación y por el propio answer key, no se leyó directamente."},
+        {"localNumber": 10, "globalIndex": 5, "promptText": "Yunus continued giving out 'micro-loans' or small amounts of money, and in 1983 formed the Grameen Bank, meaning 'village bank', to help poorer people, particularly women, to start their businesses and not pay more much for borrowing the money.", "correctAnswer": "B"},
+        {"localNumber": 11, "globalIndex": 6, "promptText": "The bank and its ideas spread all over the world, and Yunus and the Grameen bank jointly won the Nobel Peace Prize in 2006 for their efforts to create economic and social development from a grassroots level.", "correctAnswer": "F"}
+      ]
+    },
+    {
+      "title": "Mock Reading Test II – Task 3 (Reading Part 3, banco de palabras)",
+      "skill": "READING",
+      "topicName": "Reading Part 3",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Reading Test II - Task 3",
+      "sourcePageStart": 20,
+      "sourcePageEnd": 20,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 0, "globalIndex": 0, "promptText": "In the week of the 60th anniversary of the 00________ time that a New Zealander and a Nepali man reached the top of Mt Everest...", "options": ["because", "much", "have", "communication", "accurate", "ever", "highest", "due", "expensive", "equipment", "first"], "correctAnswer": "first", "explanation": "Ejemplo resuelto. El answer key impreso en p.74 pone \"L\", pero el propio enunciado del ejercicio indica que el ejemplo es \"(K)\" y el banco de palabras solo llega hasta la K (\"first\") — no existe una opción L en este ejercicio. Se usa K/first, que es lo que el propio enunciado confirma."},
+        {"localNumber": 12, "globalIndex": 1, "promptText": "...a New Zealander and a Nepali man 12 _________reached the top.", "options": ["because", "much", "have", "communication", "accurate", "ever", "highest", "due", "expensive", "equipment", "first"], "correctAnswer": "ever"},
+        {"localNumber": 13, "globalIndex": 2, "promptText": "...the world's 13_______________ mountain was climbed by 80-year-old Yuichiro Miura of Japan.", "options": ["because", "much", "have", "communication", "accurate", "ever", "highest", "due", "expensive", "equipment", "first"], "correctAnswer": "highest"},
+        {"localNumber": 14, "globalIndex": 3, "promptText": "Science has made this 14___________ easier.", "options": ["because", "much", "have", "communication", "accurate", "ever", "highest", "due", "expensive", "equipment", "first"], "correctAnswer": "much"},
+        {"localNumber": 15, "globalIndex": 4, "promptText": "The death rate has dropped significantly in the last 20 years 15_________________to an increased understanding of how to safely climb Everest.", "options": ["because", "much", "have", "communication", "accurate", "ever", "highest", "due", "expensive", "equipment", "first"], "correctAnswer": "due"},
+        {"localNumber": 16, "globalIndex": 5, "promptText": "Weather forecasting is more16 ___________and draws on satellite data.", "options": ["because", "much", "have", "communication", "accurate", "ever", "highest", "due", "expensive", "equipment", "first"], "correctAnswer": "accurate"},
+        {"localNumber": 17, "globalIndex": 6, "promptText": "17__________________ and clothing are much better designed from new materials.", "options": ["because", "much", "have", "communication", "accurate", "ever", "highest", "due", "expensive", "equipment", "first"], "correctAnswer": "equipment"},
+        {"localNumber": 18, "globalIndex": 7, "promptText": "18____________________ has improved. In 1953 they used radios to talk to each other. They now use satellites and mobile phone systems.", "options": ["because", "much", "have", "communication", "accurate", "ever", "highest", "due", "expensive", "equipment", "first"], "correctAnswer": "communication"}
+      ]
+    },
+    {
+      "title": "Mock Reading Test II – Task 4 (Reading Part 5, títulos-párrafo)",
+      "skill": "READING",
+      "topicName": "Reading Part 5",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Mock Reading Test II - Task 4",
+      "sourcePageStart": 21,
+      "sourcePageEnd": 23,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 19, "globalIndex": 0, "promptText": "The children's initiative Plant-for-the-Planet, first launched in 2007, was brought to life by the then 9-year-old Felix Finkbeiner, who felt inspired to take action following a school report on the climate crisis... By the time he had finished his research project, Felix had developed his own vision of 1 million trees being planted in each country by children around the world.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "correctAnswer": "F", "explanation": "\"A child's idea for the planet.\" Hay 8 títulos (A-H) para 7 párrafos; el título G sobra."},
+        {"localNumber": 20, "globalIndex": 1, "promptText": "Over the next two years Felix brought the Plant-for-the-Planet initiative to the world... At this time hundreds of children from 56 different countries committed themselves to join the initiative and work towards planting 1 million trees in their own countries.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "correctAnswer": "E", "explanation": "\"Becoming an international cause\""},
+        {"localNumber": 21, "globalIndex": 2, "promptText": "Of particular importance to the children is the conviction that it is most often developing countries that are hit hardest by the consequences of climate change... a pivotal symbolic action for climate justice.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "correctAnswer": "D", "explanation": "\"The beliefs behind the campaign\""},
+        {"localNumber": 22, "globalIndex": 3, "promptText": "On May 4th 2010, 45 children from Plant-for-the-Planet, together with Environmental Ministers from Belgium, Denmark, Germany, Canada, Turkey and Mexico planted the one millionth tree in Germany... the children were able to demonstrate to the participating representatives just how important it is that they adopt a global contract for climate justice.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "correctAnswer": "H", "explanation": "\"Convincing the leaders through actions at large meeting\""},
+        {"localNumber": 23, "globalIndex": 4, "promptText": "If the children were the government leaders, and had to face the big decisions at the next climate summit, they would already have a clear plan of action for the future... Their plan: 1) Carbon to be shipped to the Museum. 2) Climate Justice. 3) Planting Trees.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "correctAnswer": "B", "explanation": "\"Proposals for the future of the world's climate\""},
+        {"localNumber": 24, "globalIndex": 5, "promptText": "The world-wide slogan for Plant-for-the-Planet is \"Stop Talking. Start Planting\"... A number of prominent community members, such as Prince Albert II of Monaco, Gisele Bundchen and Muhammad Yunus, have already participated.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "correctAnswer": "A", "explanation": "\"A 'cheeky' and fun global campaign\""},
+        {"localNumber": 25, "globalIndex": 6, "promptText": "Plant-for-the Planet is set up as a worldwide network. The individual clubs are represented by a world-wide board of directors... The tenure of a board member is one year and re-election is not allowed.", "options": ["A", "B", "C", "D", "E", "F", "G", "H"], "correctAnswer": "C", "explanation": "\"A global youth foundation with a democratic structure\""}
+      ]
+    },
+    {
+      "title": "Extra Grammar & Vocabulary – Grammar Task 1",
+      "skill": "CORE",
+      "topicName": "Grammar",
+      "exerciseType": "MULTIPLE_CHOICE",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Extra Grammar & Vocabulary - Grammar Task 1",
+      "sourcePageStart": 67,
+      "sourcePageEnd": 67,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 1, "globalIndex": 0, "promptText": "Would you mind if I _____ here?", "options": ["sat", "would", "be"], "correctAnswer": "sat"},
+        {"localNumber": 2, "globalIndex": 1, "promptText": "A: 'Can you help me with this?' B: '________. What do you want me to do?'", "options": ["Certain", "Sure", "Agreed"], "correctAnswer": "Sure"},
+        {"localNumber": 3, "globalIndex": 2, "promptText": "The children were playing in the garden when suddenly it __________ to rain.", "options": ["was starting", "had started", "started"], "correctAnswer": "started"},
+        {"localNumber": 4, "globalIndex": 3, "promptText": "A: 'I brought you a present to say thank you.' B: 'Oh, you shouldn't _________!'", "options": ["have", "do", "bring"], "correctAnswer": "have"},
+        {"localNumber": 5, "globalIndex": 4, "promptText": "If it weren't ____ the quick arrival of the ambulance, he would have died.", "options": ["about", "for", "until"], "correctAnswer": "for"}
+      ]
+    },
+    {
+      "title": "Extra Grammar & Vocabulary – Grammar Task 2",
+      "skill": "CORE",
+      "topicName": "Grammar",
+      "exerciseType": "MULTIPLE_CHOICE",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Extra Grammar & Vocabulary - Grammar Task 2 (Q1 omitida: el answer key de la fuente da la respuesta \"D\" pero solo existen las opciones A/B/C en el propio documento; error de la fuente, sin respuesta determinable)",
+      "sourcePageStart": 68,
+      "sourcePageEnd": 69,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 2, "globalIndex": 0, "promptText": "There's very ________ we can do about it, I'm afraid.", "options": ["few", "little", "much"], "correctAnswer": "little"},
+        {"localNumber": 3, "globalIndex": 1, "promptText": "I play ____ guitar in my free time.", "options": ["the", "with", "a"], "correctAnswer": "the"},
+        {"localNumber": 4, "globalIndex": 2, "promptText": "A: 'We saw a fantastic film last night, _________ we, Mark?' B: 'Yes. It was great!'", "options": ["weren't", "didn't", "couldn't"], "correctAnswer": "didn't"},
+        {"localNumber": 5, "globalIndex": 3, "promptText": "I grew up in a small town ________ is about 20 miles from London.", "options": ["which", "where", "it"], "correctAnswer": "which"},
+        {"localNumber": 6, "globalIndex": 4, "promptText": "I can't stand ________ in queues.", "options": ["to wait", "waiting", "wait"], "correctAnswer": "waiting"},
+        {"localNumber": 7, "globalIndex": 5, "promptText": "If it _______ tomorrow, we'll cancel the party.", "options": ["rains", "will rain", "rained"], "correctAnswer": "rains"},
+        {"localNumber": 8, "globalIndex": 6, "promptText": "He ________ be sick. I just saw him at the gym.", "options": ["must", "mustn't", "can't"], "correctAnswer": "can't"},
+        {"localNumber": 9, "globalIndex": 7, "promptText": "They offered to repair the damage, but I said ______.", "options": ["none", "not", "no"], "correctAnswer": "no"},
+        {"localNumber": 10, "globalIndex": 8, "promptText": "He's not the most __________ person you'll ever meet.", "options": ["interesting", "interest", "interested"], "correctAnswer": "interesting"},
+        {"localNumber": 11, "globalIndex": 9, "promptText": "Now that he's gone, I can't imagine life ________ him.", "options": ["excluding", "without", "excepting"], "correctAnswer": "without"},
+        {"localNumber": 12, "globalIndex": 10, "promptText": "I'm a bit busy over the ________ week. Can we postpone it?", "options": ["future", "coming", "near"], "correctAnswer": "coming"},
+        {"localNumber": 13, "globalIndex": 11, "promptText": "I see your point. ___________, I still disagree.", "options": ["therefore", "moreover", "nevertheless"], "correctAnswer": "nevertheless"},
+        {"localNumber": 14, "globalIndex": 12, "promptText": "I feel so much better! It's amazing ______ a short holiday can do.", "options": ["that", "what", "which"], "correctAnswer": "what"},
+        {"localNumber": 15, "globalIndex": 13, "promptText": "I remember ________ the money, I just don't remember what I did with it.", "options": ["receiving", "to receive", "received"], "correctAnswer": "receiving"},
+        {"localNumber": 16, "globalIndex": 14, "promptText": "We can both drive, but _________ of us enjoys it.", "options": ["one", "neither", "none"], "correctAnswer": "neither"},
+        {"localNumber": 17, "globalIndex": 15, "promptText": "I'd like to open ______ bank account, please.", "options": ["the", "a", "my"], "correctAnswer": "a"},
+        {"localNumber": 18, "globalIndex": 16, "promptText": "A: 'Oh, I don't believe it. My mobile phone's broken again.' B: 'Why can't you ______ take it back to the shop?'", "options": ["just", "even", "really"], "correctAnswer": "just"}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary II – Task 1 (definiciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary II - Task 1",
+      "sourcePageStart": 62,
+      "sourcePageEnd": 62,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 0, "globalIndex": 0, "promptText": "To argue is to __.__.", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "K", "explanation": "K = disagree. Ejemplo resuelto."},
+        {"localNumber": 1, "globalIndex": 1, "promptText": "To decline is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "I", "explanation": "I = prohibit."},
+        {"localNumber": 2, "globalIndex": 2, "promptText": "To ban is to ______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "D", "explanation": "D = cut. [REVIEW REQUIRED: esta pareja y la anterior (\"decline\"→prohibit, \"ban\"→cut) encajan peor semánticamente que el resto de este key (lo esperable sería el intercambio: ban=prohibit, decline=cut); verificado en el propio documento, no es un error de extracción, se transcribe tal cual aparece en el key.]"},
+        {"localNumber": 3, "globalIndex": 3, "promptText": "To expand is to _________", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "A", "explanation": "A = grow."},
+        {"localNumber": 4, "globalIndex": 4, "promptText": "To regulate is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "B", "explanation": "B = control."},
+        {"localNumber": 5, "globalIndex": 5, "promptText": "To raise is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "C", "explanation": "C = increase."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary II – Task 2 (huecos en frases)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary II - Task 2",
+      "sourcePageStart": 62,
+      "sourcePageEnd": 63,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 6, "globalIndex": 0, "promptText": "You need to learn the new vocabulary by ________.", "options": ["heart", "physicist", "matches", "geologist", "stitches", "accurate", "pain", "scan", "raise", "profit"], "correctAnswer": "heart"},
+        {"localNumber": 7, "globalIndex": 1, "promptText": "Don't ________ your voice. I hate it when people shout.", "options": ["heart", "physicist", "matches", "geologist", "stitches", "accurate", "pain", "scan", "raise", "profit"], "correctAnswer": "raise"},
+        {"localNumber": 8, "globalIndex": 2, "promptText": "That's a very deep cut. I think you'll need __________.", "options": ["heart", "physicist", "matches", "geologist", "stitches", "accurate", "pain", "scan", "raise", "profit"], "correctAnswer": "stitches"},
+        {"localNumber": 9, "globalIndex": 3, "promptText": "Their business made a huge ________ last year.", "options": ["heart", "physicist", "matches", "geologist", "stitches", "accurate", "pain", "scan", "raise", "profit"], "correctAnswer": "profit"},
+        {"localNumber": 10, "globalIndex": 4, "promptText": "A _______ is someone who studies rocks.", "options": ["heart", "physicist", "matches", "geologist", "stitches", "accurate", "pain", "scan", "raise", "profit"], "correctAnswer": "geologist"}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary II – Task 3 (sinónimos)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary II - Task 3",
+      "sourcePageStart": 63,
+      "sourcePageEnd": 63,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 11, "globalIndex": 0, "promptText": "beneficial", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "E", "explanation": "E = helpful."},
+        {"localNumber": 12, "globalIndex": 1, "promptText": "ruin", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "A", "explanation": "A = destroy."},
+        {"localNumber": 13, "globalIndex": 2, "promptText": "weary", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "F", "explanation": "F = tired."},
+        {"localNumber": 14, "globalIndex": 3, "promptText": "diligent", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "G", "explanation": "G = hardworking."},
+        {"localNumber": 15, "globalIndex": 4, "promptText": "attempt", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "C", "explanation": "C = try."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary II – Task 4 (colocaciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary II - Task 4",
+      "sourcePageStart": 63,
+      "sourcePageEnd": 63,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 16, "globalIndex": 0, "promptText": "small-town", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "D", "explanation": "D = mentality."},
+        {"localNumber": 17, "globalIndex": 1, "promptText": "keep", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "C", "explanation": "C = off."},
+        {"localNumber": 18, "globalIndex": 2, "promptText": "shake", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "I", "explanation": "I = hands."},
+        {"localNumber": 19, "globalIndex": 3, "promptText": "suffer", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "A", "explanation": "A = from."},
+        {"localNumber": 20, "globalIndex": 4, "promptText": "lead", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "J", "explanation": "J = singer."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary II – Task 5 (colocaciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary II - Task 5",
+      "sourcePageStart": 63,
+      "sourcePageEnd": 64,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 21, "globalIndex": 0, "promptText": "accept", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "B", "explanation": "B = responsibility."},
+        {"localNumber": 22, "globalIndex": 1, "promptText": "completely", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "I", "explanation": "I = useless."},
+        {"localNumber": 23, "globalIndex": 2, "promptText": "vigorous", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "A", "explanation": "A = exercise."},
+        {"localNumber": 24, "globalIndex": 3, "promptText": "throw", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "E", "explanation": "E = a party."},
+        {"localNumber": 25, "globalIndex": 4, "promptText": "hardly", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "J", "explanation": "J = see."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary III – Task 1 (definiciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary III - Task 1",
+      "sourcePageStart": 64,
+      "sourcePageEnd": 64,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 0, "globalIndex": 0, "promptText": "To argue is to __.__.", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "K", "explanation": "K = disagree. Ejemplo resuelto."},
+        {"localNumber": 1, "globalIndex": 1, "promptText": "To persuade is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "B", "explanation": "B = convince."},
+        {"localNumber": 2, "globalIndex": 2, "promptText": "To grumble is to ______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "F", "explanation": "F = complain."},
+        {"localNumber": 3, "globalIndex": 3, "promptText": "To examine is to _________", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "E", "explanation": "E = inspect."},
+        {"localNumber": 4, "globalIndex": 4, "promptText": "To ponder is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "D", "explanation": "D = think."},
+        {"localNumber": 5, "globalIndex": 5, "promptText": "To aid is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "H", "explanation": "H = help."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary III – Task 2 (huecos en frases)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary III - Task 2",
+      "sourcePageStart": 64,
+      "sourcePageEnd": 64,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 6, "globalIndex": 0, "promptText": "Uranium, named after the planet Uranus, is a heavy, radioactive metal used ________ in producing nuclear energy.", "options": ["approve", "mainly", "consent", "indistinctly", "welfare", "quick", "aggressive", "poverty", "stubborn", "dramatically"], "correctAnswer": "mainly"},
+        {"localNumber": 7, "globalIndex": 1, "promptText": "Whether you are in love with her or not, I will never_____ to this marriage.", "options": ["approve", "mainly", "consent", "indistinctly", "welfare", "quick", "aggressive", "poverty", "stubborn", "dramatically"], "correctAnswer": "consent"},
+        {"localNumber": 8, "globalIndex": 2, "promptText": "Until she got married to a rich man she had been living in ___________.", "options": ["approve", "mainly", "consent", "indistinctly", "welfare", "quick", "aggressive", "poverty", "stubborn", "dramatically"], "correctAnswer": "poverty"},
+        {"localNumber": 9, "globalIndex": 3, "promptText": "The police officer confessed that shooting the burglar was a(n) ________ decision and he regretted that.", "options": ["approve", "mainly", "consent", "indistinctly", "welfare", "quick", "aggressive", "poverty", "stubborn", "dramatically"], "correctAnswer": "quick"},
+        {"localNumber": 10, "globalIndex": 4, "promptText": "I don't expect him to change his mind because I know he is very _________.", "options": ["approve", "mainly", "consent", "indistinctly", "welfare", "quick", "aggressive", "poverty", "stubborn", "dramatically"], "correctAnswer": "stubborn"}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary III – Task 3 (sinónimos)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary III - Task 3",
+      "sourcePageStart": 65,
+      "sourcePageEnd": 65,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 11, "globalIndex": 0, "promptText": "To desire is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "C", "explanation": "C = want."},
+        {"localNumber": 12, "globalIndex": 1, "promptText": "To descend is to ______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "E", "explanation": "E = go down."},
+        {"localNumber": 13, "globalIndex": 2, "promptText": "To let is to _________", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "D", "explanation": "D = allow."},
+        {"localNumber": 14, "globalIndex": 3, "promptText": "To guard is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "F", "explanation": "F = protect."},
+        {"localNumber": 15, "globalIndex": 4, "promptText": "To mention is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "H", "explanation": "H = speak about."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary III – Task 4 (colocaciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary III - Task 4",
+      "sourcePageStart": 65,
+      "sourcePageEnd": 65,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 16, "globalIndex": 0, "promptText": "Our teacher is a(n) ____ person, so she easily captivates the interest and attention of the students while she is teaching.", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "B", "explanation": "B = dynamic."},
+        {"localNumber": 17, "globalIndex": 1, "promptText": "My father gets angry with us whenever we make a mistake. He has no _________ for mistakes.", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "F", "explanation": "F = tolerance."},
+        {"localNumber": 18, "globalIndex": 2, "promptText": "Teachers like ________students who never break their rules.", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "E", "explanation": "E = obedient."},
+        {"localNumber": 19, "globalIndex": 3, "promptText": "Palms, growing in hot climates, are one of the most well-known and _______ planted tree families.", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "I", "explanation": "I = widely."},
+        {"localNumber": 20, "globalIndex": 4, "promptText": "We were informed that anyone who ________ the rules will be severely punished.", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "J", "explanation": "J = breaks."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary III – Task 5 (colocaciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary III - Task 5",
+      "sourcePageStart": 65,
+      "sourcePageEnd": 65,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 21, "globalIndex": 0, "promptText": "provide", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "B", "explanation": "B = a service."},
+        {"localNumber": 22, "globalIndex": 1, "promptText": "wide", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "C", "explanation": "C = range."},
+        {"localNumber": 23, "globalIndex": 2, "promptText": "social", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "A", "explanation": "A = issues."},
+        {"localNumber": 24, "globalIndex": 3, "promptText": "rise", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "E", "explanation": "E = sharply."},
+        {"localNumber": 25, "globalIndex": 4, "promptText": "well", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "D", "explanation": "D = made."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary I – Task 1 (definiciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary I - Task 1",
+      "sourcePageStart": 61,
+      "sourcePageEnd": 61,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 0, "globalIndex": 0, "promptText": "To argue is to __.__.", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "K", "explanation": "K = disagree. Ejemplo resuelto."},
+        {"localNumber": 1, "globalIndex": 1, "promptText": "To check is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "G", "explanation": "G = examine."},
+        {"localNumber": 2, "globalIndex": 2, "promptText": "To restrict is to ______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "H", "explanation": "H = limit."},
+        {"localNumber": 3, "globalIndex": 3, "promptText": "To ban is to _________", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "I", "explanation": "I = prohibit."},
+        {"localNumber": 4, "globalIndex": 4, "promptText": "To boost is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "C", "explanation": "C = increase."},
+        {"localNumber": 5, "globalIndex": 5, "promptText": "To allow is to _______", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"], "correctAnswer": "E", "explanation": "E = permit."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary I – Task 2 (huecos en frases)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "FILL_BLANK",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary I - Task 2",
+      "sourcePageStart": 61,
+      "sourcePageEnd": 61,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 6, "globalIndex": 0, "promptText": "I've got a terrible _________ in my shoulder.", "options": ["court", "bruise", "matches", "suits", "research", "accurate", "throb", "biased", "ache", "sentence"], "correctAnswer": "ache"},
+        {"localNumber": 7, "globalIndex": 1, "promptText": "That shirt really ________ you. It makes you look 10 years younger.", "options": ["court", "bruise", "matches", "suits", "research", "accurate", "throb", "biased", "ache", "sentence"], "correctAnswer": "suits"},
+        {"localNumber": 8, "globalIndex": 2, "promptText": "This piece of _________ will change the way we think about dinosaurs.", "options": ["court", "bruise", "matches", "suits", "research", "accurate", "throb", "biased", "ache", "sentence"], "correctAnswer": "research"},
+        {"localNumber": 9, "globalIndex": 3, "promptText": "You can't believe anything you read in the newspaper. It's very ______.", "options": ["court", "bruise", "matches", "suits", "research", "accurate", "throb", "biased", "ache", "sentence"], "correctAnswer": "biased"},
+        {"localNumber": 10, "globalIndex": 4, "promptText": "The criminal was charged guilty by the _______.", "options": ["court", "bruise", "matches", "suits", "research", "accurate", "throb", "biased", "ache", "sentence"], "correctAnswer": "court"}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary I – Task 3 (sinónimos)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary I - Task 3 (la fuente dice \"(A-K)\" en las instrucciones pero el banco solo llega a J; transcrito verbatim, ver docs/content-analysis/03d-workbook-vocabulary1-complete.md)",
+      "sourcePageStart": 61,
+      "sourcePageEnd": 61,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 11, "globalIndex": 0, "promptText": "generic", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "F", "explanation": "F = general."},
+        {"localNumber": 12, "globalIndex": 1, "promptText": "provisional", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "D", "explanation": "D = temporary."},
+        {"localNumber": 13, "globalIndex": 2, "promptText": "envision", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "H", "explanation": "H = visualise."},
+        {"localNumber": 14, "globalIndex": 3, "promptText": "supervise", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "C", "explanation": "C = manage."},
+        {"localNumber": 15, "globalIndex": 4, "promptText": "impose", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "J", "explanation": "J = enforce."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary I – Task 4 (colocaciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary I - Task 4",
+      "sourcePageStart": 62,
+      "sourcePageEnd": 62,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 16, "globalIndex": 0, "promptText": "completely", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "G", "explanation": "G = useless."},
+        {"localNumber": 17, "globalIndex": 1, "promptText": "steady", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "H", "explanation": "H = progress."},
+        {"localNumber": 18, "globalIndex": 2, "promptText": "make", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "A", "explanation": "A = a mistake."},
+        {"localNumber": 19, "globalIndex": 3, "promptText": "unacceptable", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "I", "explanation": "I = behaviour."},
+        {"localNumber": 20, "globalIndex": 4, "promptText": "strongly", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "B", "explanation": "B = suggest."}
+      ]
+    },
+    {
+      "title": "Aptis Vocabulary I – Task 5 (colocaciones)",
+      "skill": "CORE",
+      "topicName": "Vocabulary",
+      "exerciseType": "MATCHING",
+      "sourceDocument": "Workbook + Answerbook A1-C1",
+      "sourceSection": "Aptis Vocabulary I - Task 5 (Q25 sin respuesta impresa en el key original; respuesta confirmada por el usuario, 2026-08-27)",
+      "sourcePageStart": 62,
+      "sourcePageEnd": 62,
+      "hasAnswerKey": true,
+      "questions": [
+        {"localNumber": 21, "globalIndex": 0, "promptText": "unanimous", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "B", "explanation": "B = decision."},
+        {"localNumber": 22, "globalIndex": 1, "promptText": "horrible", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "D", "explanation": "D = taste."},
+        {"localNumber": 23, "globalIndex": 2, "promptText": "unfortunate", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "G", "explanation": "G = situation."},
+        {"localNumber": 24, "globalIndex": 3, "promptText": "pungent", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "E", "explanation": "E = smell."},
+        {"localNumber": 25, "globalIndex": 4, "promptText": "gale-force", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "correctAnswer": "A", "explanation": "A = winds. Esta pregunta no tenía respuesta impresa en el key original de la fuente (hueco documentado); respuesta confirmada por el usuario (2026-08-27), no adivinada."}
+      ]
+    }
+  ]
+}

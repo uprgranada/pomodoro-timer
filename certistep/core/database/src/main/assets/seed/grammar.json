@@ -1,0 +1,917 @@
+{
+  "topics" : [
+    {
+      "sourcePage" : "6-7",
+      "level" : "A1",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "keywords" : [
+        "common nouns",
+        "proper nouns",
+        "countable",
+        "uncountable"
+      ],
+      "sourceSection" : "A1 - Categorías Gramaticales - Nouns",
+      "commonErrors" : "Plurales irregulares: man→men, woman→women, child→children, foot→feet, tooth→teeth, mouse→mice. Invariables: sheep, deer, species, aircraft, series, fish.",
+      "usage" : "Un noun nombra a una persona, lugar, cosa, idea o animal. Se distingue entre common/proper nouns y countable/uncountable nouns.",
+      "name" : "Nouns",
+      "examples" : [
+        "table",
+        "city",
+        "teacher",
+        "dog (common)",
+        "London, Sarah, Coca-Cola (proper)",
+        "an apple, two books (countable)",
+        "water, music, information (uncountable)"
+      ]
+    },
+    {
+      "commonErrors" : "La elección de a/an depende del sonido, no de la letra escrita.",
+      "usage" : "Los artículos preceden a un noun para marcar si la referencia es específica o general. No inflexionan por género ni número.",
+      "examples" : [
+        "The car is red.",
+        "I drank the water you gave me.",
+        "a book",
+        "a university (suena 'yu')",
+        "an apple",
+        "an hour (h muda)"
+      ],
+      "name" : "Articles",
+      "sourcePage" : "8-9",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "A1",
+      "structureAffirmative" : "The (definido, específico/conocido) | a/an (indefinido, primera mención) | zero article (uncountable/plural general, nombres propios/días/idiomas)",
+      "keywords" : [
+        "definite article",
+        "indefinite article",
+        "zero article"
+      ],
+      "sourceSection" : "A1 - Categorías Gramaticales - Articles"
+    },
+    {
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "10-16",
+      "level" : "A1",
+      "structureAffirmative" : "Orden de adjetivos múltiples: Opinion > Size > Age > Shape > Color > Origin > Material > Purpose. Comparativos: -er/more; Superlativos: -est/most.",
+      "keywords" : [
+        "comparative",
+        "superlative",
+        "-ed vs -ing adjectives"
+      ],
+      "sourceSection" : "A1 - Categorías Gramaticales - Adjectives",
+      "commonErrors" : "-ED describe el sentimiento que experimenta una persona (I am bored); -ING describe lo que causa ese sentimiento (The movie is boring).",
+      "usage" : "Los adjectives describen/califican a un noun. En inglés nunca cambian por género o número y normalmente preceden al noun.",
+      "name" : "Adjectives",
+      "examples" : [
+        "a beautiful big old round red Spanish wooden wedding dress",
+        "fast→faster",
+        "big→bigger",
+        "happy→happier",
+        "expensive→more expensive",
+        "good→better",
+        "bad→worse"
+      ]
+    },
+    {
+      "usage" : "Los adverbs modifican un verbo, un adjetivo, otro adverbio o toda una cláusula. Subtipos: manner, time, frequency, place, degree.",
+      "name" : "Adverbs",
+      "examples" : [
+        "She always wakes up early.",
+        "She is very happy.",
+        "This coffee is too hot.",
+        "here, there, everywhere, nowhere"
+      ],
+      "level" : "A1",
+      "sourcePage" : "17-20",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourceSection" : "A1 - Categorías Gramaticales - Adverbs",
+      "keywords" : [
+        "manner",
+        "frequency",
+        "degree",
+        "place",
+        "time"
+      ],
+      "structureAffirmative" : "Manner: adjective + -ly/-ally (quick→quickly, happy→happily, bad→badly)."
+    },
+    {
+      "keywords" : [
+        "personal",
+        "possessive",
+        "reflexive",
+        "demonstrative",
+        "interrogative",
+        "indefinite"
+      ],
+      "sourceSection" : "A1 - Categorías Gramaticales - Pronouns",
+      "sourcePage" : "21-24",
+      "level" : "A1",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "name" : "Pronouns",
+      "examples" : [
+        "I/me, you/you, he/him, she/her, it/it, we/us, they/them",
+        "This is my car. / This car is mine.",
+        "I cut myself.",
+        "this/that, these/those"
+      ],
+      "usage" : "Los pronouns sustituyen a un noun para evitar repetición. Subtipos: personal (subject/object), possessive, reflexive, demonstrative, interrogative, indefinite."
+    },
+    {
+      "name" : "Prepositions",
+      "examples" : [
+        "She walked into the room.",
+        "The keys are in the drawer.",
+        "The pharmacy is between the bank and the school.",
+        "I was born in 2000.",
+        "It's quarter to nine."
+      ],
+      "usage" : "Las prepositions muestran la relación entre dos elementos de la frase y siempre van seguidas de un noun o pronoun. Grupos: movimiento/dirección, lugar, tiempo.",
+      "keywords" : [
+        "movement",
+        "place",
+        "time"
+      ],
+      "sourceSection" : "A1 - Categorías Gramaticales - Prepositions",
+      "sourcePage" : "25-27",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "A1"
+    },
+    {
+      "usage" : "Palabras interrogativas para formar preguntas abiertas. What = número ilimitado de opciones; Which = conjunto limitado/conocido de opciones.",
+      "name" : "Wh- Questions",
+      "examples" : [
+        "What is your name?",
+        "Which dress do you prefer: the red one or the blue one?",
+        "Who is your teacher?",
+        "Where do you live?",
+        "When is your birthday?",
+        "Why are you late?",
+        "How do you cook pasta?"
+      ],
+      "sourcePage" : "32",
+      "level" : "A1",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourceSection" : "A1 - Wh- Questions",
+      "keywords" : [
+        "what",
+        "which",
+        "who",
+        "whose",
+        "whom",
+        "where",
+        "when",
+        "why",
+        "how"
+      ]
+    },
+    {
+      "usage" : "El 's marca posesión, usado principalmente con seres vivos, pero también con lugares/organizaciones y expresiones de tiempo/medida.",
+      "examples" : [
+        "It's Sarah's phone.",
+        "The dog's tail is long.",
+        "The school's library.",
+        "A day's work.",
+        "Two weeks' vacation.",
+        "Jack and Mary's house (posesión compartida)",
+        "Jack's and Mary's cars (posesión separada)"
+      ],
+      "name" : "Saxon Genitive",
+      "sourcePage" : "33",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "A1",
+      "keywords" : [
+        "possession",
+        "double possession"
+      ],
+      "sourceSection" : "A1 - Saxon Genitive"
+    },
+    {
+      "name" : "Verb \"to be\"",
+      "examples" : [
+        "I am María.",
+        "I am a doctor.",
+        "She is happy.",
+        "The book is on the table.",
+        "Are you okay?"
+      ],
+      "structureAffirmative" : "I am / You are / He-She-It is / We are / You are / They are",
+      "sourceSection" : "A1 - Essential Basic Verbs - to be",
+      "level" : "A1",
+      "structureInterrogative" : "Am I...? / Are you...? / Is he-she-it...? / Are we...? / Are you...? / Are they...?",
+      "commonErrors" : "Incorrecto: 'I have 20 years old.' Correcto: 'I am 20 years old.' | Incorrecto: 'He not is here.' Correcto: 'He is not here.' | Incorrecto: 'You are tired?' Correcto: 'Are you tired?' | Incorrecto: 'Its raining today.' Correcto: 'It's raining today.'",
+      "usage" : "Verbo irregular que significa 'ser/estar' según el contexto; forma distinta por sujeto.",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "35-36",
+      "structureNegative" : "I am not / You aren't / He-She-It isn't / We aren't / You aren't / They aren't"
+    },
+    {
+      "structureAffirmative" : "I have / He has",
+      "sourceSection" : "A1 - Essential Basic Verbs - to have",
+      "sourcePage" : "37",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "structureNegative" : "I do not have (don't have) / He does not have (doesn't have)",
+      "level" : "A1",
+      "examples" : [
+        "I have two brothers.",
+        "She has a car.",
+        "They have a problem.",
+        "I have eaten.",
+        "She has finished her homework."
+      ],
+      "name" : "Verb \"to have\"",
+      "structureInterrogative" : "Do I have...? / Does he have...?",
+      "usage" : "Verbo principal (posesión, relaciones, características, enfermedades, rutinas, experiencias) y verbo auxiliar (tiempos compuestos, p.ej. Present Perfect)."
+    },
+    {
+      "examples" : [
+        "Do you like music? Yes, I do. / No, I don't.",
+        "Does he work here? Yes, he does. / No, he doesn't."
+      ],
+      "name" : "Verb \"to do\"",
+      "structureInterrogative" : "Do you speak English? / Does she live near here?",
+      "usage" : "Dos funciones: verbo principal (hacer/realizar una acción) y verbo auxiliar (construye negativos/preguntas en Present Simple, sin significado literal).",
+      "sourceSection" : "A1 - Essential Basic Verbs - to do",
+      "structureAffirmative" : "I do my homework every day. / She does the dishes after dinner.",
+      "structureNegative" : "I do not (don't) like broccoli. / He does not (doesn't) play football.",
+      "sourcePage" : "38",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "A1"
+    },
+    {
+      "sourcePage" : "39",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "structureNegative" : "There isn't + singular / There aren't + plural",
+      "level" : "A1",
+      "structureAffirmative" : "There is + singular / There are + plural",
+      "sourceSection" : "A1 - There is / There are",
+      "usage" : "Expresa existencia ('hay'). There is para singular/incontable; there are para plural.",
+      "examples" : [
+        "There is a car outside.",
+        "There are many students here.",
+        "There isn't a TV in the room.",
+        "Are there any chairs?"
+      ],
+      "name" : "There is / There are",
+      "structureInterrogative" : "Is there + singular? / Are there + plural?"
+    },
+    {
+      "sourcePage" : "51-53",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "structureNegative" : "Subject + can't + base verb",
+      "usage" : "Habilidad/destreza, permiso, posibilidad.",
+      "commonErrors" : "Incorrecto: 'She cans speak English.' Correcto: 'She can speak English.' | Incorrecto: 'He doesn't can swim.' Correcto: 'He can't swim.' | Incorrecto: 'You can help me?' Correcto: 'Can you help me?'",
+      "structureInterrogative" : "Can + subject + base verb...?",
+      "level" : "A2",
+      "sourceSection" : "A2 - Modal Verbs - Can/Can't",
+      "structureAffirmative" : "Subject + can + base verb",
+      "name" : "Modal Verbs: Can / Can't",
+      "examples" : [
+        "She can cook very well.",
+        "They can't drive at night.",
+        "Can you help me?",
+        "It can rain later."
+      ]
+    },
+    {
+      "structureAffirmative" : "Subject + could + base verb",
+      "sourceSection" : "A2 - Modal Verbs - Could",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "53",
+      "structureNegative" : "Subject + couldn't + base verb",
+      "level" : "A2",
+      "examples" : [
+        "I could read when I was four.",
+        "Could you pass me the salt, please?",
+        "It could be dangerous to go there alone.",
+        "You could try asking for help."
+      ],
+      "structureInterrogative" : "Could + subject + base verb...?",
+      "name" : "Modal Verbs: Could / Couldn't",
+      "usage" : "Habilidad en el pasado, petición educada, posibilidad, sugerencia, situación hipotética."
+    },
+    {
+      "name" : "Modal Verbs: Should / Shouldn't",
+      "examples" : [
+        "You should eat more vegetables.",
+        "She shouldn't talk to him like that.",
+        "You should arrive 10 minutes early."
+      ],
+      "usage" : "Opinión, sugerencia o juicio personal sobre lo que sería mejor; presente o futuro cercano, no pasado.",
+      "sourceSection" : "A2 - Modal Verbs - Should",
+      "level" : "A2",
+      "sourcePage" : "54",
+      "sourceDocument" : "Essential Grammar A1-C1"
+    },
+    {
+      "usage" : "Obligación/necesidad fuerte, o deducción de alta probabilidad.",
+      "name" : "Modal Verbs: Must / Mustn't",
+      "examples" : [
+        "You must wear a seatbelt.",
+        "Students must arrive on time.",
+        "She must be tired."
+      ],
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "55",
+      "level" : "A2",
+      "sourceSection" : "A2 - Modal Verbs - Must"
+    },
+    {
+      "sourcePage" : "68",
+      "level" : "A2",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "structureNegative" : "I am not going to study tonight.",
+      "structureAffirmative" : "I am going to study tonight.",
+      "sourceSection" : "A2 - Future going to",
+      "usage" : "Planes ya decididos y predicciones basadas en evidencia presente.",
+      "structureInterrogative" : "Are you going to study tonight?",
+      "name" : "Future \"going to\"",
+      "examples" : [
+        "I'm going to start the gym next week.",
+        "Look at those clouds! It's going to rain."
+      ]
+    },
+    {
+      "examples" : [
+        "If you heat water to 100°C, it boils.",
+        "If I'm late, my boss gets angry.",
+        "People get sunburnt if they don't wear sunscreen."
+      ],
+      "name" : "Zero Conditional",
+      "usage" : "Hechos siempre verdaderos, científicos, reglas con consecuencias inevitables, hábitos/rutinas.",
+      "structureAffirmative" : "If + present simple, present simple",
+      "sourceSection" : "B1 - Conditionals - Zero",
+      "sourcePage" : "74",
+      "level" : "B1",
+      "sourceDocument" : "Essential Grammar A1-C1"
+    },
+    {
+      "examples" : [
+        "If it rains, we'll cancel the picnic.",
+        "If we leave now, we can catch the train.",
+        "If you see Anna, you should tell her the truth."
+      ],
+      "name" : "First Conditional",
+      "usage" : "Situaciones futuras probables si se cumple una condición (alta probabilidad).",
+      "structureAffirmative" : "If + present simple, will + infinitive (también can/may/might/should en la principal)",
+      "sourceSection" : "B1 - Conditionals - First",
+      "sourcePage" : "75-76",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "B1"
+    },
+    {
+      "sourceSection" : "B1 - Conditionals - Second",
+      "structureAffirmative" : "If + past simple, would + infinitive",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "77",
+      "level" : "B1",
+      "name" : "Second Conditional",
+      "examples" : [
+        "If I had a car, I would drive to work.",
+        "If I were you, I would take the job."
+      ],
+      "usage" : "Situaciones hipotéticas/imaginarias, irreales en el presente o poco probables; deseos, consejos."
+    },
+    {
+      "usage" : "Situaciones pasadas irreales — cosas que no pasaron pero podrían haber pasado bajo otras circunstancias; arrepentimiento, análisis de resultados alternativos.",
+      "examples" : [
+        "If I had studied, I would have passed the exam.",
+        "She wouldn't have missed the train if she had left earlier."
+      ],
+      "name" : "Third Conditional",
+      "sourcePage" : "78",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "B1",
+      "structureAffirmative" : "If + past perfect, would have + past participle",
+      "sourceSection" : "B1 - Conditionals - Third"
+    },
+    {
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "80-82",
+      "level" : "B1",
+      "sourceSection" : "B1 - Comparatives",
+      "usage" : "Comparativos de adjetivos cortos (+er) y largos (more+adj); de igualdad (as...as); proporcionales (the more...the more).",
+      "name" : "Comparatives (simple y avanzados)",
+      "examples" : [
+        "Mark is taller than Lucas.",
+        "Her story is more interesting than yours.",
+        "This book is as interesting as the movie.",
+        "The more you work, the more you earn."
+      ]
+    },
+    {
+      "usage" : "Prefer = preferencia habitual/permanente (prefer + gerund + to + gerund). Would prefer = preferencia específica, más formal. Would rather = similar pero más informal, sin 'to'.",
+      "commonErrors" : "Incorrecto: 'I would rather to eat at home.' Correcto: 'I would rather eat at home.' | Incorrecto: 'I prefer to read than watch movies.' Correcto: 'I prefer reading to watching movies.'",
+      "examples" : [
+        "I prefer reading to watching TV.",
+        "I'd prefer to go out later.",
+        "I'd rather stay home tonight."
+      ],
+      "name" : "Would Rather / Would Prefer / Prefer",
+      "sourcePage" : "85-89",
+      "level" : "B1",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourceSection" : "B1 - Liking Expressions Intermediate"
+    },
+    {
+      "usage" : "Estructuras que destacan/enfatizan una parte específica de la frase — quién, qué, cuándo, dónde o cómo pasó algo.",
+      "name" : "Cleft Sentences",
+      "examples" : [
+        "It was Sarah who cooked the dinner.",
+        "It was last summer when I learned to surf.",
+        "What I need right now is a break."
+      ],
+      "level" : "B2C",
+      "sourcePage" : "98-100",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourceSection" : "B2/C - Cleft Sentences",
+      "structureAffirmative" : "It + to be + elemento enfatizado + who/that/which + resto | What + subject + verb + main verb + complement"
+    },
+    {
+      "keywords" : [
+        "Never",
+        "Rarely",
+        "Seldom",
+        "Not only",
+        "Hardly",
+        "No sooner",
+        "Under no circumstances"
+      ],
+      "sourceSection" : "B2/C - Inversions",
+      "sourcePage" : "101-107",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "B2C",
+      "name" : "Inversions",
+      "examples" : [
+        "Never have I felt so confident on stage.",
+        "No sooner had he left than it began to rain.",
+        "Should you need any help, let me know.",
+        "Had they arrived earlier, they would have caught the train."
+      ],
+      "usage" : "Técnica de énfasis avanzada que invierte el orden sujeto-verbo; común en registros formales (académico, periodístico, literario)."
+    },
+    {
+      "usage" : "Indica que otra persona realiza una acción por/para nosotros. Have = más formal; Get = más informal, idea de conseguir que se haga.",
+      "examples" : [
+        "I had my hair cut.",
+        "He got his car fixed.",
+        "My parents made me clean my room.",
+        "They allowed us to enter the building."
+      ],
+      "name" : "Causative Structures (have/get + V3)",
+      "sourcePage" : "108-111",
+      "level" : "B2C",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourceSection" : "B2/C - Causative Structures",
+      "structureAffirmative" : "Subject + have/get + object + past participle"
+    },
+    {
+      "examples" : [
+        "If I had studied medicine, I would be a doctor now.",
+        "If I were more responsible, I would have finished the project on time."
+      ],
+      "name" : "Mixed Conditionals",
+      "usage" : "Cuando el tiempo de la condición y el de la consecuencia no coinciden.",
+      "structureAffirmative" : "Tipo 1: If + past perfect, would + base verb (pasado→presente). Tipo 2: If + past simple, would have + past participle (presente→pasado).",
+      "sourceSection" : "B2/C - Mixed Conditionals",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "112-113",
+      "level" : "B2C"
+    },
+    {
+      "sourcePage" : "118-120",
+      "level" : "B2C",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "structureAffirmative" : "Modal + have + past participle",
+      "sourceSection" : "B2/C - Advanced Modal Verbs",
+      "usage" : "Deducciones, críticas y posibilidades sobre el pasado.",
+      "examples" : [
+        "She must have heard the news already.",
+        "You should have told me the truth.",
+        "You could have called me!",
+        "I would have helped you if I had known."
+      ],
+      "name" : "Perfect Modals (must/should/could/might/would + have)"
+    },
+    {
+      "examples" : [
+        "The meal was prepared by the chef.",
+        "My bike was stolen last night.",
+        "Results will be published next week."
+      ],
+      "name" : "Passive Voice",
+      "usage" : "Cambia el foco hacia la acción o quien la recibe en vez de quien la realiza.",
+      "sourceSection" : "B2/C - Passive Voice",
+      "structureAffirmative" : "Subject + to be (conjugado) + past participle + by agent",
+      "level" : "B2C",
+      "sourcePage" : "121-123",
+      "sourceDocument" : "Essential Grammar A1-C1"
+    },
+    {
+      "sourcePage" : "124-126",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "B2C",
+      "sourceSection" : "B2/C - Reported Speech",
+      "usage" : "Repetir lo que alguien dijo/pensó/preguntó sin citar sus palabras exactas. Backshift solo si el verbo introductorio está en pasado.",
+      "examples" : [
+        "She said, \"I am tired.\" → She said (that) she was tired.",
+        "\"Are you coming?\" → She asked if I was coming.",
+        "\"Sit down!\" → The teacher told me to sit down."
+      ],
+      "name" : "Reported Speech"
+    },
+    {
+      "level" : "A1",
+      "sourceSection" : "A1 - Present Simple",
+      "structureAffirmative" : "Sujeto + verbo base (+s/-es en 3ª persona): I work. / She works.",
+      "name" : "Present Simple",
+      "examples" : [
+        "I work.",
+        "She works.",
+        "I do not work.",
+        "Does it work?"
+      ],
+      "sourcePage" : "40",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "structureNegative" : "Sujeto + do/does + not + infinitivo sin to: I do not (don't) work. / She does not (doesn't) work.",
+      "usage" : "Acciones habituales o rutinas; hechos generales o científicos; horarios o programas (\"The plane leaves at 4 o'clock\").",
+      "commonErrors" : "Ortografía de la 3ª persona: -o/-ss/-sh/-ch/-x → -es (do→does, wish→wishes); vocal+y → +s (say→says); consonante+y → -ies (try→tries).",
+      "structureInterrogative" : "Do/Does + sujeto + infinitivo sin to: Do you work? / Does she work?"
+    },
+    {
+      "usage" : "Decir lo que pasa en el momento en que se habla; expresar lo que haremos con total seguridad en un futuro próximo.",
+      "structureInterrogative" : "Am/Is/Are + sujeto + verbo-ing: Are you working? / Is she working?",
+      "name" : "Present Continuous",
+      "examples" : [
+        "I am working.",
+        "She is working.",
+        "I am not working.",
+        "Are you working?"
+      ],
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "41",
+      "structureNegative" : "Sujeto + am/is/are + not + verbo-ing: I am not working. / They are not working.",
+      "level" : "A1",
+      "sourceSection" : "A1 - Present Continuous",
+      "structureAffirmative" : "Sujeto + am/is/are + verbo-ing: I am working. / She is working."
+    },
+    {
+      "level" : "A1",
+      "structureAffirmative" : "Sujeto + verbo en pasado (-ed si es regular, o la 2ª columna de la tabla de verbos irregulares): I worked. / She worked.",
+      "sourceSection" : "A1 - Past Simple",
+      "name" : "Past Simple",
+      "examples" : [
+        "I worked.",
+        "I did not work.",
+        "Did she work?"
+      ],
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "42",
+      "structureNegative" : "Sujeto + did not (didn't) + infinitivo sin to: I did not work.",
+      "commonErrors" : "Verbo regular: añadir -d/-ed. Verbo irregular: usar la columna correspondiente de la tabla de verbos irregulares (ver Irregular Verbs).",
+      "usage" : "Acciones acabadas que ocurrieron en un momento del pasado; contar cómo eran las cosas en el pasado (\"In the 19th century, London was a...\").",
+      "structureInterrogative" : "Did + sujeto + infinitivo sin to: Did you work?"
+    },
+    {
+      "sourceSection" : "A1 - Past Continuous",
+      "structureAffirmative" : "Sujeto + was/were + verbo-ing: I was working. / They were working.",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "46",
+      "structureNegative" : "Sujeto + was/were + not + verbo-ing: I was not working.",
+      "level" : "A1",
+      "examples" : [
+        "I was working.",
+        "I was not working.",
+        "Were you working?"
+      ],
+      "structureInterrogative" : "Was/Were + sujeto + verbo-ing: Was she working?",
+      "name" : "Past Continuous",
+      "usage" : "Decir lo que estaba ocurriendo en un momento concreto del pasado."
+    },
+    {
+      "examples" : [
+        "I will go.",
+        "You won't succeed.",
+        "Will he arrive soon?",
+        "Shall we succeed?"
+      ],
+      "name" : "Modal Verbs: Will / Shall",
+      "structureInterrogative" : "Will + subject + base verb?: Will I go?",
+      "usage" : "Hablar del futuro, decisiones y ofertas. Will = más común e informal. Shall = formal, principalmente con I/We.",
+      "structureAffirmative" : "Subject + will + base verb: I will go.",
+      "sourceSection" : "A2 - Will / Shall",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "57",
+      "structureNegative" : "Subject + will not (won't) + base verb: I will not (won't) go.",
+      "level" : "A2"
+    },
+    {
+      "name" : "Modal Verbs: May / Might",
+      "structureInterrogative" : "May I borrow your pen? / Might we ask a question?",
+      "examples" : [
+        "May I use your phone?",
+        "You might be allowed later."
+      ],
+      "usage" : "Posibilidades, suposiciones, dar y pedir permiso. May = más confianza en respuesta positiva; Might = más formal para preguntar, más incertidumbre.",
+      "structureAffirmative" : "I may visit my friend tomorrow. / He might travel next week.",
+      "sourceSection" : "A2 - May / Might",
+      "sourcePage" : "58",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "A2",
+      "structureNegative" : "She may not come to the party. / They might not finish on time."
+    },
+    {
+      "sourceSection" : "A2 - Future Simple",
+      "structureAffirmative" : "Sujeto + will + infinitivo sin to: I will work.",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "69",
+      "structureNegative" : "Sujeto + will not (won't) + infinitivo sin to: I will not work.",
+      "level" : "A2",
+      "examples" : [
+        "I will work.",
+        "It will not work.",
+        "Will she work?"
+      ],
+      "name" : "Future Simple",
+      "structureInterrogative" : "Will + sujeto + infinitivo sin to: Will you work?",
+      "usage" : "Predicciones o hechos futuros; horarios establecidos; decisiones repentinas."
+    },
+    {
+      "structureAffirmative" : "Sujeto + will be + verbo-ing: I will be working.",
+      "sourceSection" : "A2 - Future Continuous",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "70",
+      "level" : "A2",
+      "structureNegative" : "Sujeto + will not (won't) be + verbo-ing: I will not be working.",
+      "name" : "Future Continuous",
+      "structureInterrogative" : "Will + sujeto + be + verbo-ing?: Will you be working?",
+      "examples" : [
+        "I will be working.",
+        "She will not be working.",
+        "Will they be working?"
+      ],
+      "usage" : "Expresar lo que estará ocurriendo en un momento determinado del futuro."
+    },
+    {
+      "examples" : [
+        "I have worked.",
+        "I have not worked.",
+        "Have you worked?"
+      ],
+      "structureInterrogative" : "Have/Has + sujeto + participio pasado: Have you worked?",
+      "name" : "Present Perfect Simple",
+      "usage" : "Una acción ocurrió en el pasado y el resultado importa ahora; hablar de cosas hechas alguna vez; decir algo reciente que ha pasado hace relativamente poco.",
+      "structureAffirmative" : "Sujeto + have/has + participio pasado: I have worked. / She has worked.",
+      "sourceSection" : "B1 - Present Perfect Simple",
+      "sourcePage" : "90",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "B1",
+      "structureNegative" : "Sujeto + have/has + not + participio pasado: I have not worked."
+    },
+    {
+      "structureInterrogative" : "Have/Has + sujeto + been + verbo-ing?: Have you been working?",
+      "name" : "Present Perfect Continuous",
+      "examples" : [
+        "I have been working.",
+        "She has not been working.",
+        "Has he been working?"
+      ],
+      "usage" : "Acciones que empezaron en el pasado y continúan ahora; acciones que acaban de terminar y tienen efecto ahora; enfatiza la actividad, no el resultado.",
+      "structureAffirmative" : "Sujeto + have/has + been + verbo-ing: I have been working.",
+      "sourceSection" : "B1 - Present Perfect Continuous",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "91",
+      "structureNegative" : "Sujeto + have/has + not + been + verbo-ing: I have not been working.",
+      "level" : "B1"
+    },
+    {
+      "structureAffirmative" : "Sujeto + had + participio pasado: I had worked.",
+      "sourceSection" : "B1 - Past Perfect Simple",
+      "sourcePage" : "92",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "B1",
+      "structureNegative" : "Sujeto + had not (hadn't) + participio pasado: I had not worked.",
+      "name" : "Past Perfect Simple",
+      "structureInterrogative" : "Had + sujeto + participio pasado?: Had you worked?",
+      "examples" : [
+        "I had worked.",
+        "I had not worked.",
+        "Had she worked?"
+      ],
+      "usage" : "Situar una acción pasada anterior a otro punto de referencia en el pasado."
+    },
+    {
+      "examples" : [
+        "I had been working.",
+        "I had not been working.",
+        "Had she been working?"
+      ],
+      "name" : "Past Perfect Continuous",
+      "structureInterrogative" : "Had + sujeto + been + verbo-ing?: Had you been working?",
+      "usage" : "Enfatiza la duración de una acción en curso antes de otro momento del pasado.",
+      "structureAffirmative" : "Sujeto + had been + verbo-ing: I had been working.",
+      "sourceSection" : "B1 - Past Perfect Continuous",
+      "sourcePage" : "93",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "level" : "B1",
+      "structureNegative" : "Sujeto + had not (hadn't) been + verbo-ing: I had not been working."
+    },
+    {
+      "level" : "B2C",
+      "sourceSection" : "B2/C - Future Perfect Simple",
+      "structureAffirmative" : "Sujeto + will have + participio pasado: I will have worked.",
+      "name" : "Future Perfect Simple",
+      "examples" : [
+        "I will have worked.",
+        "I will not have worked.",
+        "Will she have worked?"
+      ],
+      "sourcePage" : "96",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "structureNegative" : "Sujeto + will not have + participio pasado: I will not have worked.",
+      "usage" : "Decir que una acción habrá terminado en un momento concreto del futuro.",
+      "commonErrors" : "El propio libro de origen imprime la cabecera de negación como 'will have' en vez de 'will not have' en esta página — se ha corregido aquí porque el resto del documento (incl. el resumen final de tiempos verbales) confirma que la forma correcta es 'will not have'.",
+      "structureInterrogative" : "Will + sujeto + have + participio pasado?: Will you have worked?"
+    },
+    {
+      "sourceSection" : "B2/C - Future Perfect Continuous",
+      "structureAffirmative" : "Sujeto + will have been + verbo-ing: I will have been working.",
+      "sourcePage" : "97",
+      "level" : "B2C",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "structureNegative" : "Sujeto + will not have been + verbo-ing: I will not have been working.",
+      "structureInterrogative" : "Will + sujeto + have been + verbo-ing?: Will you have been working?",
+      "name" : "Future Perfect Continuous",
+      "examples" : [
+        "I will have been working.",
+        "I will not have been working.",
+        "Will she have been working?"
+      ],
+      "usage" : "Enfatiza la duración de una acción que continuará hasta un punto concreto del futuro."
+    },
+    {
+      "reviewRequired" : false,
+      "usage" : "Tabla de referencia de los verbos irregulares más comunes en inglés (Infinitivo – Pasado Simple – Participio Pasado – Español). Los verbos irregulares no siguen la regla de añadir -d/-ed para formar el Pasado Simple ni el Participio Pasado (usado en Present Perfect, Past Perfect y voz pasiva) — hay que memorizarlos.",
+      "examples" : [
+        "Arise – Arose – Arisen – Surgir, Levantarse",
+        "Awake – Awoke – Awoken – Despertarse",
+        "Be/ am, are, is – Was / Were – Been – Ser / Estar",
+        "Bear – Bore – Borne / Born – Soportar, dar a luz",
+        "Beat – Beat – Beaten – Golpear",
+        "Become – Became – Become – Llegar a Ser",
+        "Begin – Began – Begun – Empezar",
+        "Bend – Bent – Bent – Doblar",
+        "Bet – Bet – Bet – Apostar",
+        "Bind – Bound – Bound – Atar, encuadernar",
+        "Bid – Bid – Bid – Pujar",
+        "Bite – Bit – Bitten – Morder",
+        "Bleed – Bled – Bled – Sangrar",
+        "Blow – Blew – Blown – Soplar",
+        "Break – Broke – Broken – Romper",
+        "Breed – Bred – Bred – Criar",
+        "Bring – Brought – Brought – Traer Llevar",
+        "Broadcast – Broadcast – Broadcast – Radiar",
+        "Build – Built – Built – Edificar",
+        "Burn – Burnt / Burned – Burnt / Burned – Quemar",
+        "Burst – Burst – Burst – Reventar",
+        "Buy – Bought – Bought – Comprar",
+        "Cast – Cast – Cast – Arrojar",
+        "Catch – Caught – Caught – Coger",
+        "Come – Came – Come – Venir",
+        "Cost – Cost – Cost – Costar",
+        "Cut – Cut – Cut – Cortar",
+        "Choose – Chose – Chosen – Elegir",
+        "Cling – Clung – Clung – Agarrarse",
+        "Creep – Crept – Crept – Arrastrarse",
+        "Deal – Dealt – Dealt – Tratar",
+        "Dig – Dug – Dug – Cavar",
+        "Do (Does) – Did – Done – Hacer",
+        "Draw – Drew – Drawn – Dibujar",
+        "Dream – Dreamt /Dreamed – Dreamt /Dreamed – Soñar",
+        "Drink – Drank – Drunk – Beber",
+        "Drive – Drove – Driven – Conducir",
+        "Eat – Ate – Eaten – Comer",
+        "Fall – Fell – Fallen – Caer",
+        "Feed – Fed – Fed – Alimentar",
+        "Feel – Felt – Felt – Sentir",
+        "Fight – Fought – Fought – Luchar",
+        "Find – Found – Found – Encontrar",
+        "Flee – Fled – Fled – Huir",
+        "Fly – Flew – Flown – Volar",
+        "Forbid – Forbade – Forbidden – Prohibir",
+        "Forget – Forgot – Forgotten – Olvidar",
+        "Forgive – Forgave – Forgiven – Perdonar",
+        "Freeze – Froze – Frozen – Helar",
+        "Get – Got – Got / Gotten – Obtener",
+        "Give – Gave – Given – Dar",
+        "Go (Goes) – Went – Gone – Ir",
+        "Grow – Grew – Grown – Crecer",
+        "Grind – Ground – Ground – Moler",
+        "Hang – Hung – Hung – Colgar",
+        "Have – Had – Had – Haber o Tener",
+        "Hear – Heard – Heard – Oir",
+        "Hide – Hid – Hidden – Ocultar",
+        "Hit – Hit – Hit – Golpear",
+        "Hold – Held – Held – Agarrar Celebrar",
+        "Hurt – Hurt – Hurt – Herir",
+        "Keep – Kept – Kept – Conservar",
+        "Know – Knew – Known – Saber Conocer",
+        "Kneel – Knelt – Knelt – Arrodillarse",
+        "Knit – Knit – Knit – Hacer punto",
+        "Lay – Laid – Laid – Poner",
+        "Lead – Led – Led – Conducir",
+        "Lean – Leant – Leant – Apoyarse",
+        "Leap – Leapt – Leapt – Brincar",
+        "Learn – Learnt / Learned – Learnt / Learned – Aprender",
+        "Leave – Left – Left – Dejar",
+        "Lend – Lent – Lent – Prestar",
+        "Let – Let – Let – Permitir",
+        "Lie – Lay – Lain – Echarse",
+        "Light – Lit – Lit – Encender",
+        "Lose – Lost – Lost – Perder",
+        "Make – Made – Made – Hacer",
+        "Mean – Meant – Meant – Significar",
+        "Meet – Met – Met – Encontrar",
+        "Mistake – Mistook – Mistaken – Equivocar",
+        "Overcome – Overcame – Overcome – Vencer",
+        "Pay – Paid – Paid – Pagar",
+        "Put – Put – Put – Poner",
+        "Read – Read – Read – Leer",
+        "Ride – Rode – Ridden – Montar",
+        "Ring – Rang – Rung – Llamar",
+        "Rise – Rose – Risen – Levantarse",
+        "Run – Ran – Run – Correr",
+        "Say – Said – Said – Decir",
+        "See – Saw – Seen – Ver",
+        "Seek – Sought – Sought – Buscar",
+        "Sell – Sold – Sold – Vender",
+        "Send – Sent – Sent – Enviar",
+        "Set – Set – Set – Poner(se)",
+        "Sew – Sewed – Sewed / Sewn – Coser",
+        "Shake – Shook – Shaken – Sacudir",
+        "Shear – Shore – Shorn – Esquilar",
+        "Shine – Shone – Shone – Brillar",
+        "Shoot – Shot – Shot – Disparar",
+        "Show – Showed – Shown – Mostrar",
+        "Shrink – Shrank – Shrunk – Encogerse",
+        "Shut – Shut – Shut – Cerrar",
+        "Sing – Sang – Sung – Cantar",
+        "Sink – Sank – Sunk – Hundir",
+        "Sit – Sat – Sat – Sentarse",
+        "Sleep – Slept – Slept – Dormir",
+        "Slide – Slid – Slid – Resbalar",
+        "Smell – Smelt – Smelt – Oler",
+        "Sow – Sowed – Sowed / Sown – Sembrar",
+        "Speak – Spoke – Spoken – Hablar",
+        "Speed – Sped – Sped – Acelerar",
+        "Spell – Spelt – Spelt – Deletrear",
+        "Spend – Spent – Spent – Gastar",
+        "Spill – Spilt / Spilled – Spilt / Spilled – Derramar",
+        "Spin – Spun – Spun – Hilar",
+        "Spit – Spat – Spat – Escupir",
+        "Split – Split – Split – Hender / partir / rajar",
+        "Spoil – Spoilt / Spoiled – Spoilt / Spoiled – Estropear",
+        "Spread – Spread – Spread – Extender",
+        "Spring – Sprang – Sprung – Saltar",
+        "Stand – Stood – Stood – Estar en pie",
+        "Steal – Stole – Stolen – Robar",
+        "Stick – Stuck – Stuck – Pegar Engomar",
+        "Sting – Stung – Stung – Picar",
+        "Stink – Stank/Stunk – Stunk – Apestar",
+        "Stride – Strode – Stridden – Dar zancadas",
+        "Strike – Struck – Struck – Golpear",
+        "Swear – Swore – Sworn – Jurar",
+        "Sweat – Sweat – Sweat – Sudar",
+        "Sweep – Swept – Swept – Barrer",
+        "Swell – Swelled – Swollen – Hinchar",
+        "Swim – Swam – Swum – Nadar",
+        "Swing – Swung – Swung – Columpiarse",
+        "Take – Took – Taken – Coger",
+        "Teach – Taught – Taught – Enseñar",
+        "Tear – Tore – Torn – Rasgar",
+        "Tell – Told – Told – Decir",
+        "Think – Thought – Thought – Pensar",
+        "Throw – Threw – Thrown – Arrojar Tirar",
+        "Thrust – Thrust – Thrust – Introducir",
+        "Tread – Trod – Trodden – Pisar, hollar",
+        "Understand – Understood – Understood – Entender",
+        "Undergo – Underwent – Undergone – Sufrir",
+        "Undertake – Undertook – Undertaken – Emprender",
+        "Wake – Woke – Woken – Despertarse",
+        "Wear – Wore – Worn – Llevar puesto",
+        "Weave – Wove – Woven – Tejer",
+        "Weep – Wept – Wept – Llorar",
+        "Wet – Wet – Wet – Mojar",
+        "Win – Won – Won – Ganar",
+        "Wind – Wound – Wound – Enrollar",
+        "Withdraw – Withdrew – Withdrawn – Retirarse",
+        "Wring – Wrung – Wrung – Torcer",
+        "Write – Wrote – Written – Escribir"
+      ],
+      "name" : "Verbos Irregulares (tabla completa)",
+      "level" : "EXTRA",
+      "sourcePage" : "43-45",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "keywords" : [],
+      "sourceSection" : "Irregular Verbs reference table"
+    }
+  ]
+}

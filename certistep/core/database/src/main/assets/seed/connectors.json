@@ -1,0 +1,486 @@
+{
+  "connectors" : [
+    {
+      "function" : "addition",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "62",
+      "sourceSection" : "A2 - Connectors - Coordinating",
+      "phrase" : "and"
+    },
+    {
+      "function" : "contrast",
+      "sourcePage" : "62",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "phrase" : "but",
+      "sourceSection" : "A2 - Connectors - Coordinating"
+    },
+    {
+      "phrase" : "or",
+      "sourceSection" : "A2 - Connectors - Coordinating",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "62",
+      "function" : "coordinating"
+    },
+    {
+      "function" : "cause and effect",
+      "sourcePage" : "62",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourceSection" : "A2 - Connectors - Subordinating",
+      "phrase" : "because"
+    },
+    {
+      "phrase" : "although",
+      "sourceSection" : "A2 - Connectors - Subordinating",
+      "function" : "contrast",
+      "sourcePage" : "62",
+      "sourceDocument" : "Essential Grammar A1-C1"
+    },
+    {
+      "phrase" : "since",
+      "sourceSection" : "A2 - Connectors - Subordinating",
+      "sourcePage" : "62",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "cause and effect"
+    },
+    {
+      "phrase" : "unless",
+      "sourceSection" : "A2 - Connectors - Subordinating",
+      "function" : "subordinating",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "62"
+    },
+    {
+      "function" : "contrast",
+      "sourcePage" : "62",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "phrase" : "whereas",
+      "sourceSection" : "A2 - Connectors - Subordinating"
+    },
+    {
+      "function" : "addition",
+      "sourcePage" : "63",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "phrase" : "as well as",
+      "sourceSection" : "A2 - Connectors - Compound"
+    },
+    {
+      "phrase" : "as soon as",
+      "sourceSection" : "A2 - Connectors - Compound",
+      "function" : "sequence/order",
+      "sourcePage" : "63",
+      "sourceDocument" : "Essential Grammar A1-C1"
+    },
+    {
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "63",
+      "function" : "cause and effect",
+      "sourceSection" : "A2 - Connectors - Compound",
+      "phrase" : "so that"
+    },
+    {
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "63",
+      "function" : "correlative",
+      "sourceSection" : "A2 - Connectors - Correlative",
+      "phrase" : "both...and"
+    },
+    {
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "63",
+      "function" : "correlative",
+      "sourceSection" : "A2 - Connectors - Correlative",
+      "phrase" : "either...or"
+    },
+    {
+      "sourcePage" : "63",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "correlative",
+      "sourceSection" : "A2 - Connectors - Correlative",
+      "phrase" : "not only...but also"
+    },
+    {
+      "spanish" : "además",
+      "phrase" : "moreover",
+      "sourceSection" : "A2 - Connectors - Addition",
+      "sourcePage" : "64",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "addition"
+    },
+    {
+      "spanish" : "además",
+      "function" : "addition",
+      "sourcePage" : "64",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "phrase" : "in addition",
+      "sourceSection" : "A2 - Connectors - Addition"
+    },
+    {
+      "spanish" : "sin embargo",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "64",
+      "function" : "contrast",
+      "sourceSection" : "A2 - Connectors - Contrast",
+      "phrase" : "however"
+    },
+    {
+      "function" : "contrast",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "64",
+      "sourceSection" : "A2 - Connectors - Contrast",
+      "phrase" : "nevertheless",
+      "spanish" : "sin embargo/no obstante"
+    },
+    {
+      "function" : "contrast",
+      "sourcePage" : "64",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "phrase" : "on the other hand",
+      "sourceSection" : "A2 - Connectors - Contrast",
+      "spanish" : "por otro lado"
+    },
+    {
+      "spanish" : "por lo tanto",
+      "function" : "cause and effect",
+      "sourcePage" : "65",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourceSection" : "A2 - Connectors - Cause and effect",
+      "phrase" : "therefore"
+    },
+    {
+      "function" : "cause and effect",
+      "sourcePage" : "65",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourceSection" : "A2 - Connectors - Cause and effect",
+      "phrase" : "as a result",
+      "spanish" : "como resultado"
+    },
+    {
+      "spanish" : "debido a",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "65",
+      "function" : "cause and effect",
+      "sourceSection" : "A2 - Connectors - Cause and effect",
+      "phrase" : "due to"
+    },
+    {
+      "spanish" : "por ejemplo",
+      "sourceSection" : "A2 - Connectors - Exemplification",
+      "phrase" : "for example",
+      "sourcePage" : "65",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "exemplification"
+    },
+    {
+      "phrase" : "such as",
+      "sourceSection" : "A2 - Connectors - Exemplification",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "65",
+      "function" : "exemplification",
+      "spanish" : "tal como"
+    },
+    {
+      "sourceSection" : "A2 - Connectors - Comparison",
+      "phrase" : "similarly",
+      "sourcePage" : "66",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "comparison",
+      "spanish" : "de manera similar"
+    },
+    {
+      "spanish" : "igualmente",
+      "phrase" : "likewise",
+      "sourceSection" : "A2 - Connectors - Comparison",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "66",
+      "function" : "comparison"
+    },
+    {
+      "spanish" : "en primer lugar",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "66",
+      "function" : "sequence/order",
+      "phrase" : "firstly",
+      "sourceSection" : "A2 - Connectors - Sequence"
+    },
+    {
+      "function" : "sequence/order",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "66",
+      "phrase" : "finally",
+      "sourceSection" : "A2 - Connectors - Sequence",
+      "spanish" : "finalmente"
+    },
+    {
+      "phrase" : "in conclusion",
+      "sourceSection" : "A2 - Connectors - Summary",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "67",
+      "function" : "summary/conclusion",
+      "spanish" : "en conclusión"
+    },
+    {
+      "spanish" : "para resumir",
+      "sourceSection" : "A2 - Connectors - Summary",
+      "phrase" : "to sum up",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "67",
+      "function" : "summary/conclusion"
+    },
+    {
+      "spanish" : "en general",
+      "phrase" : "overall",
+      "sourceSection" : "A2 - Connectors - Summary",
+      "sourcePage" : "67",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "summary/conclusion"
+    },
+    {
+      "function" : "emphasis",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "67",
+      "sourceSection" : "A2 - Connectors - Emphasis",
+      "phrase" : "in fact",
+      "spanish" : "de hecho"
+    },
+    {
+      "phrase" : "indeed",
+      "sourceSection" : "A2 - Connectors - Emphasis",
+      "function" : "emphasis",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "67",
+      "spanish" : "en efecto"
+    },
+    {
+      "register" : "informal",
+      "example" : "Let us dive deeper into it and pin down the reasons why….",
+      "phrase" : "Let us dive deeper into it and pin down",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "sourcePage" : "130",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "spanish" : "Vamos a meternos de lleno en el tema y determinar…",
+      "formalEquivalent" : "Le[t]'s undertake this issue and ascer[t]ian *(source: \"Le tus undertake this issue and ascertian\")*"
+    },
+    {
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "phrase" : "I must make clear that",
+      "example" : "Yet, I must make clear that the ones who complain…..",
+      "register" : "informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "130",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "spanish" : "Debo aclarar"
+    },
+    {
+      "spanish" : "Sin lugar a dudas",
+      "sourcePage" : "130",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "example" : "I am sure, without a doubt whatsoever, that people are not aware enough…..",
+      "register" : "informal",
+      "phrase" : "Whithout[Without] a doubt whatsoever"
+    },
+    {
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "130",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "register" : "informal",
+      "example" : "It is fair to point out that a study carried out….",
+      "phrase" : "It is fair to point out",
+      "formalEquivalent" : "It is fair to highlight",
+      "spanish" : "Vale la pena señalar"
+    },
+    {
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "phrase" : "It is crystal clear",
+      "example" : "It is cristal[crystal] clear that the natural greenhouse effects…",
+      "register" : "informal",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourcePage" : "130",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "formalEquivalent" : "It is perspicous[perspicuous]",
+      "spanish" : "Está más claro que el agua…"
+    },
+    {
+      "example" : "I consider global warming to be the main cause",
+      "phrase" : "I consider X to be",
+      "register" : "informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "130",
+      "spanish" : "consider que esto es…"
+    },
+    {
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "register" : "informal",
+      "example" : "It appears to be that the earth's sea level has risen…",
+      "phrase" : "It appears to be",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "130",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "spanish" : "Parece ser"
+    },
+    {
+      "phrase" : "We tend to",
+      "example" : "We tend to focus on carbon…",
+      "register" : "informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourcePage" : "130",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "spanish" : "tendemos a"
+    },
+    {
+      "spanish" : "esto conlleva",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "130",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "example" : "Gender discrimination entails the unfavorable treatment…",
+      "phrase" : "It entails",
+      "register" : "informal"
+    },
+    {
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "130",
+      "phrase" : "As for",
+      "example" : "As for deforestation, it become[s]…",
+      "register" : "informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "spanish" : "en cuanto a "
+    },
+    {
+      "spanish" : "A primera vista",
+      "example" : "As[At] first glance, global warming and climate change…",
+      "phrase" : "At first glance",
+      "register" : "informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "sourcePage" : "130",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "Conector de registro formal (Writing) - version informal"
+    },
+    {
+      "spanish" : "Por ell[el] ado[lado] Bueno",
+      "example" : "On the plus side, people…",
+      "register" : "informal",
+      "phrase" : "On the plus side",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "130",
+      "function" : "Conector de registro formal (Writing) - version informal"
+    },
+    {
+      "register" : "informal",
+      "example" : "Some of the pitfalls are….",
+      "phrase" : "Some of the pitfalls",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "130",
+      "spanish" : "Algunas de las desventajas"
+    },
+    {
+      "spanish" : "Sin embargo",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "131",
+      "example" : "Yet. Humans have been enhancing the….",
+      "phrase" : "Yet",
+      "register" : "informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)"
+    },
+    {
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "131",
+      "example" : "Hence, they need to stick together and…",
+      "register" : "informal",
+      "phrase" : "Hence",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "spanish" : "Por eso"
+    },
+    {
+      "spanish" : "Por consiguiente",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "131",
+      "register" : "informal",
+      "example" : "Thus, the way forward….",
+      "phrase" : "Thus",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)"
+    },
+    {
+      "sourcePage" : "131",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "example" : "What is more, it is causing…",
+      "register" : "informal",
+      "phrase" : "What is more",
+      "spanish" : "Además"
+    },
+    {
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "131",
+      "register" : "informal",
+      "example" : "Taking into account that too much plastic…",
+      "phrase" : "Taking into account that",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)"
+    },
+    {
+      "spanish" : "En mi humilde opinión",
+      "register" : "informal",
+      "example" : "I truly believe that some actions must be implemented… / In my humble opinion, some actions must be implemented…",
+      "phrase" : "I truly believe (Yo realmente creo) / In my humble opinión[opinion]",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "131"
+    },
+    {
+      "spanish" : "Como ya he mencionado antes",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "phrase" : "As aforementioned",
+      "example" : "As aforementioned, global warming is the ….",
+      "register" : "informal",
+      "sourcePage" : "131",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "Conector de registro formal (Writing) - version informal"
+    },
+    {
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "131",
+      "example" : "Last but not least, I must point out that the rise in…",
+      "register" : "informal",
+      "phrase" : "Last but not least",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "spanish" : "Por ultimo y no menos importante"
+    },
+    {
+      "spanish" : "Por otro lado",
+      "formalEquivalent" : "On the one hand, / On the other hand,",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "sourcePage" : "131",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "phrase" : "On another note",
+      "example" : "On another note, the sea level is rising steeply…",
+      "register" : "informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)"
+    },
+    {
+      "spanish" : "Dicho de otra manera",
+      "sourcePage" : "131",
+      "sourceDocument" : "Essential Grammar A1-C1",
+      "function" : "Conector de registro formal (Writing) - version informal",
+      "sourceSection" : "Connectors (Writing, registro formal/informal)",
+      "phrase" : "Simply but",
+      "register" : "informal"
+    }
+  ]
+}
